@@ -1,0 +1,15 @@
+_target_: src.models.prototype_module.PrototypeModule
+train: ${train_param}
+path: ${path}
+features: ${features}
+eval: ${eval_param}
+
+net:
+  _target_: src.models.components.ssl_encoder.SSLEncoder
+  # BEATs encoder uses embedding_dim directly; keep it in sync with features.embedding_dim
+  embedding_dim: ${features.embedding_dim}
+  # Local BEATs checkpoint; set via env var BEATS_CKPT_PATH or edit this path.
+  # checkpoint_path: ${oc.env:BEATS_CKPT_PATH,null}
+  checkpoint_path: /home/llxxll/pyProj/dcase-t5/baselines/dcase2024_task5/ckpt/BEATs_iter3_plus_AS2M_finetuned_on_AS2M_cpt2.pt
+  unfreeze_last_n_blocks: 2
+  unfreeze_layer_norm: true
