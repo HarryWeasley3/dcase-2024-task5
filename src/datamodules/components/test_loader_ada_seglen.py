@@ -45,6 +45,10 @@ class PrototypeAdaSeglenTestSet(Dataset):
 
         self.fps = self.features.sr / self.features.hop_mel
         self.fe = Feature_Extractor(self.features)
+        # Small mmap cache to reduce repeated open/close on the same file.
+        self._mmap_cache = {}
+        self._mmap_cache_order = []
+        self._mmap_cache_max = 2
 
         extension = "*.csv"
         self.all_csv_files = [
@@ -56,6 +60,23 @@ class PrototypeAdaSeglenTestSet(Dataset):
 
     def __len__(self):
         return len(self.all_csv_files)
+
+    def _load_feature_mmap(self, file_path):
+        feature_path = file_path.replace(".wav", f"_{self.features.feature_types.split('@')[0]}.npy")
+        cached = self._mmap_cache.get(feature_path)
+        if cached is not None:
+            return cached
+        data = np.load(feature_path, mmap_mode="r")
+        if data.ndim == 2 and data.shape[0] < data.shape[1]:
+            data = data.T
+        if isinstance(data, np.memmap):
+            self._mmap_cache[feature_path] = data
+            self._mmap_cache_order.append(feature_path)
+            if len(self._mmap_cache_order) > self._mmap_cache_max:
+                old = self._mmap_cache_order.pop(0)
+                if old in self._mmap_cache:
+                    del self._mmap_cache[old]
+        return data
 
     def __getitem__(self, idx):
         feat_file = self.all_csv_files[idx]
@@ -110,7 +131,7 @@ class PrototypeAdaSeglenTestSet(Dataset):
         print(f"Adaptive segment length for %s is {seg_len}" % (file))
         hop_seg = seg_len // 2
         #################################################################################
-        pcen = self.fe.extract_feature(audio_path)
+        pcen = self._load_feature_mmap(audio_path)
         strt_indx_query = end_time[index_sup[-1]]
         end_idx_neg = pcen.shape[0] - 1
 

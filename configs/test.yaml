@@ -30,7 +30,7 @@ name: "eval"
 exp_name: "default"
 
 # passing checkpoint path is necessary
-ckpt_path: /home/llxxll/pyProj/dcase-t5/baselines/dcase2024_task5/logs/experiments/runs/baseline/2026-03-09_21-21-18/checkpoints/epoch_012_val_acc_0.84.ckpt
+ckpt_path: /home/llxxll/pyProj/dcase-t5/baselines/dcase2024_task5/logs/experiments/runs/baseline/2026-03-18_00-44-45/checkpoints/epoch_020_val_acc_0.98.ckpt
 
 set:
   features: false
@@ -54,6 +54,10 @@ features:
   hop_seg: 0.05
   eps: 2.220446049250313e-16
   apply_global_norm: false
+  offline_feat_dir: /home/llxxll/dcase_data/Features/logmel_16k
+  use_offline_features: true
+  specaugment_time_mask: 0
+  specaugment_freq_mask: 0
   fmax: 8000
   fmin: 0
   sr: 16000

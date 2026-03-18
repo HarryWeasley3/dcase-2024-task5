@@ -600,6 +600,8 @@ class PrototypeAdaSeglenBetterNegTestSetV2(Dataset):
         self.test_hoplen_fenmu = features.test_hoplen_fenmu
         self.fps = self.features.sr / self.features.hop_mel
         self.feature_suffix = self.features.feature_types.split("@")[0]
+        self.use_offline_features = bool(getattr(self.features, "use_offline_features", False))
+        self.offline_feat_dir = getattr(self.features, "offline_feat_dir", None)
         self.apply_global_norm = bool(getattr(self.features, "apply_global_norm", False))
         if self.apply_global_norm:
             self.norm_mean, self.norm_std = self._load_norm_stats()
@@ -625,22 +627,57 @@ class PrototypeAdaSeglenBetterNegTestSetV2(Dataset):
                 for file in glob(os.path.join(path_dir, extension))
             ]
         self.all_csv_files = sorted(self.all_csv_files)
+        # Small mmap cache to reduce repeated open/close on the same file.
+        self._mmap_cache = {}
+        self._mmap_cache_order = []
+        self._mmap_cache_max = 2
 
     def __len__(self):
         return len(self.all_csv_files)
 
     # 【核心修复 1】: 使用 mmap 读取，防止大文件撑爆内存
+    def _resolve_feature_path(self, file_path, suffix):
+        if self.use_offline_features and self.offline_feat_dir:
+            if getattr(self.path, "eval_dir", None) and file_path.startswith(self.path.eval_dir):
+                rel = os.path.relpath(file_path, self.path.eval_dir)
+                rel = os.path.splitext(rel)[0] + ".npy"
+                return os.path.join(self.offline_feat_dir, "Validation_Set", rel)
+            if getattr(self.path, "test_dir", None) and file_path.startswith(self.path.test_dir):
+                rel = os.path.relpath(file_path, self.path.test_dir)
+                rel = os.path.splitext(rel)[0] + ".npy"
+                return os.path.join(self.offline_feat_dir, "Test_Set", rel)
+        return file_path.replace(".wav", f"_{suffix}.npy")
+
     def _load_feature_mmap(self, file_path, suffix=None):
         if suffix is None:
             suffix = self.features.feature_types.split("@")[0]
-        feature_path = file_path.replace(".wav", f"_{suffix}.npy")
+        feature_path = self._resolve_feature_path(file_path, suffix)
+        cached = self._mmap_cache.get(feature_path)
+        if cached is not None:
+            return cached
         try:
             # mmap_mode='r' 是关键
-            data = np.load(feature_path, mmap_mode='r')
+            if not os.path.exists(feature_path) and suffix == "mel":
+                logmel_path = self._resolve_feature_path(file_path, "logmel")
+                if os.path.exists(logmel_path):
+                    logmel = np.load(logmel_path, mmap_mode='r')
+                    data = np.exp(logmel) - 1e-8
+                else:
+                    data = np.load(feature_path, mmap_mode='r')
+            else:
+                data = np.load(feature_path, mmap_mode='r')
             # 维度检测与纠正: 确保输出为 (Time, Freq)
             if data.ndim == 2 and data.shape[0] < data.shape[1]:
                 # 假设 Freq < Time，如果 shape[0] 小，说明是 (Freq, Time)，转置它
-                return data.T
+                data = data.T
+            # Cache mmap arrays only to keep RAM stable.
+            if isinstance(data, np.memmap):
+                self._mmap_cache[feature_path] = data
+                self._mmap_cache_order.append(feature_path)
+                if len(self._mmap_cache_order) > self._mmap_cache_max:
+                    old = self._mmap_cache_order.pop(0)
+                    if old in self._mmap_cache:
+                        del self._mmap_cache[old]
             return data
         except Exception as e:
             print(f"Error loading {feature_path}: {e}")
@@ -755,19 +792,21 @@ class PrototypeAdaSeglenBetterNegTestSetV2(Dataset):
         for index in index_sup:
             str_ind = int(start_time[index])
             end_ind = int(end_time[index])
+            pos_region = pcen[str_ind:end_ind]
             if end_ind - str_ind > seg_len:
                 shift = 0
                 while end_ind - (str_ind + shift) > seg_len:
-                    patch_pos = pcen[int(str_ind + shift) : int(str_ind + shift + seg_len)]
+                    rel_start = int(shift)
+                    patch_pos = pos_region[rel_start : rel_start + seg_len]
                     patch_pos = self._normalize(patch_pos.astype(np.float32))
                     feat_pos.append(patch_pos)
                     assert hop_seg > 0
                     shift += hop_seg
-                patch_pos = pcen[end_ind - seg_len : end_ind]
+                patch_pos = pos_region[-seg_len:]
                 patch_pos = self._normalize(patch_pos.astype(np.float32))
                 feat_pos.append(patch_pos)
             else:
-                patch_pos = pcen[str_ind:end_ind]
+                patch_pos = pos_region
                 if patch_pos.shape[0] == 0: continue
                 repeat_num = int(seg_len / (patch_pos.shape[0])) + 1
                 patch_new = np.tile(patch_pos, (repeat_num, 1))
@@ -776,11 +815,12 @@ class PrototypeAdaSeglenBetterNegTestSetV2(Dataset):
                 feat_pos.append(patch_pos)
 
         # --- 处理查询样本 (Query) ---
+        query_base = max(int(strt_indx_query) - seg_len // 2, 0)
+        query_region = pcen[query_base:end_idx_neg]
         while end_idx_neg - (strt_indx_query + hop_query) > seg_len:
-            patch_query = pcen[
-                int(strt_indx_query + hop_query) - seg_len // 2 : 
-                int(strt_indx_query + hop_query + seg_len) - seg_len // 2
-            ]
+            start_rel = max(int(strt_indx_query + hop_query) - query_base - seg_len // 2, 0)
+            end_rel = start_rel + seg_len
+            patch_query = query_region[start_rel:end_rel]
             patch_query = self._normalize(patch_query.astype(np.float32))
             feat_query.append(patch_query)
             assert hop_seg > 0
@@ -788,7 +828,7 @@ class PrototypeAdaSeglenBetterNegTestSetV2(Dataset):
             if len(feat_query) >= MAX_SAMPLES: break # 同样限制 Query
 
         if end_idx_neg > seg_len:
-            patch_query = pcen[end_idx_neg - seg_len : end_idx_neg]
+            patch_query = query_region[-seg_len:]
             patch_query = self._normalize(patch_query.astype(np.float32))
             feat_query.append(patch_query)
 
@@ -855,7 +895,8 @@ class PrototypeAdaSeglenBetterNegTestSetV2(Dataset):
             valid_len = min(pcen.shape[0], index.shape[0])
             slice_start = end_time[index_sup[-1]]
             if slice_start < valid_len:
-                neg_pcen = pcen[slice_start:][index[slice_start:valid_len]]
+                tail_region = pcen[slice_start:valid_len]
+                neg_pcen = tail_region[index[slice_start:valid_len]]
                 if neg_pcen.shape[0] < 20: neg_pcen = None
 
         # 执行切片
@@ -863,10 +904,15 @@ class PrototypeAdaSeglenBetterNegTestSetV2(Dataset):
             pcen, hop_seg, index_sup, start_time, end_time, seg_len,
             negative_onset_offset, negative_pcen=neg_pcen,
         )
-        feat_pos_neg, feat_neg_neg, feat_query_neg, _ = self.segment(
-            pcen, hop_seg_neg, index_sup, start_time, end_time, seg_len_neg,
-            negative_onset_offset, negative_pcen=neg_pcen,
-        )
+        if self.train_param.negative_seg_search:
+            feat_pos_neg, feat_neg_neg, feat_query_neg, _ = self.segment(
+                pcen, hop_seg_neg, index_sup, start_time, end_time, seg_len_neg,
+                negative_onset_offset, negative_pcen=neg_pcen,
+            )
+        else:
+            feat_pos_neg, feat_neg_neg, feat_query_neg = [], [], []
+            hop_seg_neg = 0
+            seg_len_neg = seg_len
 
         # 辅助函数：堆叠为 (N, Time, Freq)
         def stack_trans(lst, sl):

@@ -106,6 +106,8 @@ class Feature_Extractor:
         self.n_mels = features.n_mels
         self.fmax = features.fmax
         self.feature_types = features.feature_types.split("@")
+        self.use_offline_features = bool(getattr(features, "use_offline_features", False))
+        self.offline_feat_dir = getattr(features, "offline_feat_dir", None)
         self.files = []
         for each in audio_path:
             if(each is not None):
@@ -118,6 +120,17 @@ class Feature_Extractor:
         self.files = np.random.permutation(self.files)
         self.update_mean_std()
         self.feature_lens = []
+
+    def _resolve_feature_path(self, audio_path, suffix):
+        if self.use_offline_features and self.offline_feat_dir:
+            for split_name in ["Training_Set", "Validation_Set", "Test_Set"]:
+                marker = f"{os.sep}{split_name}{os.sep}"
+                if marker in audio_path:
+                    split_root = audio_path.split(marker)[0] + f"{os.sep}{split_name}"
+                    rel = os.path.relpath(audio_path, split_root)
+                    rel = os.path.splitext(rel)[0] + ".npy"
+                    return os.path.join(self.offline_feat_dir, split_name, rel)
+        return audio_path.replace(".wav", "_%s.npy" % suffix)
 
     def update_mean_std(self, feature_types=None):
         if len(list(Feature_Extractor.mean_std.keys())) != 0:
@@ -137,7 +150,9 @@ class Feature_Extractor:
             sample_files = self.files[:200]
             
             for audio_path in tqdm(sample_files):
-                feature_path = audio_path.replace(".wav", "_%s.npy" % suffix)
+                feature_path = self._resolve_feature_path(audio_path, suffix)
+                if not os.path.exists(feature_path):
+                    continue
                 # 加载单个文件
                 data = np.load(feature_path).flatten().astype(np.float64)
                 
@@ -162,7 +177,7 @@ class Feature_Extractor:
     def extract_feature(self, audio_path, feature_types=None, normalized=True):
         features = []
         for suffix in self.feature_types if (feature_types is None) else feature_types:
-            feature_path = audio_path.replace(".wav", "_%s.npy" % suffix)
+            feature_path = self._resolve_feature_path(audio_path, suffix)
             if not normalized:
                 features.append(np.load(feature_path))
             else:

@@ -44,8 +44,8 @@ print_config: True
 ignore_warnings: True
 
 # set False to skip model training
-train: True
-# train: False
+# train: True
+train: False
 # evaluate on test set, using best model weights achieved during training
 # lightning chooses best weights based on the metric specified in checkpoint callback
 test: True
@@ -80,6 +80,10 @@ path:
 features:
   eps: 2e-16
   apply_global_norm: false
+  offline_feat_dir: /home/llxxll/dcase_data/Features/logmel_16k
+  use_offline_features: true
+  specaugment_time_mask: 12
+  specaugment_freq_mask: 8
   fmax: 8000
   fmin: 0
   sr: 16000

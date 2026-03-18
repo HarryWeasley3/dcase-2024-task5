@@ -654,6 +654,10 @@ class PrototypeDynamicArrayDataSet(Dataset):
         self.cnt = 0
         self.batchsize = self.train_param.k_way * self.train_param.n_shot * 2
         self.feature_suffix = self.features.feature_types.split("@")[0]
+        self.use_offline_features = bool(getattr(self.features, "use_offline_features", False))
+        self.offline_feat_dir = getattr(self.features, "offline_feat_dir", None)
+        self.specaugment_time_mask = int(getattr(self.features, "specaugment_time_mask", 0))
+        self.specaugment_freq_mask = int(getattr(self.features, "specaugment_freq_mask", 0))
         self.apply_global_norm = bool(getattr(self.features, "apply_global_norm", False))
         if self.apply_global_norm:
             self.norm_mean, self.norm_std = self._load_norm_stats()
@@ -667,6 +671,16 @@ class PrototypeDynamicArrayDataSet(Dataset):
         self.train_eval_class_idxs = [self.classes2int[x] for x in self.classes]
         self.extra_train_class_idxs = []
         self.segment_buffer = {}
+        # Small per-class segment caches to reduce repeated random file opens.
+        # Each cache holds a few segments sliced from the same mmap handle.
+        self._pos_seg_cache = {}
+        self._neg_seg_cache = {}
+        self._seg_cache_max = 3
+        # Small per-process mmap cache to reduce repeated small random opens.
+        # Keeps RAM stable because mmap doesn't load full arrays into memory.
+        self._mmap_cache = {}
+        self._mmap_cache_order = []
+        self._mmap_cache_max = 4
 
     def __len__(self):
         return self.length
@@ -701,17 +715,62 @@ class PrototypeDynamicArrayDataSet(Dataset):
             return x
         return (x - self.norm_mean) / (self.norm_std + 1e-8)
 
+    def _apply_specaugment(self, x):
+        if self.specaugment_time_mask <= 0 and self.specaugment_freq_mask <= 0:
+            return x
+        t_max, f_max = x.shape
+        out = x
+        if self.specaugment_time_mask > 0 and t_max > 1:
+            t = np.random.randint(0, min(self.specaugment_time_mask, t_max))
+            t0 = np.random.randint(0, max(1, t_max - t))
+            out = out.copy()
+            out[t0 : t0 + t, :] = 0
+        if self.specaugment_freq_mask > 0 and f_max > 1:
+            f = np.random.randint(0, min(self.specaugment_freq_mask, f_max))
+            f0 = np.random.randint(0, max(1, f_max - f))
+            out = out.copy()
+            out[:, f0 : f0 + f] = 0
+        return out
+
+    def _resolve_feature_path(self, file_path):
+        suffix = self.features.feature_types.split("@")[0]
+        if self.use_offline_features and self.offline_feat_dir:
+            train_dir = getattr(self.path, "train_dir", None)
+            if train_dir:
+                rel = os.path.relpath(file_path, train_dir)
+                rel = os.path.splitext(rel)[0] + ".npy"
+                return os.path.join(self.offline_feat_dir, "Training_Set", rel)
+        return file_path.replace(".wav", f"_{suffix}.npy")
+
+    def _cache_get(self, feature_path):
+        if feature_path in self._mmap_cache:
+            return self._mmap_cache[feature_path]
+        return None
+
+    def _cache_put(self, feature_path, arr):
+        self._mmap_cache[feature_path] = arr
+        self._mmap_cache_order.append(feature_path)
+        if len(self._mmap_cache_order) > self._mmap_cache_max:
+            old = self._mmap_cache_order.pop(0)
+            if old in self._mmap_cache:
+                # Drop reference so OS can close file handle when unused.
+                del self._mmap_cache[old]
+
     # 【核心修改】：直接使用 mmap 读取，不再缓存大对象
     def _load_feature_mmap(self, file_path):
         # 假设 feature_types 只有一个 (例如 pcen)
         # 构造特征文件路径
-        suffix = self.features.feature_types.split("@")[0] # 比如 'pcen'
-        feature_path = file_path.replace(".wav", f"_{suffix}.npy")
+        feature_path = self._resolve_feature_path(file_path)
+        cached = self._cache_get(feature_path)
+        if cached is not None:
+            return cached
         
         # 使用 mmap_mode='r'，这是解决内存溢出的关键！
         # 它返回一个类似数组的对象，但数据还在硬盘上
         try:
             data = np.load(feature_path, mmap_mode='r')
+            # Cache a few recently used files to reduce random open/close churn.
+            self._cache_put(feature_path, data)
             return data
         except Exception as e:
             print(f"Error loading {feature_path}: {e}")
@@ -719,13 +778,13 @@ class PrototypeDynamicArrayDataSet(Dataset):
 
     def __getitem__(self, idx):
         class_name = self.classes[idx]
-        segment = self.select_positive(class_name)
+        segment = self._get_pos_segment_cached(class_name)
         self.cnt += 1
 
         if not self.train_param.negative_train_contrast:
             return segment.astype(np.float32), self.classes2int[class_name], class_name
         else:
-            segment_neg = self.select_negative(class_name)
+            segment_neg = self._get_neg_segment_cached(class_name)
             return (
                 segment.astype(np.float32),
                 segment_neg.astype(np.float32),
@@ -733,6 +792,46 @@ class PrototypeDynamicArrayDataSet(Dataset):
                 self.classes2int[class_name] * 2 + 1,
                 class_name,
             )
+
+    def _get_pos_segment_cached(self, class_name):
+        # Use cached segments first to reduce small random I/O.
+        buf = self._pos_seg_cache.get(class_name)
+        if buf:
+            return buf.pop()
+
+        segment_idx = np.random.randint(len(self.meta[class_name]["info"]))
+        start, end = self.meta[class_name]["info"][segment_idx]
+        file_path = self.meta[class_name]["file"][segment_idx]
+        pcen_data = self._load_feature_mmap(file_path)
+
+        buf = []
+        seg_len = int(self.seg_len * self.fps)
+        for _ in range(self._seg_cache_max):
+            buf.append(self.select_segment(start, end, pcen_data, seg_len=seg_len))
+        self._pos_seg_cache[class_name] = buf
+        return buf.pop()
+
+    def _get_neg_segment_cached(self, class_name):
+        # Use cached segments first to reduce small random I/O.
+        buf = self._neg_seg_cache.get(class_name)
+        if buf:
+            return buf.pop()
+
+        segment_idx = np.random.randint(len(self.meta[class_name]["neg_info"]))
+        start, end = self.meta[class_name]["neg_info"][segment_idx]
+        while end - start < 0.2:
+            segment_idx = np.random.randint(len(self.meta[class_name]["neg_info"]))
+            start, end = self.meta[class_name]["neg_info"][segment_idx]
+
+        file_path = self.meta[class_name]["file"][segment_idx]
+        pcen_data = self._load_feature_mmap(file_path)
+
+        buf = []
+        seg_len = int(self.seg_len * self.fps)
+        for _ in range(self._seg_cache_max):
+            buf.append(self.select_segment(start, end, pcen_data, seg_len=seg_len))
+        self._neg_seg_cache[class_name] = buf
+        return buf.pop()
 
     def select_negative(self, class_name):
         segment_idx = np.random.randint(len(self.meta[class_name]["neg_info"]))
@@ -811,6 +910,7 @@ class PrototypeDynamicArrayDataSet(Dataset):
                 x = np.pad(x, ((0, pad_width), (0, 0)))
 
         x = self._normalize(x.astype(np.float32))
+        x = self._apply_specaugment(x)
         return x
 
     # ... (以下 build_meta, get_time 等辅助函数保持不变，请直接保留原文件的这部分) ...

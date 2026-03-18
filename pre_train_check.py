@@ -44,6 +44,50 @@ def _find_feature_files(base_dirs: List[str], suffix: str) -> List[str]:
     return sorted(set(files))
 
 
+def _list_wavs(root_dir: str) -> List[str]:
+    wavs = []
+    if not root_dir or not os.path.isdir(root_dir):
+        return wavs
+    for root, _, files in os.walk(root_dir):
+        for fname in files:
+            if fname.lower().endswith(".wav"):
+                wavs.append(os.path.join(root, fname))
+    return wavs
+
+
+def _check_offline_features(path_cfg, features_cfg) -> Tuple[int, List[str]]:
+    """Return (missing_count, sample_missing_paths)."""
+    use_offline = bool(features_cfg.get("use_offline_features", False))
+    offline_dir = features_cfg.get("offline_feat_dir")
+    if not use_offline or not offline_dir:
+        return 0, []
+
+    split_map = {
+        "Training_Set": path_cfg.get("train_dir"),
+        "Validation_Set": path_cfg.get("eval_dir"),
+        "Test_Set": path_cfg.get("test_dir"),
+    }
+
+    missing = []
+    total = 0
+    for split_name, split_root in split_map.items():
+        if not split_root or not os.path.isdir(split_root):
+            continue
+        wavs = _list_wavs(split_root)
+        total += len(wavs)
+        for wav_path in wavs:
+            rel = os.path.relpath(wav_path, split_root)
+            rel = os.path.splitext(rel)[0] + ".npy"
+            feat_path = os.path.join(offline_dir, split_name, rel)
+            if not os.path.exists(feat_path):
+                if len(missing) < 50:
+                    missing.append(feat_path)
+                else:
+                    missing.append("... (more missing files)")
+                    return total, missing
+    return total, missing
+
+
 def glob_glob(pattern: str) -> List[str]:
     import glob
     return glob.glob(pattern, recursive=True)
@@ -143,6 +187,20 @@ def main():
         [path_cfg.get("train_dir"), path_cfg.get("eval_dir")],
         suffix,
     )
+
+    total_wavs, missing_offline = _check_offline_features(path_cfg, features_cfg)
+    if total_wavs > 0:
+        if missing_offline:
+            errors.append(
+                f"Offline features missing: {len(missing_offline)} (showing up to 50)."
+            )
+            for m in missing_offline:
+                if m.startswith("..."):
+                    print(m)
+                else:
+                    print(f"Missing: {m}")
+        else:
+            print(f"Offline features check: {total_wavs} wavs matched with .npy")
 
     if len(feature_files) < 3:
         errors.append(f"Found only {len(feature_files)} '*_{suffix}.npy' files; expected at least 3.")

@@ -92,6 +92,15 @@ class PrototypeModule(LightningModule):
         # return self.post_net(x)
         return self.net(x)
 
+    def transfer_batch_to_device(self, batch, device, dataloader_idx):
+        """Keep test batches on CPU to avoid moving whole audio episode tensors to GPU at once.
+
+        Training/validation keep the default Lightning behavior.
+        """
+        if self.trainer is not None and self.trainer.testing:
+            return batch
+        return super().transfer_batch_to_device(batch, device, dataloader_idx)
+
     def step(self, batch, batch_idx):
         if self.hparams.train.negative_train_contrast:
             (
@@ -174,9 +183,12 @@ class PrototypeModule(LightningModule):
             seg_len,
         ) = batch
         
-        # 应用 transform（包含 pad 逻辑）
+        # Apply padding on CPU first; only small mini-batches are moved to GPU later.
         X_pos, X_neg, X_query = transform(X_pos, X_neg, X_query)
-        X_pos_neg, X_neg_neg, X_query_neg = transform(X_pos_neg, X_neg_neg, X_query_neg)
+        if self.hparams.train.negative_seg_search:
+            X_pos_neg, X_neg_neg, X_query_neg = transform(X_pos_neg, X_neg_neg, X_query_neg)
+        else:
+            X_pos_neg = X_neg_neg = X_query_neg = None
         
         hop_seg, hop_seg_neg, strt_index_query, max_len, neg_min_length, seg_len = (
             hop_seg[0, ...].item(),
@@ -203,6 +215,9 @@ class PrototypeModule(LightningModule):
                 strt_index_query,
                 audio_name[0],
             )
+        else:
+            # These branches are unused when negative segment search is disabled.
+            del X_pos_neg, X_neg_neg, X_query_neg
 
         audio_name = os.path.basename(audio_name[0])
 
@@ -983,11 +998,12 @@ class PrototypeModule(LightningModule):
     def evaluate_prototypes(
         self, X_pos, X_neg, X_query, hop_seg, strt_index_query=None, audio_name=None
     ):
-        X_pos = torch.tensor(X_pos)
+        # Avoid extra copies: keep tensors on CPU here and move only mini-batches to GPU.
+        X_pos = torch.as_tensor(X_pos)
         Y_pos = torch.LongTensor(np.zeros(X_pos.shape[0]))
-        X_neg = torch.tensor(X_neg)
+        X_neg = torch.as_tensor(X_neg)
         Y_neg = torch.LongTensor(np.zeros(X_neg.shape[0]))
-        X_query = torch.tensor(X_query)
+        X_query = torch.as_tensor(X_query)
         Y_query = torch.LongTensor(np.zeros(X_query.shape[0]))
 
         # num_batch_query = len(Y_query) // self.hparams.eval.query_batch_size
@@ -1041,9 +1057,12 @@ class PrototypeModule(LightningModule):
             print("Iteration number {}".format(i))
             for batch in tqdm(q_iterator):
                 x_q, y_q = batch
-                x_q = x_q
+                x_q = x_q.to(device, non_blocking=True)
                 # x_q = self.concate_mask(x_q, mask)
                 x_query_seq = self.net(x_q, return_sequence=True)
+                if x_query_seq.shape[-1] != pos_proto.shape[0] and hasattr(self.net, "proj"):
+                    # Keep query/support in the same embedding space during test.
+                    x_query_seq = self.net.proj(x_query_seq)
                 x_query_seq = x_query_seq.detach().cpu()
                 proto_neg = proto_neg.detach().cpu()
 

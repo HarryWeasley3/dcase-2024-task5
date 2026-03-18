@@ -34,6 +34,8 @@ class PrototypeDataModule(LightningDataModule):
         batch_size: int = 64,
         num_workers: int = 0,
         pin_memory: bool = False,
+        persistent_workers: bool = False,
+        prefetch_factor: int = 2,
     ):
         super().__init__()
 
@@ -97,8 +99,12 @@ class PrototypeDataModule(LightningDataModule):
             ),
         )
         self.train_loader = torch.utils.data.DataLoader(
-           # self.dataset, batch_sampler=self.sampler, num_workers=2
-           self.dataset, batch_sampler=self.sampler, num_workers=0
+            self.dataset,
+            batch_sampler=self.sampler,
+            num_workers=self.hparams.num_workers,
+            pin_memory=self.hparams.pin_memory,
+            persistent_workers=self.hparams.persistent_workers,
+            prefetch_factor=self.hparams.prefetch_factor,
         )
 
         # Validation dataset
@@ -118,8 +124,12 @@ class PrototypeDataModule(LightningDataModule):
             ),
         )
         self.val_loader = torch.utils.data.DataLoader(
-            #self.val_dataset, batch_sampler=self.val_sampler, num_workers=2
-            self.val_dataset, batch_sampler=self.val_sampler, num_workers=0
+            self.val_dataset,
+            batch_sampler=self.val_sampler,
+            num_workers=self.hparams.num_workers,
+            pin_memory=self.hparams.pin_memory,
+            persistent_workers=self.hparams.persistent_workers,
+            prefetch_factor=self.hparams.prefetch_factor,
         )
 
         from src.datamodules.components.test_loader import PrototypeTestSet
@@ -155,7 +165,9 @@ class PrototypeDataModule(LightningDataModule):
         return DataLoader(
             dataset=self.data_test,
             batch_size=1,
-            num_workers=0,
-            pin_memory=True,
+            num_workers=self.hparams.num_workers,
+            pin_memory=self.hparams.pin_memory,
+            persistent_workers=self.hparams.persistent_workers,
+            prefetch_factor=self.hparams.prefetch_factor,
             shuffle=False,
         )

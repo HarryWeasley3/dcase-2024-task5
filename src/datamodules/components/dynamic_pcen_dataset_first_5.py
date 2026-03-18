@@ -66,6 +66,10 @@ class PrototypeDynamicArrayDataSetWithEval(Dataset):
         self.length = int(3600 * 8 / self.train_param.seg_len)
         self.fps = self.features.sr / self.features.hop_mel
         self.feature_suffix = self.features.feature_types.split("@")[0]
+        self.use_offline_features = bool(getattr(self.features, "use_offline_features", False))
+        self.offline_feat_dir = getattr(self.features, "offline_feat_dir", None)
+        self.specaugment_time_mask = int(getattr(self.features, "specaugment_time_mask", 0))
+        self.specaugment_freq_mask = int(getattr(self.features, "specaugment_freq_mask", 0))
         self.apply_global_norm = bool(getattr(self.features, "apply_global_norm", False))
         if self.apply_global_norm:
             self.norm_mean, self.norm_std = self._load_norm_stats()
@@ -111,6 +115,10 @@ class PrototypeDynamicArrayDataSetWithEval(Dataset):
         self.extra_train_class_idxs = [
             self.classes2int[x] for x in self.extra_train_classes if (x in self.classes)
         ]
+        # Small per-class segment caches to reduce repeated random slicing.
+        self._pos_seg_cache = {}
+        self._neg_seg_cache = {}
+        self._seg_cache_max = 3
 
     def __len__(self):
         # Every two hours of positive data
@@ -122,13 +130,13 @@ class PrototypeDynamicArrayDataSetWithEval(Dataset):
             self.start_end_buffer = {}
 
         class_name = self.classes[idx]
-        segment = self.select_positive(class_name)
+        segment = self._get_pos_segment_cached(class_name)
         self.cnt += 1
 
         if not self.train_param.negative_train_contrast:
             return segment.astype(np.float32), self.classes2int[class_name], class_name
         else:
-            segment_neg = self.select_negative(class_name)
+            segment_neg = self._get_neg_segment_cached(class_name)
             # Positive segment, negative segment, positive class label, negative class label
             return (
                 segment.astype(np.float32),
@@ -137,6 +145,33 @@ class PrototypeDynamicArrayDataSetWithEval(Dataset):
                 self.classes2int[class_name] * 2 + 1,
                 class_name,
             )
+
+    def _get_pos_segment_cached(self, class_name):
+        # Use cached segments first to reduce small random I/O/slicing.
+        buf = self._pos_seg_cache.get(class_name)
+        if buf:
+            return buf.pop()
+
+        segment = self.select_positive(class_name)
+        # refill cache with a few extra slices from the same source
+        buf = [segment]
+        for _ in range(self._seg_cache_max - 1):
+            buf.append(self.select_positive(class_name))
+        self._pos_seg_cache[class_name] = buf
+        return buf.pop()
+
+    def _get_neg_segment_cached(self, class_name):
+        # Use cached segments first to reduce small random I/O/slicing.
+        buf = self._neg_seg_cache.get(class_name)
+        if buf:
+            return buf.pop()
+
+        segment = self.select_negative(class_name)
+        buf = [segment]
+        for _ in range(self._seg_cache_max - 1):
+            buf.append(self.select_negative(class_name))
+        self._neg_seg_cache[class_name] = buf
+        return buf.pop()
 
     def remove_short_negative_duration(self):
         delete_keys = []
@@ -178,7 +213,12 @@ class PrototypeDynamicArrayDataSetWithEval(Dataset):
     def build_buffer(self):
         for file in tqdm(self.all_csv_files):
             audio_path = file.replace("csv", "wav")
-            if audio_path not in self.pcen.keys():
+            if audio_path in self.pcen:
+                continue
+            if self.use_offline_features and self.offline_feat_dir:
+                feat_path = self._resolve_feature_path(audio_path)
+                self.pcen[audio_path] = np.load(feat_path, mmap_mode="r")
+            else:
                 self.pcen[audio_path] = self.fe.extract_feature(audio_path)
 
     def calculate_feature_mean_std(self):
@@ -274,6 +314,7 @@ class PrototypeDynamicArrayDataSetWithEval(Dataset):
             pcen.shape,
         )
         x = self._normalize(x.astype(np.float32))
+        x = self._apply_specaugment(x)
         # Freq mask
         # self.fe.apply_mask(x, mask=mask)
         # Validation set and test set use the averaged mask prompt
@@ -310,6 +351,43 @@ class PrototypeDynamicArrayDataSetWithEval(Dataset):
         if self.norm_mean is None or self.norm_std is None:
             return x
         return (x - self.norm_mean) / (self.norm_std + 1e-8)
+
+    def _resolve_feature_path(self, file_path):
+        suffix = self.features.feature_types.split("@")[0]
+        if self.use_offline_features and self.offline_feat_dir:
+            train_dir = getattr(self.path, "train_dir", None)
+            eval_dir = getattr(self.path, "eval_dir", None)
+            extra_dir = getattr(self.path, "extra_train_dir", None)
+            if train_dir and file_path.startswith(train_dir):
+                rel = os.path.relpath(file_path, train_dir)
+                rel = os.path.splitext(rel)[0] + ".npy"
+                return os.path.join(self.offline_feat_dir, "Training_Set", rel)
+            if eval_dir and file_path.startswith(eval_dir):
+                rel = os.path.relpath(file_path, eval_dir)
+                rel = os.path.splitext(rel)[0] + ".npy"
+                return os.path.join(self.offline_feat_dir, "Validation_Set", rel)
+            if extra_dir and file_path.startswith(extra_dir):
+                rel = os.path.relpath(file_path, extra_dir)
+                rel = os.path.splitext(rel)[0] + ".npy"
+                return os.path.join(self.offline_feat_dir, "Training_Set", rel)
+        return file_path.replace(".wav", f"_{suffix}.npy")
+
+    def _apply_specaugment(self, x):
+        if self.specaugment_time_mask <= 0 and self.specaugment_freq_mask <= 0:
+            return x
+        t_max, f_max = x.shape
+        out = x
+        if self.specaugment_time_mask > 0 and t_max > 1:
+            t = np.random.randint(0, min(self.specaugment_time_mask, t_max))
+            t0 = np.random.randint(0, max(1, t_max - t))
+            out = out.copy()
+            out[t0 : t0 + t, :] = 0
+        if self.specaugment_freq_mask > 0 and f_max > 1:
+            f = np.random.randint(0, min(self.specaugment_freq_mask, f_max))
+            f0 = np.random.randint(0, max(1, f_max - f))
+            out = out.copy()
+            out[:, f0 : f0 + f] = 0
+        return out
 
     def concate_mask(self, x, mask):
         pad_length = x.shape[1] - mask.shape[0]
