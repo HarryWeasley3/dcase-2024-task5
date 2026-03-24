@@ -1,0 +1,74 @@
+# @package _global_
+
+defaults:
+  - train
+  - override model: frozen_fewshot_backbone
+  - override eval_param: frozen_baseline
+  - _self_
+
+name: frozen_fewshot_base
+exp_name: frozen_fewshot_base
+
+frozen_base:
+  enabled: true
+
+# Locked baseline knobs: keep these unchanged for fair downstream comparison.
+frozen_locked:
+  train:
+    adaptive_seg_len: true
+    negative_seg_search: false
+    merging_segment: false
+    remove_long_segment: false
+    padd_tail: false
+  eval:
+    query_selection_mode: all_windows_streaming
+    query_window_cap: 5000
+    timeline_mode: global_grid
+    overlap_aggregation: max
+    peak_filtering_enabled: true
+    export_legacy_thresholds: false
+    low_threshold: 0.55
+    high_threshold: 0.65
+    min_event_duration: 0.05
+
+# Variable knobs: only these are intended to change across representation studies.
+frozen_variable:
+  encoder:
+    primary:
+      _target_: src.models.components.ssl_encoder.SSLEncoder
+      embedding_dim: ${features.embedding_dim}
+      checkpoint_path: /home/llxxll/pyProj/dcase-t5/baselines/dcase2024_task5/ckpt/BEATs_iter3_plus_AS2M_finetuned_on_AS2M_cpt2.pt
+      unfreeze_last_n_blocks: 2
+      unfreeze_layer_norm: true
+    secondary: null
+  fusion:
+    _target_: src.models.components.fusion.IdentityFusion
+  postprocessing:
+    mode: post_proc_new
+    param: 0.2
+
+train_param:
+  adaptive_seg_len: ${frozen_locked.train.adaptive_seg_len}
+  negative_seg_search: ${frozen_locked.train.negative_seg_search}
+  merging_segment: ${frozen_locked.train.merging_segment}
+  remove_long_segment: ${frozen_locked.train.remove_long_segment}
+  padd_tail: ${frozen_locked.train.padd_tail}
+
+eval_param:
+  query_selection_mode: ${frozen_locked.eval.query_selection_mode}
+  query_window_cap: ${frozen_locked.eval.query_window_cap}
+  timeline_mode: ${frozen_locked.eval.timeline_mode}
+  overlap_aggregation: ${frozen_locked.eval.overlap_aggregation}
+  peak_filtering_enabled: ${frozen_locked.eval.peak_filtering_enabled}
+  export_legacy_thresholds: ${frozen_locked.eval.export_legacy_thresholds}
+  low_threshold: ${frozen_locked.eval.low_threshold}
+  high_threshold: ${frozen_locked.eval.high_threshold}
+  min_event_duration: ${frozen_locked.eval.min_event_duration}
+  postproc_mode: ${frozen_variable.postprocessing.mode}
+  postproc_param: ${frozen_variable.postprocessing.param}
+
+model:
+  net:
+    primary_encoder: ${frozen_variable.encoder.primary}
+    secondary_encoder: ${frozen_variable.encoder.secondary}
+    fusion: ${frozen_variable.fusion}

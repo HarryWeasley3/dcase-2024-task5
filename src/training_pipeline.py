@@ -2,6 +2,7 @@ import os
 from typing import List, Optional
 
 import hydra
+import torch
 from omegaconf import DictConfig
 from pytorch_lightning import (
     Callback,
@@ -13,6 +14,7 @@ from pytorch_lightning import (
 from pytorch_lightning.loggers import LightningLoggerBase
 
 from src import utils
+from src.utils.frozen_baseline import assert_frozen_base_constraints
 
 log = utils.get_logger(__name__)
 
@@ -53,6 +55,7 @@ def train(config):
     # Set seed for random number generators in pytorch, numpy and python.random
     if config.get("seed"):
         seed_everything(config.seed, workers=True)
+    assert_frozen_base_constraints(config)
 
     # Convert relative ckpt path to absolute path if necessary
     ckpt_path = config.trainer.get("resume_from_checkpoint")
@@ -76,7 +79,9 @@ def train(config):
             load_weight_from = os.path.join(
                 hydra.utils.get_original_cwd(), load_weight_from
             )
-        model = model.load_from_checkpoint(load_weight_from)
+        checkpoint = torch.load(load_weight_from, map_location="cpu")
+        state_dict = checkpoint.get("state_dict", checkpoint)
+        model.load_state_dict(state_dict, strict=True)
         print("Reload model weights from %s." % load_weight_from)
 
     # Init lightning callbacks

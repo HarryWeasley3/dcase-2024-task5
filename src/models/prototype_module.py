@@ -116,11 +116,44 @@ class PrototypeModule(LightningModule):
     def load_state_dict(self, state_dict, strict: bool = True):
         if strict:
             state_dict = dict(state_dict)
+            remapped = {}
+            for key, value in list(state_dict.items()):
+                if key.startswith("net.backbone."):
+                    remapped_key = key.replace("net.backbone.", "net.primary_encoder.backbone.", 1)
+                    remapped.setdefault(remapped_key, value)
+                elif key.startswith("net.proj."):
+                    remapped_key = key.replace("net.proj.", "net.primary_encoder.proj.", 1)
+                    remapped.setdefault(remapped_key, value)
+                elif key.startswith("net.time_pool."):
+                    remapped_key = key.replace("net.time_pool.", "net.primary_encoder.time_pool.", 1)
+                    remapped.setdefault(remapped_key, value)
+            for remapped_key, value in remapped.items():
+                if remapped_key not in state_dict:
+                    state_dict[remapped_key] = value
             current_state = super().state_dict()
+            for key in list(state_dict.keys()):
+                if key in current_state:
+                    continue
+                if key.startswith("net.backbone."):
+                    remapped_key = key.replace("net.backbone.", "net.primary_encoder.backbone.", 1)
+                    if remapped_key in current_state:
+                        del state_dict[key]
+                elif key.startswith("net.proj."):
+                    remapped_key = key.replace("net.proj.", "net.primary_encoder.proj.", 1)
+                    if remapped_key in current_state:
+                        del state_dict[key]
+                elif key.startswith("net.time_pool."):
+                    remapped_key = key.replace("net.time_pool.", "net.primary_encoder.time_pool.", 1)
+                    if remapped_key in current_state:
+                        del state_dict[key]
             for key, value in current_state.items():
                 if key.startswith("frame_ref_scorer.") and key not in state_dict:
                     state_dict[key] = value
         return super().load_state_dict(state_dict, strict=strict)
+
+    @staticmethod
+    def _is_backbone_parameter_name(name: str) -> bool:
+        return name.startswith("net.backbone.") or name.startswith("net.primary_encoder.backbone.")
 
     def forward(self, x: torch.Tensor):
         # with torch.no_grad():
@@ -1527,7 +1560,7 @@ class PrototypeModule(LightningModule):
         for name, param in self.named_parameters():
             if not param.requires_grad:
                 continue
-            if name.startswith("net.backbone."):
+            if self._is_backbone_parameter_name(name):
                 backbone_params.append(param)
             else:
                 head_params.append(param)
@@ -1817,8 +1850,7 @@ class PrototypeModule(LightningModule):
         return evaluate(evaluation_file, val_path, team_name, dataset, save_path)
 
     def _run_canonical_eval(self, dataset="VAL", alpha=0.9):
-        from src.utils.post_proc import post_processing as legacy_post_processing
-        from src.utils.post_proc_new import post_processing as fixed_length_post_processing
+        from src.utils.postprocessing_interface import run_postprocessing
 
         save_path = "%s" % alpha
         raw_evaluation_file = "%s/Eval_raw.csv" % alpha
@@ -1842,32 +1874,14 @@ class PrototypeModule(LightningModule):
             print("******************FROZEN EVAL RESULT*****************")
             print(raw_scores[0], "No_Post")
             return raw_scores[0]
-
-        if postproc_mode == "post_proc_new":
-            new_evaluation_file = (
-                f"{alpha}/Eval_{dataset}_canonical_postproc_new_{postproc_param:.2f}.csv"
-            )
-            fixed_length_post_processing(
-                self.hparams.path.eval_dir.rstrip("/") + "/",
-                raw_evaluation_file,
-                new_evaluation_file,
-                threshold_length=postproc_param,
-            )
-            log_name = f"FrozenEval_post_proc_new_{postproc_param:.2f}"
-        elif postproc_mode == "post_proc":
-            new_evaluation_file = (
-                f"{alpha}/Eval_{dataset}_canonical_postproc_{postproc_param:.2f}.csv"
-            )
-            legacy_post_processing(
-                self.hparams.path.eval_dir.rstrip("/") + "/",
-                raw_evaluation_file,
-                new_evaluation_file,
-                threshold=postproc_param,
-                min_duration_sec=0.1,
-            )
-            log_name = f"FrozenEval_post_proc_{postproc_param:.2f}"
-        else:
-            raise ValueError(f"Unsupported eval.postproc_mode: {postproc_mode}")
+        new_evaluation_file, log_name = run_postprocessing(
+            mode=postproc_mode,
+            val_path=self.hparams.path.eval_dir.rstrip("/") + "/",
+            raw_evaluation_file=raw_evaluation_file,
+            dataset=dataset,
+            param=postproc_param,
+            alpha=str(alpha),
+        )
 
         self._sanitize_prediction_csv(
             new_evaluation_file,

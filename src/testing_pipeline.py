@@ -12,6 +12,7 @@ from pytorch_lightning import (
 from pytorch_lightning.loggers import LightningLoggerBase
 
 from src import utils
+from src.utils.frozen_baseline import assert_frozen_base_constraints
 
 log = utils.get_logger(__name__)
 
@@ -51,6 +52,7 @@ def test(config: DictConfig):
     # Set seed for random number generators in pytorch, numpy and python.random
     if config.get("seed"):
         seed_everything(config.seed, workers=True)
+    assert_frozen_base_constraints(config)
 
     # Convert relative ckpt path to absolute path if necessary
     if not os.path.isabs(config.ckpt_path):
