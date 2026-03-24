@@ -1,0 +1,5 @@
+- train=False
+- test=True
+- features.feature_types=pcen
+- train_param.negative_train_contrast=false
+- train_param.load_weight_from=/home/llxxll/pyProj/dcase-t5/baselines/dcase2024_task5/logs/experiments/runs/baseline/2026-01-04_12-02-00/checkpoints/epoch_001_val_acc_0.95.ckpt

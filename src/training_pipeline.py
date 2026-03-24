@@ -17,6 +17,27 @@ from src import utils
 log = utils.get_logger(__name__)
 
 
+def _log_eval_baseline(config, prefix):
+    eval_cfg = config.eval_param
+    log.info(
+        "%s eval baseline: query_selection=%s, timeline_mode=%s, overlap_aggregation=%s, "
+        "query_batch_size=%s, low/high=%.2f/%.2f, peak_filtering=%s, median_filter_size=%s, "
+        "min_event_duration=%.3f, postproc=%s(%.2f)",
+        prefix,
+        getattr(eval_cfg, "query_selection_mode", "<missing>"),
+        getattr(eval_cfg, "timeline_mode", "<missing>"),
+        getattr(eval_cfg, "overlap_aggregation", "<missing>"),
+        getattr(eval_cfg, "query_batch_size", "<missing>"),
+        float(getattr(eval_cfg, "low_threshold", 0.0)),
+        float(getattr(eval_cfg, "high_threshold", 0.0)),
+        getattr(eval_cfg, "peak_filtering_enabled", "<missing>"),
+        getattr(eval_cfg, "median_filter_size", "<missing>"),
+        float(getattr(eval_cfg, "min_event_duration", 0.0)),
+        getattr(eval_cfg, "postproc_mode", "<missing>"),
+        float(getattr(eval_cfg, "postproc_param", 0.0)),
+    )
+
+
 def train(config):
 
     """Contains the training pipeline. Can additionally evaluate model on a testset, using best
@@ -43,6 +64,7 @@ def train(config):
     # Init lightning datamodule
     log.info(f"Instantiating datamodule <{config.datamodule._target_}>")
     datamodule: LightningDataModule = hydra.utils.instantiate(config.datamodule)
+    _log_eval_baseline(config, prefix="Canonical frozen")
 
     # Init lightning model
     log.info(f"Instantiating model <{config.model._target_}>")
@@ -105,14 +127,22 @@ def train(config):
 
     # Test the model
     if config.get("test"):
-        # if(config.trainer.limit_train_batches is not None and config.trainer.limit_train_batches <= 500):
-        #     ckpt_path = config.trainer.resume_from_checkpoint
-        # else:
-        ckpt_path = "best"
-        # ckpt_path = "/vol/research/dcase2022/project/hhlab/logs/experiments/runs/prototype_network/2022-05-18_21-38-46-with_validation_5/checkpoints/epoch_038_val_acc_0.95.ckpt"
+        ckpt_path = None
+        if config.get("train"):
+            checkpoint_callback = getattr(trainer, "checkpoint_callback", None)
+            best_model_path = getattr(checkpoint_callback, "best_model_path", "")
+            if best_model_path:
+                ckpt_path = best_model_path
+            else:
+                log.warning(
+                    "Best checkpoint not found after training; testing will use current in-memory weights."
+                )
         if not config.get("train") or config.trainer.get("fast_dev_run"):
             ckpt_path = None
-        log.info("Starting testing!")
+        log.info(
+            "Starting testing with checkpoint: %s",
+            ckpt_path if ckpt_path is not None else "<current weights>",
+        )
         trainer.test(
             model=model, datamodule=datamodule, ckpt_path=ckpt_path, verbose=False
         )

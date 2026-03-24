@@ -1,0 +1,2243 @@
+event_label	onset	offset	filename
+VAL@HB	196.35	199.2	R4_cleaned recording_13-10-17.csv
+VAL@HB	206.8	223.9	R4_cleaned recording_13-10-17.csv
+VAL@HB	228.65	254.3	R4_cleaned recording_13-10-17.csv
+VAL@HB	259.04999999999995	279.95	R4_cleaned recording_13-10-17.csv
+VAL@HB	283.75	298.0	R4_cleaned recording_13-10-17.csv
+VAL@HB	305.6	318.9	R4_cleaned recording_13-10-17.csv
+VAL@HB	323.65	339.79999999999995	R4_cleaned recording_13-10-17.csv
+VAL@HB	346.45	353.1	R4_cleaned recording_13-10-17.csv
+VAL@HB	360.7	376.85	R4_cleaned recording_13-10-17.csv
+VAL@HB	383.5	405.35	R4_cleaned recording_13-10-17.csv
+VAL@HB	409.15	425.3	R4_cleaned recording_13-10-17.csv
+VAL@HB	431.95	450.0	R4_cleaned recording_13-10-17.csv
+VAL@HB	457.6	487.05	R4_cleaned recording_13-10-17.csv
+VAL@HB	491.8	498.45	R4_cleaned recording_13-10-17.csv
+VAL@HB	505.1	517.45	R4_cleaned recording_13-10-17.csv
+VAL@HB	522.2	550.7	R4_cleaned recording_13-10-17.csv
+VAL@HB	557.3499999999999	571.5999999999999	R4_cleaned recording_13-10-17.csv
+VAL@HB	577.3	586.8	R4_cleaned recording_13-10-17.csv
+VAL@HB	121.69	123.65	R4_cleaned recording_16-10-17.csv
+VAL@HB	133.45	142.27	R4_cleaned recording_16-10-17.csv
+VAL@HB	151.09	156.97	R4_cleaned recording_16-10-17.csv
+VAL@HB	157.95	164.81	R4_cleaned recording_16-10-17.csv
+VAL@HB	165.79	166.76999999999998	R4_cleaned recording_16-10-17.csv
+VAL@HB	167.75	175.59	R4_cleaned recording_16-10-17.csv
+VAL@HB	176.57	177.55	R4_cleaned recording_16-10-17.csv
+VAL@HB	184.41	194.21	R4_cleaned recording_16-10-17.csv
+VAL@HB	195.19	196.17	R4_cleaned recording_16-10-17.csv
+VAL@HB	204.01	223.61	R4_cleaned recording_16-10-17.csv
+VAL@HB	231.45	232.43	R4_cleaned recording_16-10-17.csv
+VAL@HB	233.41	257.91	R4_cleaned recording_16-10-17.csv
+VAL@HB	268.69	294.17	R4_cleaned recording_16-10-17.csv
+VAL@HB	302.99	305.93	R4_cleaned recording_16-10-17.csv
+VAL@HB	306.91	309.85	R4_cleaned recording_16-10-17.csv
+VAL@HB	333.37	343.17	R4_cleaned recording_16-10-17.csv
+VAL@HB	345.13	353.95	R4_cleaned recording_16-10-17.csv
+VAL@HB	369.63	384.33	R4_cleaned recording_16-10-17.csv
+VAL@HB	391.19	392.17	R4_cleaned recording_16-10-17.csv
+VAL@HB	403.93	404.91	R4_cleaned recording_16-10-17.csv
+VAL@HB	412.75	416.67	R4_cleaned recording_16-10-17.csv
+VAL@HB	423.53	444.11	R4_cleaned recording_16-10-17.csv
+VAL@HB	448.03	454.89	R4_cleaned recording_16-10-17.csv
+VAL@HB	459.79	465.67	R4_cleaned recording_16-10-17.csv
+VAL@HB	475.47	487.23	R4_cleaned recording_16-10-17.csv
+VAL@HB	492.13	498.99	R4_cleaned recording_16-10-17.csv
+VAL@HB	502.91	522.51	R4_cleaned recording_16-10-17.csv
+VAL@HB	528.39	534.27	R4_cleaned recording_16-10-17.csv
+VAL@HB	538.19	543.09	R4_cleaned recording_16-10-17.csv
+VAL@HB	547.01	549.95	R4_cleaned recording_16-10-17.csv
+VAL@HB	550.9300000000001	564.65	R4_cleaned recording_16-10-17.csv
+VAL@HB	568.57	580.33	R4_cleaned recording_16-10-17.csv
+VAL@HB	583.27	603.85	R4_cleaned recording_16-10-17.csv
+VAL@HB	606.79	614.63	R4_cleaned recording_16-10-17.csv
+VAL@HB	616.59	620.51	R4_cleaned recording_16-10-17.csv
+VAL@HB	625.41	626.39	R4_cleaned recording_16-10-17.csv
+VAL@HB	633.25	636.19	R4_cleaned recording_16-10-17.csv
+VAL@HB	640.11	646.97	R4_cleaned recording_16-10-17.csv
+VAL@HB	76.91	87.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	89.66	108.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	109.16	112.16	R4_cleaned recording_17-10-17.csv
+VAL@HB	112.91	129.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	130.16	134.66	R4_cleaned recording_17-10-17.csv
+VAL@HB	136.16	139.16	R4_cleaned recording_17-10-17.csv
+VAL@HB	140.66	144.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	145.16	156.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	157.16	164.66	R4_cleaned recording_17-10-17.csv
+VAL@HB	167.66	181.16	R4_cleaned recording_17-10-17.csv
+VAL@HB	183.41	186.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	187.16	196.16	R4_cleaned recording_17-10-17.csv
+VAL@HB	198.41	200.66	R4_cleaned recording_17-10-17.csv
+VAL@HB	201.41	202.16	R4_cleaned recording_17-10-17.csv
+VAL@HB	206.66	214.91	R4_cleaned recording_17-10-17.csv
+VAL@HB	215.66	218.66	R4_cleaned recording_17-10-17.csv
+VAL@HB	219.41	222.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	223.16	226.16	R4_cleaned recording_17-10-17.csv
+VAL@HB	226.91	229.16	R4_cleaned recording_17-10-17.csv
+VAL@HB	232.16	237.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	238.16	240.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	241.16	241.91	R4_cleaned recording_17-10-17.csv
+VAL@HB	243.41	249.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	250.16	256.91	R4_cleaned recording_17-10-17.csv
+VAL@HB	261.41	262.91	R4_cleaned recording_17-10-17.csv
+VAL@HB	264.41	267.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	268.91	270.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	274.91	277.16	R4_cleaned recording_17-10-17.csv
+VAL@HB	277.91	278.66	R4_cleaned recording_17-10-17.csv
+VAL@HB	281.66	283.16	R4_cleaned recording_17-10-17.csv
+VAL@HB	289.91	295.91	R4_cleaned recording_17-10-17.csv
+VAL@HB	296.66	297.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	298.16	319.91	R4_cleaned recording_17-10-17.csv
+VAL@HB	323.66	327.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	328.16	328.91	R4_cleaned recording_17-10-17.csv
+VAL@HB	329.66	332.66	R4_cleaned recording_17-10-17.csv
+VAL@HB	333.41	334.16	R4_cleaned recording_17-10-17.csv
+VAL@HB	335.66	336.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	337.16	345.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	346.91	361.16	R4_cleaned recording_17-10-17.csv
+VAL@HB	361.91	362.66	R4_cleaned recording_17-10-17.csv
+VAL@HB	363.41	366.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	370.16	371.66	R4_cleaned recording_17-10-17.csv
+VAL@HB	374.66	395.66	R4_cleaned recording_17-10-17.csv
+VAL@HB	397.16	401.66	R4_cleaned recording_17-10-17.csv
+VAL@HB	407.66	409.16	R4_cleaned recording_17-10-17.csv
+VAL@HB	415.16	415.91	R4_cleaned recording_17-10-17.csv
+VAL@HB	421.16	421.91	R4_cleaned recording_17-10-17.csv
+VAL@HB	427.91	430.16	R4_cleaned recording_17-10-17.csv
+VAL@HB	430.91	432.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	437.66	439.91	R4_cleaned recording_17-10-17.csv
+VAL@HB	446.66	447.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	448.91	451.91	R4_cleaned recording_17-10-17.csv
+VAL@HB	455.66	459.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	460.91	464.66	R4_cleaned recording_17-10-17.csv
+VAL@HB	465.41	468.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	469.16	470.66	R4_cleaned recording_17-10-17.csv
+VAL@HB	476.66	481.16	R4_cleaned recording_17-10-17.csv
+VAL@HB	484.16	486.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	490.91	494.66	R4_cleaned recording_17-10-17.csv
+VAL@HB	501.41	502.16	R4_cleaned recording_17-10-17.csv
+VAL@HB	502.91	517.16	R4_cleaned recording_17-10-17.csv
+VAL@HB	517.91	521.66	R4_cleaned recording_17-10-17.csv
+VAL@HB	523.91	528.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	530.66	531.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	532.16	532.91	R4_cleaned recording_17-10-17.csv
+VAL@HB	533.66	537.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	538.91	543.41	R4_cleaned recording_17-10-17.csv
+VAL@HB	544.16	550.16	R4_cleaned recording_17-10-17.csv
+VAL@HB	552.41	557.66	R4_cleaned recording_17-10-17.csv
+VAL@HB	558.41	559.16	R4_cleaned recording_17-10-17.csv
+VAL@HB	561.41	563.66	R4_cleaned recording_17-10-17.csv
+VAL@HB	229.97	232.82	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	239.47	243.27	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	258.47	270.82	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	274.62	286.02	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	296.47	332.57	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	333.52	352.52	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	356.32	364.87	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	368.67	378.17	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	379.12	393.37	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	394.32	396.22	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	397.17	404.77	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	406.67	423.77	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	426.62	438.02	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	440.87	447.52	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	449.42	466.52	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	468.42	475.07	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	476.02	485.52	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	487.42	523.52	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	524.47	533.02	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	534.92	547.27	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	549.17	558.67	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	560.57	569.12	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	570.07	588.12	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	589.07	595.72	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	596.67	605.22	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	607.12	613.77	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	614.72	629.92	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	630.87	674.57	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	677.42	680.27	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	684.07	700.22	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	702.12	716.37	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	720.17	742.02	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	746.77	755.32	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	757.22	761.02	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	761.97	763.87	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	765.77	774.32	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	775.27	784.77	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	786.6700000000001	801.87	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	804.72	815.1700000000001	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	816.12	817.07	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	818.02	836.07	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	837.97	845.57	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	847.47	856.02	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	857.9200000000001	864.57	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	866.47	873.12	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	81.06	85.02	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	87.66	98.22	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	98.88	110.1	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	111.42	113.4	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	114.06	115.38	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	116.04	116.7	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	117.36	118.02	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	121.98	131.22	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	131.88	137.16	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	137.82	138.48000000000002	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	141.78	143.76	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	144.42000000000002	149.7	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	153.0	158.28	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	159.60000000000002	161.57999999999998	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	162.9	175.44	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	178.07999999999998	184.68	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	185.34	195.9	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	196.56	215.04	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	217.02	229.56	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	230.88	244.74	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	245.4	250.02	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	252.0	256.62	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	257.94	258.6	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	259.26	260.58000000000004	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	262.56	272.46000000000004	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	273.12	280.38	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	282.36	291.6	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	292.26	296.22	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	297.54	300.18	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	305.46000000000004	310.08000000000004	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	310.74	311.4	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	312.06	318.66	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	319.32	325.92	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	326.58000000000004	329.22	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	332.52	341.1	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	341.76	342.42	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	343.08	343.74	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	344.4	354.96	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	355.62	356.28000000000003	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	356.94	370.8	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	371.46	375.42	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	379.38	380.04	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	380.7	382.68	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	383.34	415.02	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	417.66	418.32	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	418.98	429.54	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	430.2	455.28	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	455.94	457.26	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	457.92	460.56	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	461.22	464.52	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	465.84	472.44	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	473.76	475.74	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	477.06	482.34	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	483.0	486.3	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	488.94	497.52	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	498.18	504.12	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	504.78	506.76	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	509.4	514.02	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	516.0	529.2	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	531.1800000000001	533.8199999999999	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	534.48	536.46	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	537.12	543.06	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	543.72	557.5799999999999	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	558.9	562.2	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	564.1800000000001	566.1600000000001	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	567.48	574.74	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	583.3199999999999	583.98	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	584.64	593.22	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	593.8800000000001	597.1800000000001	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	598.5	615.0	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	615.6600000000001	627.54	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	628.8599999999999	633.48	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	634.8	636.1199999999999	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	636.78	638.0999999999999	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	638.76	643.3800000000001	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	644.04	647.3399999999999	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	648.6600000000001	660.54	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	662.52	663.1800000000001	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	666.48	672.4200000000001	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	673.74	681.0	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	681.6600000000001	682.3199999999999	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	684.3	686.28	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	687.5999999999999	688.9200000000001	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	690.24	692.22	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	692.8800000000001	706.74	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	708.72	709.3800000000001	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	710.04	715.98	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	717.3	720.5999999999999	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	721.9200000000001	723.9000000000001	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	724.56	725.22	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	726.54	730.5	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	736.44	737.0999999999999	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	737.76	740.4000000000001	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	741.06	754.26	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	754.9200000000001	758.8800000000001	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	761.52	770.76	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	771.4200000000001	779.3399999999999	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	780.6600000000001	787.9200000000001	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	788.5799999999999	789.24	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	790.56	801.1199999999999	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	72.4	81.64	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	83.62	85.60000000000001	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	86.26	98.14	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	98.8	107.38	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	109.36	122.56	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	123.22	127.18	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	131.14	134.44	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	136.42000000000002	141.7	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	142.36	146.98000000000002	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	147.64	170.08	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	170.74	171.4	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	172.06	181.96	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	182.62	192.52	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	193.84	196.48	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	197.14	197.8	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	198.46	207.7	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	208.36	215.62	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	216.28	236.08	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	236.74	244.66	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	246.64	279.64	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	280.3	293.5	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	294.16	335.74	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	336.4	344.98	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	345.64	364.78	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	365.44000000000005	387.22	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	388.54	389.2000000000001	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	389.86	399.1	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	400.42	403.06000000000006	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	403.72	428.14	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	428.8	457.18	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	457.84	479.62	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	482.26	482.92	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	483.58	489.52	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	490.18	544.3	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	545.62	553.54	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	554.2	566.74	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	568.0600000000001	575.32	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	575.98	592.48	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	595.12	608.3199999999999	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	608.98	622.18	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	622.84	624.8199999999999	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	625.48	643.9599999999999	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	645.28	664.42	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	665.74	669.04	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	670.36	673.0	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	673.66	676.3	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	676.9599999999999	688.18	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	688.84	696.76	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	697.42	704.02	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	706.66	713.92	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	715.24	717.88	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	718.54	752.1999999999999	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	752.86	759.4599999999999	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	760.12	763.42	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	764.0799999999999	790.48	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	791.14	793.78	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	794.4399999999999	795.1	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	797.0799999999999	800.38	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	801.04	826.12	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	827.4399999999999	843.9399999999999	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	845.26	845.92	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	846.5799999999999	848.56	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	849.22	865.72	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	866.38	872.3199999999999	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	872.98	900.6999999999999	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	88.36	92.71	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	96.19	97.06	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	97.93	98.8	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	100.54	117.07	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	117.94	120.55	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	121.42	126.64	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	127.51	148.39	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	151.0	154.48000000000002	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	156.22	160.57	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	161.44	171.88	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	173.62	180.58	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	181.45	229.3	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	230.17	239.74	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	241.48	246.7	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	248.44	251.92	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	252.79	259.75	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	262.36	268.45	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	269.32	275.41	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	277.15	282.37	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	284.11	290.2	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	291.07	298.9	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	299.77	302.38	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	303.25	304.12	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	304.99	309.34	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	312.82	322.39	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	323.26	331.09	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	334.57	342.4	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	343.27	349.36	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	351.97	361.54	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	364.15	374.59	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	376.33	387.64	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	388.51	398.08	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	401.56	412.87	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	413.74	415.48	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	416.35	440.71	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	441.58	449.41	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	450.28	460.72	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	465.94	476.38	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	477.25	487.69	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	488.56	517.27	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	518.14	531.1899999999999	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	532.93	546.85	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	548.59	558.16	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	559.03	565.99	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	567.73	573.8199999999999	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	575.56	586.0	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	588.61	601.66	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	602.53	611.23	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	612.97	615.58	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	616.45	631.24	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	632.11	636.46	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	638.2	639.07	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	639.94	655.6	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	657.34	665.17	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	668.65	671.26	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	672.13	678.22	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	679.09	686.92	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	688.66	693.88	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	695.62	701.71	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	703.45	713.02	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	714.76	715.63	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	716.5	717.37	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	718.24	726.07	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	727.8100000000001	731.29	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	732.16	743.47	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	744.34	748.69	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	749.5600000000001	760.0	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	760.87	761.74	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	766.09	770.44	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	773.0500000000001	780.88	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	785.23	813.07	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	815.6800000000001	819.16	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	821.77	828.73	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	831.34	834.82	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	837.4300000000001	848.74	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	849.61	855.7	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	859.1800000000001	862.66	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	865.27	869.62	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	871.36	874.84	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	878.32	880.0600000000001	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	881.8000000000001	883.54	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	885.28	894.85	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	898.33	907.9	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	908.77	915.73	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	920.95	927.91	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	930.52	961.84	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	962.71	968.8	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	970.54	972.28	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	974.02	974.89	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	975.76	983.59	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	984.46	990.55	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	993.16	1000.12	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1002.73	1010.56	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	81.52	86.64999999999999	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	89.5	102.04	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	103.75	106.03	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	110.02	119.71	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	121.99	133.95999999999998	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	134.53	135.1	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	135.67	141.94	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	145.93	147.64	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	149.35	151.06	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	153.91	155.62	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	157.89999999999998	158.47	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	159.04	159.61	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	160.18	164.74	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	165.31	165.88	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	167.01999999999998	172.14999999999998	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	173.29	178.99	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	180.13	193.81	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	196.09	197.8	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	198.94	200.65	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	201.79	202.36	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	202.93	208.06	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	208.63	215.47	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	217.75	220.6	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	221.17	237.13	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	238.27	243.4	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	244.54	247.39	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	247.96	248.53	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	250.81	254.23	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	256.51	266.2	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	268.48	273.04	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	275.32	281.02	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	283.87	287.29	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	290.14	295.27	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	295.84	300.4	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	301.54	308.38	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	311.23	323.77	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	324.34	332.89	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	334.6	335.74	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	336.31	339.16	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	339.73	346.57	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	348.85	360.82	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	363.1	366.52	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	367.09	369.37	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	369.94	370.51	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	371.08	381.91	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	384.76	385.33	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	387.04	389.32	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	391.6	397.3	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	399.01	404.71	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	408.13	424.66	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	426.94	432.07	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	434.92	443.47	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	445.18	447.46	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	449.17	455.44	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	456.01	459.43	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	460.0	469.12	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	470.26	479.95	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	482.23	491.92	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	494.77	497.62	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	501.61	517.57	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	518.71	530.11	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	530.6800000000001	531.25	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	534.67	536.38	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	536.95	540.37	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	541.51	547.21	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	548.35	557.47	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	559.75	570.58	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	571.72	579.7	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	581.41	591.1	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	593.9499999999999	602.5	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	605.35	607.63	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	608.77	609.34	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	609.91	616.75	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	617.3199999999999	630.43	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	632.14	640.6899999999999	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	641.26	654.37	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	655.51	656.65	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	657.22	664.06	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	665.1999999999999	682.87	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	685.15	686.29	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	687.43	695.41	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	695.98	705.67	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	707.9499999999999	715.36	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	717.0699999999999	721.06	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	723.34	727.9	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	730.75	740.4399999999999	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	742.15	747.28	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	749.56	752.98	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	754.6899999999999	764.9499999999999	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	765.52	766.09	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	767.8	772.36	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	773.5	776.35	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	778.63	780.91	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	782.05	786.04	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	787.75	799.15	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	800.86	806.56	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	807.6999999999999	820.24	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	822.52	829.36	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	829.93	831.0699999999999	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	834.49	844.75	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	846.46	860.14	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	862.42	868.6899999999999	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	870.97	886.93	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	888.64	897.1899999999999	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	898.3299999999999	910.87	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	912.58	918.85	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	919.42	919.99	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	921.7	923.41	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	925.12	925.69	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	926.26	929.11	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	930.82	941.65	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	943.93	950.77	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	952.48	962.17	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	963.31	971.86	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	975.28	985.54	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	986.11	988.39	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	991.24	998.65	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1000.93	1003.21	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1003.78	1006.63	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1007.77	1016.32	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1017.46	1024.87	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1026.58	1027.15	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1027.72	1031.71	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1032.85	1036.84	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1038.55	1043.11	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1044.82	1049.38	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1050.52	1056.22	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1057.93	1066.48	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1067.62	1068.19	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1069.33	1078.45	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1079.59	1084.15	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1084.72	1091.56	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1092.7	1099.54	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1101.25	1112.08	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1115.5	1116.07	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1117.78	1119.49	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1121.77	1127.47	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1128.61	1146.28	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1149.13	1150.84	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1151.41	1151.98	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1153.12	1154.26	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1156.54	1161.1	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1162.24	1162.81	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1163.38	1167.94	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1170.22	1171.36	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1173.07	1178.77	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1180.48	1185.61	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1191.31	1193.59	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	93.47	100.13	file_423_487.csv
+VAL@HB	102.35	112.71	file_423_487.csv
+VAL@HB	114.19	118.63	file_423_487.csv
+VAL@HB	119.37	120.11	file_423_487.csv
+VAL@HB	122.33	125.29	file_423_487.csv
+VAL@HB	126.77	128.99	file_423_487.csv
+VAL@HB	131.95	146.75	file_423_487.csv
+VAL@HB	150.45	158.59	file_423_487.csv
+VAL@HB	160.81	173.39	file_423_487.csv
+VAL@HB	174.87	180.79	file_423_487.csv
+VAL@HB	183.75	193.37	file_423_487.csv
+VAL@HB	194.85	205.95	file_423_487.csv
+VAL@HB	208.17	222.23	file_423_487.csv
+VAL@HB	224.45	229.63	file_423_487.csv
+VAL@HB	234.07	236.29	file_423_487.csv
+VAL@HB	237.03	237.77	file_423_487.csv
+VAL@HB	238.51	245.17	file_423_487.csv
+VAL@HB	245.91	246.65	file_423_487.csv
+VAL@HB	249.61	267.37	file_423_487.csv
+VAL@HB	269.59000000000003	276.25	file_423_487.csv
+VAL@HB	276.99	282.91	file_423_487.csv
+VAL@HB	285.87	292.53	file_423_487.csv
+VAL@HB	299.19	302.89	file_423_487.csv
+VAL@HB	305.85	313.25	file_423_487.csv
+VAL@HB	315.47	325.09000000000003	file_423_487.csv
+VAL@HB	326.57	333.97	file_423_487.csv
+VAL@HB	338.41	349.51	file_423_487.csv
+VAL@HB	350.99	360.61	file_423_487.csv
+VAL@HB	362.83	370.97	file_423_487.csv
+VAL@HB	373.93	381.33	file_423_487.csv
+VAL@HB	384.29	393.91	file_423_487.csv
+VAL@HB	396.87	407.97	file_423_487.csv
+VAL@HB	410.93	423.51	file_423_487.csv
+VAL@HB	426.47	435.35	file_423_487.csv
+VAL@HB	438.31	450.15	file_423_487.csv
+VAL@HB	453.11	460.51	file_423_487.csv
+VAL@HB	461.25	462.73	file_423_487.csv
+VAL@HB	466.43	479.01	file_423_487.csv
+VAL@HB	484.19000000000005	493.0700000000001	file_423_487.csv
+VAL@HB	495.29	504.17	file_423_487.csv
+VAL@HB	505.65	516.01	file_423_487.csv
+VAL@HB	518.97	526.37	file_423_487.csv
+VAL@HB	527.85	534.51	file_423_487.csv
+VAL@HB	535.99	536.73	file_423_487.csv
+VAL@HB	537.47	543.39	file_423_487.csv
+VAL@HB	544.87	555.23	file_423_487.csv
+VAL@HB	557.45	560.41	file_423_487.csv
+VAL@HB	563.37	575.95	file_423_487.csv
+VAL@HB	578.91	587.79	file_423_487.csv
+VAL@HB	591.49	601.11	file_423_487.csv
+VAL@HB	604.07	616.65	file_423_487.csv
+VAL@HB	618.13	623.3100000000001	file_423_487.csv
+VAL@HB	625.53	633.6700000000001	file_423_487.csv
+VAL@HB	635.15	646.99	file_423_487.csv
+VAL@HB	649.21	655.87	file_423_487.csv
+VAL@HB	659.57	678.07	file_423_487.csv
+VAL@HB	680.2900000000001	689.9100000000001	file_423_487.csv
+VAL@HB	694.35	701.75	file_423_487.csv
+VAL@HB	703.23	714.33	file_423_487.csv
+VAL@HB	715.8100000000001	723.21	file_423_487.csv
+VAL@HB	724.69	732.09	file_423_487.csv
+VAL@HB	735.0500000000001	742.45	file_423_487.csv
+VAL@HB	743.19	749.11	file_423_487.csv
+VAL@HB	73.16	77.11999999999999	file_97_113.csv
+VAL@HB	79.75999999999999	80.64	file_97_113.csv
+VAL@HB	81.52	81.96	file_97_113.csv
+VAL@HB	84.16	93.4	file_97_113.csv
+VAL@HB	94.72	112.32	file_97_113.csv
+VAL@HB	114.08	114.96	file_97_113.csv
+VAL@HB	116.72	117.6	file_97_113.csv
+VAL@HB	118.04	122.0	file_97_113.csv
+VAL@HB	122.88	127.28	file_97_113.csv
+VAL@HB	128.6	133.44	file_97_113.csv
+VAL@HB	134.76	142.68	file_97_113.csv
+VAL@HB	144.88	148.84	file_97_113.csv
+VAL@HB	150.16	154.56	file_97_113.csv
+VAL@HB	155.44	162.48	file_97_113.csv
+VAL@HB	162.92000000000002	167.32	file_97_113.csv
+VAL@HB	167.76	174.36	file_97_113.csv
+VAL@HB	174.8	175.24	file_97_113.csv
+VAL@HB	178.32	185.36	file_97_113.csv
+VAL@HB	187.12	187.56	file_97_113.csv
+VAL@HB	188.44	189.76	file_97_113.csv
+VAL@HB	190.2	192.4	file_97_113.csv
+VAL@HB	194.16	196.8	file_97_113.csv
+VAL@HB	197.24	199.0	file_97_113.csv
+VAL@HB	207.8	208.68	file_97_113.csv
+VAL@HB	211.32	211.76	file_97_113.csv
+VAL@HB	212.2	212.64	file_97_113.csv
+VAL@HB	215.72	216.16	file_97_113.csv
+VAL@HB	217.92	221.88	file_97_113.csv
+VAL@HB	222.76	224.52	file_97_113.csv
+VAL@HB	226.28	226.72	file_97_113.csv
+VAL@HB	227.6	228.92	file_97_113.csv
+VAL@HB	229.36	230.24	file_97_113.csv
+VAL@HB	231.56	232.0	file_97_113.csv
+VAL@HB	232.44	232.88	file_97_113.csv
+VAL@HB	234.2	235.08	file_97_113.csv
+VAL@HB	236.84	237.28	file_97_113.csv
+VAL@HB	243.88	244.76	file_97_113.csv
+VAL@HB	245.2	245.64	file_97_113.csv
+VAL@HB	246.08	247.4	file_97_113.csv
+VAL@HB	247.84	248.72	file_97_113.csv
+VAL@HB	249.16	249.6	file_97_113.csv
+VAL@HB	256.64	257.52	file_97_113.csv
+VAL@HB	258.4	259.28	file_97_113.csv
+VAL@HB	259.72	260.16	file_97_113.csv
+VAL@HB	263.24	264.12	file_97_113.csv
+VAL@HB	266.32	266.76	file_97_113.csv
+VAL@HB	273.79999999999995	274.24	file_97_113.csv
+VAL@HB	274.68	275.12	file_97_113.csv
+VAL@HB	275.56	276.0	file_97_113.csv
+VAL@HB	276.88	277.76	file_97_113.csv
+VAL@HB	278.64	280.84000000000003	file_97_113.csv
+VAL@HB	281.28	282.16	file_97_113.csv
+VAL@HB	283.04	283.48	file_97_113.csv
+VAL@HB	284.79999999999995	285.24	file_97_113.csv
+VAL@HB	286.56	287.0	file_97_113.csv
+VAL@HB	287.44	287.88	file_97_113.csv
+VAL@HB	288.76	289.64	file_97_113.csv
+VAL@HB	290.96000000000004	291.4	file_97_113.csv
+VAL@HB	292.28	292.72	file_97_113.csv
+VAL@HB	294.92	295.79999999999995	file_97_113.csv
+VAL@HB	297.12	298.0	file_97_113.csv
+VAL@HB	305.04	305.48	file_97_113.csv
+VAL@HB	310.76	311.64	file_97_113.csv
+VAL@HB	312.52	312.96000000000004	file_97_113.csv
+VAL@HB	316.92	317.36	file_97_113.csv
+VAL@HB	319.56	320.0	file_97_113.csv
+VAL@HB	321.32	322.64	file_97_113.csv
+VAL@HB	326.6	327.48	file_97_113.csv
+VAL@HB	328.79999999999995	329.24	file_97_113.csv
+VAL@HB	331.0	331.43999999999994	file_97_113.csv
+VAL@HB	333.20000000000005	333.64	file_97_113.csv
+VAL@HB	334.52	335.84000000000003	file_97_113.csv
+VAL@HB	337.6	338.04	file_97_113.csv
+VAL@HB	338.48	338.92	file_97_113.csv
+VAL@HB	341.12	342.0	file_97_113.csv
+VAL@HB	345.08000000000004	345.52	file_97_113.csv
+VAL@HB	348.6	349.04	file_97_113.csv
+VAL@HB	349.48	349.92	file_97_113.csv
+VAL@HB	350.79999999999995	351.24	file_97_113.csv
+VAL@HB	353.0	353.43999999999994	file_97_113.csv
+VAL@HB	354.32000000000005	354.76	file_97_113.csv
+VAL@HB	355.20000000000005	357.84000000000003	file_97_113.csv
+VAL@HB	358.28	358.72	file_97_113.csv
+VAL@HB	360.04	360.48	file_97_113.csv
+VAL@HB	364.44	364.88	file_97_113.csv
+VAL@HB	365.3200000000001	365.76	file_97_113.csv
+VAL@HB	371.48	371.92	file_97_113.csv
+VAL@HB	372.36	372.8	file_97_113.csv
+VAL@HB	373.68	374.56	file_97_113.csv
+VAL@HB	376.3200000000001	376.76	file_97_113.csv
+VAL@HB	381.6	382.48	file_97_113.csv
+VAL@HB	389.96	391.28	file_97_113.csv
+VAL@HB	391.72	393.04	file_97_113.csv
+VAL@HB	397.0	397.44	file_97_113.csv
+VAL@HB	398.3200000000001	400.08	file_97_113.csv
+VAL@HB	401.4	402.28	file_97_113.csv
+VAL@HB	404.04	404.48	file_97_113.csv
+VAL@HB	404.92	407.12	file_97_113.csv
+VAL@HB	408.88	409.76	file_97_113.csv
+VAL@HB	411.52	412.4	file_97_113.csv
+VAL@HB	414.16	414.6	file_97_113.csv
+VAL@HB	417.24	418.56	file_97_113.csv
+VAL@HB	431.76	432.2000000000001	file_97_113.csv
+VAL@HB	435.28	436.16	file_97_113.csv
+VAL@HB	436.6	439.24	file_97_113.csv
+VAL@HB	440.56	441.88	file_97_113.csv
+VAL@HB	444.96	447.16	file_97_113.csv
+VAL@HB	448.04	449.36	file_97_113.csv
+VAL@HB	449.8	450.24	file_97_113.csv
+VAL@HB	450.68	451.56	file_97_113.csv
+VAL@HB	452.0	453.3200000000001	file_97_113.csv
+VAL@HB	453.76	455.96	file_97_113.csv
+VAL@HB	456.84	457.72	file_97_113.csv
+VAL@HB	458.6	462.56	file_97_113.csv
+VAL@HB	464.76	465.2000000000001	file_97_113.csv
+VAL@HB	466.08	468.28	file_97_113.csv
+VAL@HB	468.72	469.6	file_97_113.csv
+VAL@HB	470.92	471.8	file_97_113.csv
+VAL@HB	472.68	474.0	file_97_113.csv
+VAL@HB	474.88	475.3200000000001	file_97_113.csv
+VAL@HB	475.76	481.48	file_97_113.csv
+VAL@HB	481.92	486.76	file_97_113.csv
+VAL@HB	487.2000000000001	488.08	file_97_113.csv
+VAL@HB	503.92	507.88	file_97_113.csv
+VAL@HB	509.2000000000001	511.84	file_97_113.csv
+VAL@HB	512.28	513.16	file_97_113.csv
+VAL@HB	514.48	515.36	file_97_113.csv
+VAL@HB	516.24	523.72	file_97_113.csv
+VAL@HB	525.92	527.68	file_97_113.csv
+VAL@HB	528.56	529.0	file_97_113.csv
+VAL@HB	529.88	530.32	file_97_113.csv
+VAL@HB	531.2	532.08	file_97_113.csv
+VAL@HB	532.52	535.16	file_97_113.csv
+VAL@HB	536.48	537.8	file_97_113.csv
+VAL@HB	538.24	538.68	file_97_113.csv
+VAL@HB	540.4399999999999	541.32	file_97_113.csv
+VAL@HB	541.76	543.08	file_97_113.csv
+VAL@HB	545.28	546.16	file_97_113.csv
+VAL@HB	547.92	548.8	file_97_113.csv
+VAL@HB	550.12	551.4399999999999	file_97_113.csv
+VAL@HB	551.88	554.52	file_97_113.csv
+VAL@HB	555.84	558.04	file_97_113.csv
+VAL@HB	559.8	560.68	file_97_113.csv
+VAL@HB	562.4399999999999	562.88	file_97_113.csv
+VAL@HB	563.32	564.2	file_97_113.csv
+VAL@HB	573.0	573.4399999999999	file_97_113.csv
+VAL@HB	575.64	576.08	file_97_113.csv
+VAL@HB	577.4	577.84	file_97_113.csv
+VAL@HB	581.36	582.24	file_97_113.csv
+VAL@HB	583.12	583.56	file_97_113.csv
+VAL@HB	584.0	584.88	file_97_113.csv
+VAL@HB	585.3199999999999	589.28	file_97_113.csv
+VAL@HB	591.04	591.92	file_97_113.csv
+VAL@HB	592.8	593.68	file_97_113.csv
+VAL@HB	594.56	595.0	file_97_113.csv
+VAL@HB	595.4399999999999	595.88	file_97_113.csv
+VAL@HB	596.3199999999999	598.0799999999999	file_97_113.csv
+VAL@HB	598.52	604.24	file_97_113.csv
+VAL@HB	604.68	606.0	file_97_113.csv
+VAL@HB	607.3199999999999	607.76	file_97_113.csv
+VAL@HB	608.1999999999999	609.9599999999999	file_97_113.csv
+VAL@HB	610.4	610.8399999999999	file_97_113.csv
+VAL@HB	614.8	616.56	file_97_113.csv
+VAL@HB	618.76	620.52	file_97_113.csv
+VAL@HB	621.8399999999999	624.04	file_97_113.csv
+VAL@HB	624.48	625.36	file_97_113.csv
+VAL@HB	625.8	626.24	file_97_113.csv
+VAL@HB	627.56	632.4	file_97_113.csv
+VAL@HB	633.28	633.7199999999999	file_97_113.csv
+VAL@HB	634.16	634.6	file_97_113.csv
+VAL@HB	635.04	636.36	file_97_113.csv
+VAL@HB	637.68	639.0	file_97_113.csv
+VAL@HB	639.4399999999999	640.3199999999999	file_97_113.csv
+VAL@HB	650.0	650.4399999999999	file_97_113.csv
+VAL@HB	654.4	654.8399999999999	file_97_113.csv
+VAL@HB	657.92	658.8	file_97_113.csv
+VAL@HB	664.9599999999999	665.8399999999999	file_97_113.csv
+VAL@HB	666.7199999999999	667.6	file_97_113.csv
+VAL@HB	668.48	671.12	file_97_113.csv
+VAL@HB	672.4399999999999	673.76	file_97_113.csv
+VAL@HB	675.0799999999999	676.4	file_97_113.csv
+VAL@HB	680.8	681.24	file_97_113.csv
+VAL@HB	683.4399999999999	683.88	file_97_113.csv
+VAL@HB	684.76	687.4	file_97_113.csv
+VAL@HB	690.48	691.8	file_97_113.csv
+VAL@HB	697.9599999999999	698.4	file_97_113.csv
+VAL@HB	698.8399999999999	699.28	file_97_113.csv
+VAL@HB	706.3199999999999	706.76	file_97_113.csv
+VAL@HB	707.1999999999999	707.64	file_97_113.csv
+VAL@HB	708.0799999999999	711.16	file_97_113.csv
+VAL@HB	711.6	712.04	file_97_113.csv
+VAL@HB	715.12	715.56	file_97_113.csv
+VAL@HB	717.3199999999999	719.0799999999999	file_97_113.csv
+VAL@HB	719.9599999999999	723.92	file_97_113.csv
+VAL@HB	725.68	726.56	file_97_113.csv
+VAL@HB	727.88	728.76	file_97_113.csv
+VAL@HB	744.6	745.04	file_97_113.csv
+VAL@HB	745.92	746.36	file_97_113.csv
+VAL@HB	747.68	749.4399999999999	file_97_113.csv
+VAL@HB	752.0799999999999	755.6	file_97_113.csv
+VAL@HB	756.04	756.92	file_97_113.csv
+VAL@HB	758.24	760.0	file_97_113.csv
+VAL@HB	760.4399999999999	760.88	file_97_113.csv
+VAL@HB	763.0799999999999	763.52	file_97_113.csv
+VAL@HB	763.9599999999999	765.28	file_97_113.csv
+VAL@HB	765.7199999999999	766.6	file_97_113.csv
+VAL@HB	768.36	769.24	file_97_113.csv
+VAL@HB	770.56	773.1999999999999	file_97_113.csv
+VAL@HB	773.64	774.9599999999999	file_97_113.csv
+VAL@HB	775.4	777.16	file_97_113.csv
+VAL@HB	779.8	780.24	file_97_113.csv
+VAL@HB	781.12	782.0	file_97_113.csv
+VAL@HB	785.52	787.28	file_97_113.csv
+VAL@HB	809.28	809.7199999999999	file_97_113.csv
+VAL@HB	811.04	811.48	file_97_113.csv
+VAL@HB	811.92	812.36	file_97_113.csv
+VAL@HB	813.68	816.3199999999999	file_97_113.csv
+VAL@HB	817.64	823.8	file_97_113.csv
+VAL@HB	825.12	825.56	file_97_113.csv
+VAL@HB	826.0	826.88	file_97_113.csv
+VAL@HB	827.3199999999999	827.76	file_97_113.csv
+VAL@HB	828.1999999999999	828.64	file_97_113.csv
+VAL@HB	829.9599999999999	831.7199999999999	file_97_113.csv
+VAL@HB	833.48	833.92	file_97_113.csv
+VAL@HB	836.56	837.0	file_97_113.csv
+VAL@HB	837.4399999999999	838.76	file_97_113.csv
+VAL@HB	841.4	843.16	file_97_113.csv
+VAL@HB	843.6	844.04	file_97_113.csv
+VAL@HB	848.4399999999999	849.3199999999999	file_97_113.csv
+VAL@HB	849.76	850.64	file_97_113.csv
+VAL@HB	851.0799999999999	853.28	file_97_113.csv
+VAL@HB	853.7199999999999	854.6	file_97_113.csv
+VAL@HB	855.92	857.68	file_97_113.csv
+VAL@ME	15.9	16.1	ME1.csv
+VAL@ME	16.35	16.65	ME1.csv
+VAL@ME	16.75	17.0	ME1.csv
+VAL@ME	17.05	17.3	ME1.csv
+VAL@ME	17.9	18.35	ME1.csv
+VAL@ME	21.25	21.5	ME1.csv
+VAL@ME	25.15	25.4	ME1.csv
+VAL@ME	26.35	26.75	ME1.csv
+VAL@ME	26.85	27.1	ME1.csv
+VAL@ME	27.15	27.65	ME1.csv
+VAL@ME	29.45	29.85	ME1.csv
+VAL@ME	30.55	31.0	ME1.csv
+VAL@ME	31.2	31.55	ME1.csv
+VAL@ME	35.95	36.6	ME1.csv
+VAL@ME	37.35	37.7	ME1.csv
+VAL@ME	39.35	39.7	ME1.csv
+VAL@ME	39.75	40.0	ME1.csv
+VAL@ME	40.05	40.3	ME1.csv
+VAL@ME	41.6	42.2	ME1.csv
+VAL@ME	53.6	54.15	ME1.csv
+VAL@ME	57.9	58.3	ME1.csv
+VAL@ME	70.35	70.65	ME1.csv
+VAL@ME	87.15	87.4	ME1.csv
+VAL@ME	87.55	87.75	ME1.csv
+VAL@ME	88.0	88.8	ME1.csv
+VAL@ME	88.95	89.15	ME1.csv
+VAL@ME	89.2	89.4	ME1.csv
+VAL@ME	89.55	89.85	ME1.csv
+VAL@ME	89.9	90.5	ME1.csv
+VAL@ME	90.55	91.45	ME1.csv
+VAL@ME	91.7	92.0	ME1.csv
+VAL@ME	92.35	92.7	ME1.csv
+VAL@ME	92.75	93.05	ME1.csv
+VAL@ME	93.4	93.65	ME1.csv
+VAL@ME	94.05	94.45	ME1.csv
+VAL@ME	94.6	94.9	ME1.csv
+VAL@ME	95.4	95.85	ME1.csv
+VAL@ME	96.25	96.5	ME1.csv
+VAL@ME	96.6	97.25	ME1.csv
+VAL@ME	97.4	97.75	ME1.csv
+VAL@ME	97.85	98.35	ME1.csv
+VAL@ME	98.7	99.45	ME1.csv
+VAL@ME	99.8	100.4	ME1.csv
+VAL@ME	100.85	101.05	ME1.csv
+VAL@ME	101.4	101.65	ME1.csv
+VAL@ME	101.75	102.0	ME1.csv
+VAL@ME	103.6	104.0	ME1.csv
+VAL@ME	104.95	105.15	ME1.csv
+VAL@ME	106.25	106.7	ME1.csv
+VAL@ME	106.75	106.95	ME1.csv
+VAL@ME	107.1	107.3	ME1.csv
+VAL@ME	107.9	108.25	ME1.csv
+VAL@ME	108.65	108.9	ME1.csv
+VAL@ME	109.7	109.9	ME1.csv
+VAL@ME	110.55	110.8	ME1.csv
+VAL@ME	111.85	112.1	ME1.csv
+VAL@ME	112.7	112.9	ME1.csv
+VAL@ME	113.05	113.35	ME1.csv
+VAL@ME	113.75	113.95	ME1.csv
+VAL@ME	115.1	115.3	ME1.csv
+VAL@ME	115.35	115.6	ME1.csv
+VAL@ME	117.2	117.4	ME1.csv
+VAL@ME	118.05	118.35	ME1.csv
+VAL@ME	118.45	118.7	ME1.csv
+VAL@ME	119.3	119.55	ME1.csv
+VAL@ME	119.85	120.15	ME1.csv
+VAL@ME	120.55	120.8	ME1.csv
+VAL@ME	122.4	122.8	ME1.csv
+VAL@ME	123.15	123.4	ME1.csv
+VAL@ME	123.8	124.3	ME1.csv
+VAL@ME	124.85	125.65	ME1.csv
+VAL@ME	126.6	127.0	ME1.csv
+VAL@ME	127.5	128.2	ME1.csv
+VAL@ME	128.35	128.55	ME1.csv
+VAL@ME	131.15	131.6	ME1.csv
+VAL@ME	131.85	132.05	ME1.csv
+VAL@ME	132.9	133.2	ME1.csv
+VAL@ME	137.15	137.4	ME1.csv
+VAL@ME	139.0	139.25	ME1.csv
+VAL@ME	141.45	141.7	ME1.csv
+VAL@ME	141.85	142.4	ME1.csv
+VAL@ME	144.35	145.05	ME1.csv
+VAL@ME	145.3	145.65	ME1.csv
+VAL@ME	145.7	146.0	ME1.csv
+VAL@ME	146.1	146.65	ME1.csv
+VAL@ME	147.1	147.35	ME1.csv
+VAL@ME	147.5	147.8	ME1.csv
+VAL@ME	148.05	148.3	ME1.csv
+VAL@ME	148.4	148.7	ME1.csv
+VAL@ME	148.9	149.4	ME1.csv
+VAL@ME	150.4	150.7	ME1.csv
+VAL@ME	151.9	152.3	ME1.csv
+VAL@ME	152.4	152.75	ME1.csv
+VAL@ME	153.15	153.45	ME1.csv
+VAL@ME	154.3	154.9	ME1.csv
+VAL@ME	157.3	157.7	ME1.csv
+VAL@ME	158.35	158.55	ME1.csv
+VAL@ME	158.95	159.15	ME1.csv
+VAL@ME	161.45	161.65	ME1.csv
+VAL@ME	162.8	163.15	ME1.csv
+VAL@ME	164.4	164.8	ME1.csv
+VAL@ME	164.95	165.45	ME1.csv
+VAL@ME	165.95	166.55	ME1.csv
+VAL@ME	166.6	166.85	ME1.csv
+VAL@ME	168.5	168.75	ME1.csv
+VAL@ME	168.85	169.25	ME1.csv
+VAL@ME	170.35	170.6	ME1.csv
+VAL@ME	171.8	172.05	ME1.csv
+VAL@ME	172.5	173.05	ME1.csv
+VAL@ME	174.95	175.15	ME1.csv
+VAL@ME	175.5	176.35	ME1.csv
+VAL@ME	177.15	177.6	ME1.csv
+VAL@ME	178.5	178.75	ME1.csv
+VAL@ME	178.95	179.3	ME1.csv
+VAL@ME	182.2	182.4	ME1.csv
+VAL@ME	182.7	182.95	ME1.csv
+VAL@ME	183.75	184.15	ME1.csv
+VAL@ME	187.45	187.75	ME1.csv
+VAL@ME	188.05	188.35	ME1.csv
+VAL@ME	191.9	192.15	ME1.csv
+VAL@ME	193.35	193.55	ME1.csv
+VAL@ME	194.3	194.7	ME1.csv
+VAL@ME	194.75	195.1	ME1.csv
+VAL@ME	195.3	195.75	ME1.csv
+VAL@ME	196.2	196.55	ME1.csv
+VAL@ME	197.6	197.8	ME1.csv
+VAL@ME	201.9	202.2	ME1.csv
+VAL@ME	202.85	203.05	ME1.csv
+VAL@ME	206.8	207.05	ME1.csv
+VAL@ME	207.4	207.65	ME1.csv
+VAL@ME	208.0	208.3	ME1.csv
+VAL@ME	208.35	208.6	ME1.csv
+VAL@ME	208.95	209.3	ME1.csv
+VAL@ME	213.65	213.9	ME1.csv
+VAL@ME	216.15	216.5	ME1.csv
+VAL@ME	217.55	217.9	ME1.csv
+VAL@ME	219.45	219.65	ME1.csv
+VAL@ME	220.05	220.3	ME1.csv
+VAL@ME	222.0	222.3	ME1.csv
+VAL@ME	222.4	222.9	ME1.csv
+VAL@ME	223.0	223.25	ME1.csv
+VAL@ME	223.3	223.65	ME1.csv
+VAL@ME	225.6	225.85	ME1.csv
+VAL@ME	227.25	227.55	ME1.csv
+VAL@ME	228.4	228.85	ME1.csv
+VAL@ME	230.5	230.75	ME1.csv
+VAL@ME	232.65	232.9	ME1.csv
+VAL@ME	233.9	234.55	ME1.csv
+VAL@ME	237.2	237.4	ME1.csv
+VAL@ME	238.45	238.7	ME1.csv
+VAL@ME	239.1	239.3	ME1.csv
+VAL@ME	241.5	241.75	ME1.csv
+VAL@ME	247.0	247.25	ME1.csv
+VAL@ME	248.85	249.05	ME1.csv
+VAL@ME	252.7	253.0	ME1.csv
+VAL@ME	254.05	254.45	ME1.csv
+VAL@ME	254.65	254.95	ME1.csv
+VAL@ME	260.45	260.85	ME1.csv
+VAL@ME	261.15	261.35	ME1.csv
+VAL@ME	10.04	10.58	ME2.csv
+VAL@ME	10.94	11.21	ME2.csv
+VAL@ME	11.3	11.57	ME2.csv
+VAL@ME	11.84	12.65	ME2.csv
+VAL@ME	13.91	14.27	ME2.csv
+VAL@ME	14.9	15.35	ME2.csv
+VAL@ME	16.79	18.59	ME2.csv
+VAL@ME	19.94	20.39	ME2.csv
+VAL@ME	21.65	22.19	ME2.csv
+VAL@ME	23.09	23.36	ME2.csv
+VAL@ME	23.45	24.17	ME2.csv
+VAL@ME	25.16	25.43	ME2.csv
+VAL@ME	26.06	26.42	ME2.csv
+VAL@ME	27.5	27.77	ME2.csv
+VAL@ME	29.03	29.3	ME2.csv
+VAL@ME	29.39	30.02	ME2.csv
+VAL@ME	31.19	31.46	ME2.csv
+VAL@ME	33.26	33.62	ME2.csv
+VAL@ME	34.160000000000004	34.52	ME2.csv
+VAL@ME	37.49	38.12	ME2.csv
+VAL@ME	41.900000000000006	42.17	ME2.csv
+VAL@ME	44.06	44.42	ME2.csv
+VAL@ME	44.78	45.05	ME2.csv
+VAL@ME	45.68	45.95	ME2.csv
+VAL@ME	46.400000000000006	46.760000000000005	ME2.csv
+VAL@ME	47.21	47.66	ME2.csv
+VAL@ME	48.02	48.29	ME2.csv
+VAL@ME	48.650000000000006	49.190000000000005	ME2.csv
+VAL@ME	49.28	49.55	ME2.csv
+VAL@ME	50.45	50.720000000000006	ME2.csv
+VAL@ME	50.99	51.35	ME2.csv
+VAL@ME	51.440000000000005	51.8	ME2.csv
+VAL@ME	52.07	52.34	ME2.csv
+VAL@ME	52.79	53.24	ME2.csv
+VAL@ME	53.870000000000005	54.32	ME2.csv
+VAL@ME	54.41	55.13	ME2.csv
+VAL@ME	55.400000000000006	57.56	ME2.csv
+VAL@ME	58.010000000000005	58.64	ME2.csv
+VAL@ME	58.91	59.27	ME2.csv
+VAL@ME	59.36	59.720000000000006	ME2.csv
+VAL@ME	61.07	61.34	ME2.csv
+VAL@ME	61.43	61.79	ME2.csv
+VAL@ME	64.13	64.4	ME2.csv
+VAL@ME	64.49	64.76	ME2.csv
+VAL@ME	65.03	65.3	ME2.csv
+VAL@ME	65.39	65.66	ME2.csv
+VAL@ME	65.75	66.02	ME2.csv
+VAL@ME	67.01	67.55	ME2.csv
+VAL@ME	69.35	69.98	ME2.csv
+VAL@ME	70.07	70.34	ME2.csv
+VAL@ME	70.42999999999999	70.78999999999999	ME2.csv
+VAL@ME	71.24	71.87	ME2.csv
+VAL@ME	73.22	73.67	ME2.csv
+VAL@ME	73.85	74.47999999999999	ME2.csv
+VAL@ME	75.38	76.1	ME2.csv
+VAL@ME	76.28	77.08999999999999	ME2.csv
+VAL@ME	77.81	78.08	ME2.csv
+VAL@ME	79.52	79.88	ME2.csv
+VAL@ME	80.06	80.86999999999999	ME2.csv
+VAL@ME	81.22999999999999	81.5	ME2.csv
+VAL@ME	81.86	82.31	ME2.csv
+VAL@ME	86.53999999999999	86.81	ME2.csv
+VAL@ME	88.07	88.33999999999999	ME2.csv
+VAL@ME	89.06	89.69	ME2.csv
+VAL@ME	91.49	91.85	ME2.csv
+VAL@ME	91.94	92.21	ME2.csv
+VAL@ME	92.48	92.93	ME2.csv
+VAL@ME	97.79	98.06	ME2.csv
+VAL@ME	99.14	99.41	ME2.csv
+VAL@ME	99.77	100.13	ME2.csv
+VAL@ME	100.85	101.12	ME2.csv
+VAL@ME	102.74	103.1	ME2.csv
+VAL@ME	103.82	104.09	ME2.csv
+VAL@ME	104.54	104.81	ME2.csv
+VAL@ME	105.53	105.8	ME2.csv
+VAL@ME	109.4	109.85	ME2.csv
+VAL@ME	109.94	110.21	ME2.csv
+VAL@ME	111.2	112.46	ME2.csv
+VAL@ME	113.45	113.9	ME2.csv
+VAL@ME	114.98	115.34	ME2.csv
+VAL@ME	117.23	117.59	ME2.csv
+VAL@ME	117.77	118.13	ME2.csv
+VAL@ME	122.09	122.9	ME2.csv
+VAL@ME	124.16	124.43	ME2.csv
+VAL@ME	125.33	125.6	ME2.csv
+VAL@ME	129.38	130.91	ME2.csv
+VAL@ME	131.27	131.54	ME2.csv
+VAL@ME	132.17000000000002	132.44	ME2.csv
+VAL@ME	134.33	134.69	ME2.csv
+VAL@ME	134.87	135.59	ME2.csv
+VAL@ME	136.13	136.4	ME2.csv
+VAL@ME	138.47	139.1	ME2.csv
+VAL@ME	139.46	140.09	ME2.csv
+VAL@ME	140.18	140.54	ME2.csv
+VAL@ME	141.79999999999998	142.25	ME2.csv
+VAL@ME	142.61	143.15	ME2.csv
+VAL@ME	143.51	144.04999999999998	ME2.csv
+VAL@ME	144.5	145.13	ME2.csv
+VAL@ME	147.38	147.65	ME2.csv
+VAL@ME	148.19	148.91	ME2.csv
+VAL@ME	150.35	150.71	ME2.csv
+VAL@ME	150.79999999999998	151.16	ME2.csv
+VAL@ME	151.34	151.61	ME2.csv
+VAL@ME	152.69	153.41	ME2.csv
+VAL@ME	153.5	153.86	ME2.csv
+VAL@ME	154.4	154.67	ME2.csv
+VAL@ME	156.01999999999998	157.82	ME2.csv
+VAL@ME	159.35	159.62	ME2.csv
+VAL@ME	163.04	163.67	ME2.csv
+VAL@ME	164.39	164.93	ME2.csv
+VAL@ME	165.29	165.82999999999998	ME2.csv
+VAL@ME	167.09	167.45	ME2.csv
+VAL@ME	167.9	168.53	ME2.csv
+VAL@ME	168.62	169.25	ME2.csv
+VAL@ME	170.24	170.51	ME2.csv
+VAL@ME	170.69	170.96	ME2.csv
+VAL@ME	171.59	172.04	ME2.csv
+VAL@ME	172.13	173.12	ME2.csv
+VAL@ME	173.29999999999998	174.74	ME2.csv
+VAL@ME	176.36	176.9	ME2.csv
+VAL@ME	176.99	177.62	ME2.csv
+VAL@ME	177.79999999999998	178.43	ME2.csv
+VAL@ME	178.51999999999998	179.06	ME2.csv
+VAL@ME	179.69	180.59	ME2.csv
+VAL@ME	182.12	182.39	ME2.csv
+VAL@ME	183.56	184.01	ME2.csv
+VAL@ME	184.46	185.0	ME2.csv
+VAL@ME	187.07	187.52	ME2.csv
+VAL@ME	187.7	188.33	ME2.csv
+VAL@ME	188.69	188.96	ME2.csv
+VAL@ME	189.86	190.67	ME2.csv
+VAL@ME	191.93	192.2	ME2.csv
+VAL@ME	193.19	193.55	ME2.csv
+VAL@ME	193.91	194.36	ME2.csv
+VAL@ME	194.54	195.17	ME2.csv
+VAL@ME	195.89	196.7	ME2.csv
+VAL@ME	196.79	197.06	ME2.csv
+VAL@ME	197.96	198.41	ME2.csv
+VAL@ME	199.67	200.03	ME2.csv
+VAL@ME	202.37	202.64	ME2.csv
+VAL@ME	203.0	203.36	ME2.csv
+VAL@ME	204.44	205.34	ME2.csv
+VAL@ME	205.61	205.97	ME2.csv
+VAL@ME	208.31	208.58	ME2.csv
+VAL@ME	208.67	208.94	ME2.csv
+VAL@ME	211.46	211.73	ME2.csv
+VAL@ME	211.82	212.09	ME2.csv
+VAL@ME	212.9	213.17	ME2.csv
+VAL@ME	213.62	214.16	ME2.csv
+VAL@ME	214.25	214.52	ME2.csv
+VAL@ME	214.61	215.24	ME2.csv
+VAL@ME	215.96	216.59	ME2.csv
+VAL@ME	216.68	217.31	ME2.csv
+VAL@ME	220.91	221.27	ME2.csv
+VAL@ME	224.24	224.87	ME2.csv
+VAL@ME	225.14	225.59	ME2.csv
+VAL@ME	225.68	226.22	ME2.csv
+VAL@ME	226.49	226.76	ME2.csv
+VAL@ME	227.66	227.93	ME2.csv
+VAL@ME	228.2	228.56	ME2.csv
+VAL@ME	228.65	229.01	ME2.csv
+VAL@ME	229.73	230.0	ME2.csv
+VAL@ME	230.36	231.08	ME2.csv
+VAL@ME	231.17	231.62	ME2.csv
+VAL@ME	232.07	232.34	ME2.csv
+VAL@ME	232.52	232.97	ME2.csv
+VAL@ME	234.05	234.41	ME2.csv
+VAL@ME	235.58	235.94	ME2.csv
+VAL@ME	238.73	239.27	ME2.csv
+VAL@ME	240.26	240.53	ME2.csv
+VAL@ME	241.61	242.69	ME2.csv
+VAL@ME	245.21	245.66	ME2.csv
+VAL@ME	246.02	246.29	ME2.csv
+VAL@ME	246.38	246.65	ME2.csv
+VAL@ME	247.73	248.0	ME2.csv
+VAL@ME	248.09	248.36	ME2.csv
+VAL@ME	248.63	248.9	ME2.csv
+VAL@ME	249.35	249.8	ME2.csv
+VAL@ME	250.79	251.33	ME2.csv
+VAL@ME	252.05	252.59	ME2.csv
+VAL@ME	254.66	255.2	ME2.csv
+VAL@ME	257.81	258.08	ME2.csv
+VAL@ME	259.61	259.97	ME2.csv
+VAL@ME	264.56	264.83	ME2.csv
+VAL@ME	264.92	265.19	ME2.csv
+VAL@ME	265.28	265.55	ME2.csv
+VAL@ME	265.91	266.45	ME2.csv
+VAL@ME	266.81	267.26	ME2.csv
+VAL@ME	268.07	269.33	ME2.csv
+VAL@ME	270.32	270.59	ME2.csv
+VAL@ME	271.4	271.76	ME2.csv
+VAL@ME	272.12	272.57	ME2.csv
+VAL@ME	272.75	273.38	ME2.csv
+VAL@ME	273.65	274.37	ME2.csv
+VAL@ME	274.46	274.82	ME2.csv
+VAL@ME	278.96	279.23	ME2.csv
+VAL@ME	279.77	280.04	ME2.csv
+VAL@ME	280.13	280.76	ME2.csv
+VAL@ME	280.85	281.3	ME2.csv
+VAL@ME	281.48	281.75	ME2.csv
+VAL@ME	281.84	282.2	ME2.csv
+VAL@ME	282.65	283.1	ME2.csv
+VAL@ME	283.19	283.46	ME2.csv
+VAL@ME	283.91	284.18	ME2.csv
+VAL@ME	284.63	284.99	ME2.csv
+VAL@ME	287.33	288.05	ME2.csv
+VAL@ME	288.14	288.59	ME2.csv
+VAL@ME	288.68	289.49	ME2.csv
+VAL@ME	291.56	291.92	ME2.csv
+VAL@ME	292.28	292.55	ME2.csv
+VAL@ME	294.08	294.62	ME2.csv
+VAL@ME	294.8	295.07	ME2.csv
+VAL@ME	295.16	295.79	ME2.csv
+VAL@ME	295.88	296.24	ME2.csv
+VAL@ME	296.78	297.05	ME2.csv
+VAL@ME	297.41	297.77	ME2.csv
+VAL@ME	298.4	298.67	ME2.csv
+VAL@ME	306.32	306.59	ME2.csv
+VAL@ME	308.75	309.56	ME2.csv
+VAL@ME	309.74	310.01	ME2.csv
+VAL@ME	311.81	312.08	ME2.csv
+VAL@ME	312.53	313.34	ME2.csv
+VAL@ME	313.43	313.79	ME2.csv
+VAL@ME	314.6	315.14	ME2.csv
+VAL@ME	315.5	315.95	ME2.csv
+VAL@ME	316.49	316.76	ME2.csv
+VAL@ME	316.85	317.12	ME2.csv
+VAL@ME	319.55	320.0	ME2.csv
+VAL@ME	322.16	322.61	ME2.csv
+VAL@ME	322.79	323.06	ME2.csv
+VAL@ME	324.68	324.95	ME2.csv
+VAL@ME	325.04	325.49	ME2.csv
+VAL@ME	327.2	327.74	ME2.csv
+VAL@ME	327.83	328.28	ME2.csv
+VAL@ME	328.55	329.36	ME2.csv
+VAL@ME	329.45	330.44	ME2.csv
+VAL@ME	330.89	331.79	ME2.csv
+VAL@ME	332.06	332.96	ME2.csv
+VAL@ME	333.05	333.32	ME2.csv
+VAL@ME	334.13	334.4	ME2.csv
+VAL@ME	334.85	335.12	ME2.csv
+VAL@ME	336.02	336.29	ME2.csv
+VAL@ME	336.83	337.1	ME2.csv
+VAL@ME	338.45	338.81	ME2.csv
+VAL@ME	340.61	340.97	ME2.csv
+VAL@ME	342.05	343.04	ME2.csv
+VAL@ME	348.71	349.34	ME2.csv
+VAL@ME	350.42	350.69	ME2.csv
+VAL@ME	351.86	352.13	ME2.csv
+VAL@ME	353.57	354.2	ME2.csv
+VAL@ME	354.83	355.19	ME2.csv
+VAL@ME	355.82	357.26	ME2.csv
+VAL@ME	357.62	357.89	ME2.csv
+VAL@ME	358.07	358.34	ME2.csv
+VAL@ME	358.7	358.97	ME2.csv
+VAL@ME	359.42	359.96	ME2.csv
+VAL@ME	361.04	361.49	ME2.csv
+VAL@ME	361.94	362.66	ME2.csv
+VAL@ME	363.56	363.92	ME2.csv
+VAL@ME	364.91	365.27	ME2.csv
+VAL@ME	365.36	365.72	ME2.csv
+VAL@ME	365.81	366.26	ME2.csv
+VAL@ME	366.71	367.43	ME2.csv
+VAL@ME	367.61	367.88	ME2.csv
+VAL@ME	368.51	369.14	ME2.csv
+VAL@ME	370.67	371.21	ME2.csv
+VAL@ME	373.82	374.36	ME2.csv
+VAL@ME	374.99	375.26	ME2.csv
+VAL@ME	376.16	376.52	ME2.csv
+VAL@ME	376.61	376.88	ME2.csv
+VAL@ME	380.3	380.57	ME2.csv
+VAL@ME	381.47	381.83	ME2.csv
+VAL@ME	386.15	386.51	ME2.csv
+VAL@ME	395.6	395.87	ME2.csv
+VAL@ME	396.14	396.77	ME2.csv
+VAL@ME	396.95	397.4	ME2.csv
+VAL@ME	397.58	397.94	ME2.csv
+VAL@ME	398.12	398.66	ME2.csv
+VAL@ME	398.93	399.47	ME2.csv
+VAL@ME	399.56	400.91	ME2.csv
+VAL@ME	405.68	406.13	ME2.csv
+VAL@ME	406.22	406.67	ME2.csv
+VAL@ME	406.94	407.84	ME2.csv
+VAL@ME	408.92	409.46	ME2.csv
+VAL@ME	409.55	409.91	ME2.csv
+VAL@ME	410.54	410.81	ME2.csv
+VAL@ME	410.9	411.44	ME2.csv
+VAL@ME	411.89	412.52	ME2.csv
+VAL@ME	418.37	418.64	ME2.csv
+VAL@ME	418.82	419.54	ME2.csv
+VAL@ME	420.53	421.34	ME2.csv
+VAL@ME	421.43	421.7	ME2.csv
+VAL@ME	433.31	433.76	ME2.csv
+VAL@ME	435.02	435.29	ME2.csv
+VAL@ME	435.38	435.65	ME2.csv
+VAL@PB	362.93	363.23	BUK1_20181011_001004.csv
+VAL@PB	364.98	365.43	BUK1_20181011_001004.csv
+VAL@PB	369.18	369.43	BUK1_20181011_001004.csv
+VAL@PB	369.73	369.98	BUK1_20181011_001004.csv
+VAL@PB	372.88	373.28	BUK1_20181011_001004.csv
+VAL@PB	373.38	373.58	BUK1_20181011_001004.csv
+VAL@PB	376.88	377.08	BUK1_20181011_001004.csv
+VAL@PB	377.58	377.98	BUK1_20181011_001004.csv
+VAL@PB	378.88	379.23	BUK1_20181011_001004.csv
+VAL@PB	379.33	379.63	BUK1_20181011_001004.csv
+VAL@PB	379.68	379.93	BUK1_20181011_001004.csv
+VAL@PB	380.38	380.73	BUK1_20181011_001004.csv
+VAL@PB	381.18	381.73	BUK1_20181011_001004.csv
+VAL@PB	382.73	382.98	BUK1_20181011_001004.csv
+VAL@PB	383.93	384.18	BUK1_20181011_001004.csv
+VAL@PB	387.73	387.98	BUK1_20181011_001004.csv
+VAL@PB	388.13	388.53	BUK1_20181011_001004.csv
+VAL@PB	388.88	389.38	BUK1_20181011_001004.csv
+VAL@PB	391.53	391.93	BUK1_20181011_001004.csv
+VAL@PB	395.23	395.63	BUK1_20181011_001004.csv
+VAL@PB	398.33	398.63	BUK1_20181011_001004.csv
+VAL@PB	399.03	399.33	BUK1_20181011_001004.csv
+VAL@PB	401.68	401.93	BUK1_20181011_001004.csv
+VAL@PB	401.98	402.23	BUK1_20181011_001004.csv
+VAL@PB	405.13	405.38	BUK1_20181011_001004.csv
+VAL@PB	405.53	405.88	BUK1_20181011_001004.csv
+VAL@PB	406.13	406.53	BUK1_20181011_001004.csv
+VAL@PB	407.73	408.08	BUK1_20181011_001004.csv
+VAL@PB	413.83	414.18	BUK1_20181011_001004.csv
+VAL@PB	418.03	418.28	BUK1_20181011_001004.csv
+VAL@PB	418.53	418.78	BUK1_20181011_001004.csv
+VAL@PB	419.78	420.23	BUK1_20181011_001004.csv
+VAL@PB	421.13	421.43	BUK1_20181011_001004.csv
+VAL@PB	421.68	421.93	BUK1_20181011_001004.csv
+VAL@PB	422.58	422.88	BUK1_20181011_001004.csv
+VAL@PB	424.48	424.73	BUK1_20181011_001004.csv
+VAL@PB	425.03	425.28	BUK1_20181011_001004.csv
+VAL@PB	425.38	425.63	BUK1_20181011_001004.csv
+VAL@PB	425.78	426.13	BUK1_20181011_001004.csv
+VAL@PB	427.83	428.08	BUK1_20181011_001004.csv
+VAL@PB	428.23	428.48	BUK1_20181011_001004.csv
+VAL@PB	428.53	428.78	BUK1_20181011_001004.csv
+VAL@PB	429.18	429.53	BUK1_20181011_001004.csv
+VAL@PB	431.78	432.08	BUK1_20181011_001004.csv
+VAL@PB	435.43	435.68	BUK1_20181011_001004.csv
+VAL@PB	435.78	436.43	BUK1_20181011_001004.csv
+VAL@PB	437.93	438.18	BUK1_20181011_001004.csv
+VAL@PB	439.73	439.98	BUK1_20181011_001004.csv
+VAL@PB	440.98	441.23	BUK1_20181011_001004.csv
+VAL@PB	442.73	443.13	BUK1_20181011_001004.csv
+VAL@PB	444.33	444.58	BUK1_20181011_001004.csv
+VAL@PB	445.18	445.48	BUK1_20181011_001004.csv
+VAL@PB	446.88	447.08	BUK1_20181011_001004.csv
+VAL@PB	447.13	447.68	BUK1_20181011_001004.csv
+VAL@PB	447.78	448.28	BUK1_20181011_001004.csv
+VAL@PB	448.38	448.58	BUK1_20181011_001004.csv
+VAL@PB	449.53	449.88	BUK1_20181011_001004.csv
+VAL@PB	450.03	450.28	BUK1_20181011_001004.csv
+VAL@PB	451.13	451.33	BUK1_20181011_001004.csv
+VAL@PB	453.13	453.33	BUK1_20181011_001004.csv
+VAL@PB	454.68	455.08	BUK1_20181011_001004.csv
+VAL@PB	455.78	456.08	BUK1_20181011_001004.csv
+VAL@PB	458.13	458.33	BUK1_20181011_001004.csv
+VAL@PB	458.73	459.03	BUK1_20181011_001004.csv
+VAL@PB	461.83	462.13	BUK1_20181011_001004.csv
+VAL@PB	464.68	464.98	BUK1_20181011_001004.csv
+VAL@PB	465.13	465.48	BUK1_20181011_001004.csv
+VAL@PB	466.38	466.63	BUK1_20181011_001004.csv
+VAL@PB	467.83	468.08	BUK1_20181011_001004.csv
+VAL@PB	468.93	469.18	BUK1_20181011_001004.csv
+VAL@PB	471.33	471.93	BUK1_20181011_001004.csv
+VAL@PB	472.78	473.13	BUK1_20181011_001004.csv
+VAL@PB	473.43	473.68	BUK1_20181011_001004.csv
+VAL@PB	474.28	474.58	BUK1_20181011_001004.csv
+VAL@PB	475.33	475.68	BUK1_20181011_001004.csv
+VAL@PB	479.38	479.63	BUK1_20181011_001004.csv
+VAL@PB	479.78	480.13	BUK1_20181011_001004.csv
+VAL@PB	480.93	481.18	BUK1_20181011_001004.csv
+VAL@PB	486.73	487.03	BUK1_20181011_001004.csv
+VAL@PB	487.18	487.43	BUK1_20181011_001004.csv
+VAL@PB	488.13	488.48	BUK1_20181011_001004.csv
+VAL@PB	488.73	488.98	BUK1_20181011_001004.csv
+VAL@PB	489.08	489.33	BUK1_20181011_001004.csv
+VAL@PB	489.78	490.13	BUK1_20181011_001004.csv
+VAL@PB	492.58	492.83	BUK1_20181011_001004.csv
+VAL@PB	493.08	493.43	BUK1_20181011_001004.csv
+VAL@PB	493.93	494.23	BUK1_20181011_001004.csv
+VAL@PB	494.73	495.58	BUK1_20181011_001004.csv
+VAL@PB	497.43	497.68	BUK1_20181011_001004.csv
+VAL@PB	498.63	498.83	BUK1_20181011_001004.csv
+VAL@PB	502.73	502.98	BUK1_20181011_001004.csv
+VAL@PB	503.98	504.23	BUK1_20181011_001004.csv
+VAL@PB	508.33	508.73	BUK1_20181011_001004.csv
+VAL@PB	511.38	511.58	BUK1_20181011_001004.csv
+VAL@PB	512.1800000000001	512.4300000000001	BUK1_20181011_001004.csv
+VAL@PB	515.58	516.1800000000001	BUK1_20181011_001004.csv
+VAL@PB	517.03	517.23	BUK1_20181011_001004.csv
+VAL@PB	517.28	517.53	BUK1_20181011_001004.csv
+VAL@PB	518.28	518.53	BUK1_20181011_001004.csv
+VAL@PB	520.48	520.83	BUK1_20181011_001004.csv
+VAL@PB	521.13	521.38	BUK1_20181011_001004.csv
+VAL@PB	522.73	522.9300000000001	BUK1_20181011_001004.csv
+VAL@PB	524.03	524.28	BUK1_20181011_001004.csv
+VAL@PB	525.03	525.28	BUK1_20181011_001004.csv
+VAL@PB	525.63	525.9300000000001	BUK1_20181011_001004.csv
+VAL@PB	526.78	526.98	BUK1_20181011_001004.csv
+VAL@PB	527.08	527.38	BUK1_20181011_001004.csv
+VAL@PB	528.13	528.33	BUK1_20181011_001004.csv
+VAL@PB	528.83	529.08	BUK1_20181011_001004.csv
+VAL@PB	530.4300000000001	530.88	BUK1_20181011_001004.csv
+VAL@PB	531.28	531.48	BUK1_20181011_001004.csv
+VAL@PB	533.48	533.73	BUK1_20181011_001004.csv
+VAL@PB	540.38	540.63	BUK1_20181011_001004.csv
+VAL@PB	541.78	541.98	BUK1_20181011_001004.csv
+VAL@PB	548.78	549.03	BUK1_20181011_001004.csv
+VAL@PB	549.6800000000001	549.9300000000001	BUK1_20181011_001004.csv
+VAL@PB	551.78	551.98	BUK1_20181011_001004.csv
+VAL@PB	554.58	554.9300000000001	BUK1_20181011_001004.csv
+VAL@PB	556.58	556.98	BUK1_20181011_001004.csv
+VAL@PB	557.28	557.58	BUK1_20181011_001004.csv
+VAL@PB	559.33	559.73	BUK1_20181011_001004.csv
+VAL@PB	561.38	561.58	BUK1_20181011_001004.csv
+VAL@PB	561.73	561.98	BUK1_20181011_001004.csv
+VAL@PB	562.83	563.38	BUK1_20181011_001004.csv
+VAL@PB	565.28	565.48	BUK1_20181011_001004.csv
+VAL@PB	568.78	568.98	BUK1_20181011_001004.csv
+VAL@PB	570.1800000000001	570.4300000000001	BUK1_20181011_001004.csv
+VAL@PB	571.48	571.6800000000001	BUK1_20181011_001004.csv
+VAL@PB	571.98	572.23	BUK1_20181011_001004.csv
+VAL@PB	572.38	572.6800000000001	BUK1_20181011_001004.csv
+VAL@PB	574.1800000000001	574.4300000000001	BUK1_20181011_001004.csv
+VAL@PB	574.98	575.28	BUK1_20181011_001004.csv
+VAL@PB	577.03	577.38	BUK1_20181011_001004.csv
+VAL@PB	577.58	577.88	BUK1_20181011_001004.csv
+VAL@PB	577.98	578.1800000000001	BUK1_20181011_001004.csv
+VAL@PB	578.78	579.08	BUK1_20181011_001004.csv
+VAL@PB	580.38	580.73	BUK1_20181011_001004.csv
+VAL@PB	580.78	581.03	BUK1_20181011_001004.csv
+VAL@PB	583.28	583.48	BUK1_20181011_001004.csv
+VAL@PB	585.73	586.23	BUK1_20181011_001004.csv
+VAL@PB	586.58	586.83	BUK1_20181011_001004.csv
+VAL@PB	589.63	590.03	BUK1_20181011_001004.csv
+VAL@PB	590.28	590.48	BUK1_20181011_001004.csv
+VAL@PB	592.08	592.4300000000001	BUK1_20181011_001004.csv
+VAL@PB	592.58	592.83	BUK1_20181011_001004.csv
+VAL@PB	593.88	594.4300000000001	BUK1_20181011_001004.csv
+VAL@PB	595.73	596.13	BUK1_20181011_001004.csv
+VAL@PB	596.23	596.48	BUK1_20181011_001004.csv
+VAL@PB	600.28	600.48	BUK1_20181011_001004.csv
+VAL@PB	601.1800000000001	601.4300000000001	BUK1_20181011_001004.csv
+VAL@PB	603.78	604.03	BUK1_20181011_001004.csv
+VAL@PB	604.53	604.78	BUK1_20181011_001004.csv
+VAL@PB	605.98	606.23	BUK1_20181011_001004.csv
+VAL@PB	609.63	609.9300000000001	BUK1_20181011_001004.csv
+VAL@PB	610.33	610.58	BUK1_20181011_001004.csv
+VAL@PB	279.53000000000003	279.74	BUK4_20161011_000804.csv
+VAL@PB	285.29	285.5	BUK4_20161011_000804.csv
+VAL@PB	296.66	296.9	BUK4_20161011_000804.csv
+VAL@PB	298.4	298.61	BUK4_20161011_000804.csv
+VAL@PB	351.05	351.26	BUK4_20161011_000804.csv
+VAL@PB	396.05	396.26	BUK4_20161011_000804.csv
+VAL@PB	402.32	402.59	BUK4_20161011_000804.csv
+VAL@PB	403.13	403.34	BUK4_20161011_000804.csv
+VAL@PB	404.57	404.78	BUK4_20161011_000804.csv
+VAL@PB	405.02	405.38	BUK4_20161011_000804.csv
+VAL@PB	680.99	681.2	BUK4_20171022_004304a.csv
+VAL@PB	681.9	682.11	BUK4_20171022_004304a.csv
+VAL@PB	682.1800000000001	682.46	BUK4_20171022_004304a.csv
+VAL@PB	683.58	683.86	BUK4_20171022_004304a.csv
+VAL@PB	684.21	684.49	BUK4_20171022_004304a.csv
+VAL@PB	684.91	685.12	BUK4_20171022_004304a.csv
+VAL@PB	685.19	685.6800000000001	BUK4_20171022_004304a.csv
+VAL@PB	685.75	686.66	BUK4_20171022_004304a.csv
+VAL@PB	686.87	687.2900000000001	BUK4_20171022_004304a.csv
+VAL@PB	687.4300000000001	687.71	BUK4_20171022_004304a.csv
+VAL@PB	687.78	688.69	BUK4_20171022_004304a.csv
+VAL@PB	689.39	689.8100000000001	BUK4_20171022_004304a.csv
+VAL@PB	689.95	690.23	BUK4_20171022_004304a.csv
+VAL@PB	690.51	690.7900000000001	BUK4_20171022_004304a.csv
+VAL@PB	691.14	691.49	BUK4_20171022_004304a.csv
+VAL@PB	693.38	693.8000000000001	BUK4_20171022_004304a.csv
+VAL@PB	694.15	694.36	BUK4_20171022_004304a.csv
+VAL@PB	694.4300000000001	694.9200000000001	BUK4_20171022_004304a.csv
+VAL@PB	695.2	695.41	BUK4_20171022_004304a.csv
+VAL@PB	695.97	696.32	BUK4_20171022_004304a.csv
+VAL@PB	696.39	696.6	BUK4_20171022_004304a.csv
+VAL@PB	696.95	697.23	BUK4_20171022_004304a.csv
+VAL@PB	698.4200000000001	698.77	BUK4_20171022_004304a.csv
+VAL@PB	699.26	699.61	BUK4_20171022_004304a.csv
+VAL@PB	700.1	700.45	BUK4_20171022_004304a.csv
+VAL@PB	701.08	701.5	BUK4_20171022_004304a.csv
+VAL@PB	701.71	702.0600000000001	BUK4_20171022_004304a.csv
+VAL@PB	702.13	702.34	BUK4_20171022_004304a.csv
+VAL@PB	702.41	702.62	BUK4_20171022_004304a.csv
+VAL@PB	702.69	702.97	BUK4_20171022_004304a.csv
+VAL@PB	704.09	704.44	BUK4_20171022_004304a.csv
+VAL@PB	704.9300000000001	705.63	BUK4_20171022_004304a.csv
+VAL@PB	706.33	706.5400000000001	BUK4_20171022_004304a.csv
+VAL@PB	706.96	707.1700000000001	BUK4_20171022_004304a.csv
+VAL@PB	707.3100000000001	707.59	BUK4_20171022_004304a.csv
+VAL@PB	707.87	708.71	BUK4_20171022_004304a.csv
+VAL@PB	708.85	709.13	BUK4_20171022_004304a.csv
+VAL@PB	709.41	709.62	BUK4_20171022_004304a.csv
+VAL@PB	710.6700000000001	710.88	BUK4_20171022_004304a.csv
+VAL@PB	711.02	711.72	BUK4_20171022_004304a.csv
+VAL@PB	712.21	712.49	BUK4_20171022_004304a.csv
+VAL@PB	713.47	713.6800000000001	BUK4_20171022_004304a.csv
+VAL@PB	713.75	714.73	BUK4_20171022_004304a.csv
+VAL@PB	715.36	715.57	BUK4_20171022_004304a.csv
+VAL@PB	715.64	716.34	BUK4_20171022_004304a.csv
+VAL@PB	716.62	716.83	BUK4_20171022_004304a.csv
+VAL@PB	717.04	717.25	BUK4_20171022_004304a.csv
+VAL@PB	717.46	717.74	BUK4_20171022_004304a.csv
+VAL@PB	718.09	718.37	BUK4_20171022_004304a.csv
+VAL@PB	718.51	718.79	BUK4_20171022_004304a.csv
+VAL@PB	718.86	719.28	BUK4_20171022_004304a.csv
+VAL@PB	719.4200000000001	719.84	BUK4_20171022_004304a.csv
+VAL@PB	719.98	720.47	BUK4_20171022_004304a.csv
+VAL@PB	720.54	720.82	BUK4_20171022_004304a.csv
+VAL@PB	721.1	721.45	BUK4_20171022_004304a.csv
+VAL@PB	721.6600000000001	722.01	BUK4_20171022_004304a.csv
+VAL@PB	722.29	722.64	BUK4_20171022_004304a.csv
+VAL@PB	722.9200000000001	723.13	BUK4_20171022_004304a.csv
+VAL@PB	723.48	723.9	BUK4_20171022_004304a.csv
+VAL@PB	724.25	724.6700000000001	BUK4_20171022_004304a.csv
+VAL@PB	724.74	724.95	BUK4_20171022_004304a.csv
+VAL@PB	725.02	725.23	BUK4_20171022_004304a.csv
+VAL@PB	726.84	727.0500000000001	BUK4_20171022_004304a.csv
+VAL@PB	727.47	727.6800000000001	BUK4_20171022_004304a.csv
+VAL@PB	727.75	727.96	BUK4_20171022_004304a.csv
+VAL@PB	728.3100000000001	728.52	BUK4_20171022_004304a.csv
+VAL@PB	728.59	728.94	BUK4_20171022_004304a.csv
+VAL@PB	730.62	730.9	BUK4_20171022_004304a.csv
+VAL@PB	733.28	733.5600000000001	BUK4_20171022_004304a.csv
+VAL@PB	733.9100000000001	735.1	BUK4_20171022_004304a.csv
+VAL@PB	735.1700000000001	735.45	BUK4_20171022_004304a.csv
+VAL@PB	736.29	736.64	BUK4_20171022_004304a.csv
+VAL@PB	736.9200000000001	737.13	BUK4_20171022_004304a.csv
+VAL@PB	737.2	737.62	BUK4_20171022_004304a.csv
+VAL@PB	737.69	737.97	BUK4_20171022_004304a.csv
+VAL@PB	738.1800000000001	738.6	BUK4_20171022_004304a.csv
+VAL@PB	738.6700000000001	739.09	BUK4_20171022_004304a.csv
+VAL@PB	739.37	739.65	BUK4_20171022_004304a.csv
+VAL@PB	739.72	740.14	BUK4_20171022_004304a.csv
+VAL@PB	740.35	740.84	BUK4_20171022_004304a.csv
+VAL@PB	740.9100000000001	741.19	BUK4_20171022_004304a.csv
+VAL@PB	741.26	741.6800000000001	BUK4_20171022_004304a.csv
+VAL@PB	742.3100000000001	743.15	BUK4_20171022_004304a.csv
+VAL@PB	743.57	743.78	BUK4_20171022_004304a.csv
+VAL@PB	743.85	744.2	BUK4_20171022_004304a.csv
+VAL@PB	744.83	745.04	BUK4_20171022_004304a.csv
+VAL@PB	745.32	745.53	BUK4_20171022_004304a.csv
+VAL@PB	746.72	747.14	BUK4_20171022_004304a.csv
+VAL@PB	747.28	747.49	BUK4_20171022_004304a.csv
+VAL@PB	747.7	747.9100000000001	BUK4_20171022_004304a.csv
+VAL@PB	748.26	749.94	BUK4_20171022_004304a.csv
+VAL@PB	750.01	750.4300000000001	BUK4_20171022_004304a.csv
+VAL@PB	750.5	750.99	BUK4_20171022_004304a.csv
+VAL@PB	751.13	751.34	BUK4_20171022_004304a.csv
+VAL@PB	751.76	752.04	BUK4_20171022_004304a.csv
+VAL@PB	752.25	752.46	BUK4_20171022_004304a.csv
+VAL@PB	752.6	752.8100000000001	BUK4_20171022_004304a.csv
+VAL@PB	753.02	753.3000000000001	BUK4_20171022_004304a.csv
+VAL@PB	753.37	754.28	BUK4_20171022_004304a.csv
+VAL@PB	754.63	755.0500000000001	BUK4_20171022_004304a.csv
+VAL@PB	755.12	755.33	BUK4_20171022_004304a.csv
+VAL@PB	755.82	756.03	BUK4_20171022_004304a.csv
+VAL@PB	756.24	756.45	BUK4_20171022_004304a.csv
+VAL@PB	756.52	756.94	BUK4_20171022_004304a.csv
+VAL@PB	757.85	758.0600000000001	BUK4_20171022_004304a.csv
+VAL@PB	758.4100000000001	758.62	BUK4_20171022_004304a.csv
+VAL@PB	758.9	759.1800000000001	BUK4_20171022_004304a.csv
+VAL@PB	759.32	759.53	BUK4_20171022_004304a.csv
+VAL@PB	760.51	760.86	BUK4_20171022_004304a.csv
+VAL@PB	761.07	761.4200000000001	BUK4_20171022_004304a.csv
+VAL@PB	762.75	762.96	BUK4_20171022_004304a.csv
+VAL@PB	763.3100000000001	763.52	BUK4_20171022_004304a.csv
+VAL@PB	763.59	764.01	BUK4_20171022_004304a.csv
+VAL@PB	764.22	764.64	BUK4_20171022_004304a.csv
+VAL@PB	764.99	765.27	BUK4_20171022_004304a.csv
+VAL@PB	766.1800000000001	766.88	BUK4_20171022_004304a.csv
+VAL@PB	768.77	769.12	BUK4_20171022_004304a.csv
+VAL@PB	769.19	769.61	BUK4_20171022_004304a.csv
+VAL@PB	769.82	770.24	BUK4_20171022_004304a.csv
+VAL@PB	771.08	771.4300000000001	BUK4_20171022_004304a.csv
+VAL@PB	771.85	772.2	BUK4_20171022_004304a.csv
+VAL@PB	772.27	772.5500000000001	BUK4_20171022_004304a.csv
+VAL@PB	772.9	774.1600000000001	BUK4_20171022_004304a.csv
+VAL@PB	774.23	774.44	BUK4_20171022_004304a.csv
+VAL@PB	774.51	774.9300000000001	BUK4_20171022_004304a.csv
+VAL@PB	775.21	775.4200000000001	BUK4_20171022_004304a.csv
+VAL@PB	775.49	776.0500000000001	BUK4_20171022_004304a.csv
+VAL@PB	776.26	776.75	BUK4_20171022_004304a.csv
+VAL@PB	776.96	778.08	BUK4_20171022_004304a.csv
+VAL@PB	778.4300000000001	779.0600000000001	BUK4_20171022_004304a.csv
+VAL@PB	779.13	779.5500000000001	BUK4_20171022_004304a.csv
+VAL@PB	780.11	780.6	BUK4_20171022_004304a.csv
+VAL@PB	781.65	782.0	BUK4_20171022_004304a.csv
+VAL@PB	782.07	782.35	BUK4_20171022_004304a.csv
+VAL@PB	782.49	782.84	BUK4_20171022_004304a.csv
+VAL@PB	782.9100000000001	783.19	BUK4_20171022_004304a.csv
+VAL@PB	783.4	783.96	BUK4_20171022_004304a.csv
+VAL@PB	784.03	784.3100000000001	BUK4_20171022_004304a.csv
+VAL@PB	784.59	784.94	BUK4_20171022_004304a.csv
+VAL@PB	785.01	785.22	BUK4_20171022_004304a.csv
+VAL@PB	785.29	785.64	BUK4_20171022_004304a.csv
+VAL@PB	785.71	786.2	BUK4_20171022_004304a.csv
+VAL@PB	786.27	787.11	BUK4_20171022_004304a.csv
+VAL@PB	787.1800000000001	787.6700000000001	BUK4_20171022_004304a.csv
+VAL@PB	787.8100000000001	788.09	BUK4_20171022_004304a.csv
+VAL@PB	788.44	788.65	BUK4_20171022_004304a.csv
+VAL@PB	788.72	788.9300000000001	BUK4_20171022_004304a.csv
+VAL@PB	789.21	790.54	BUK4_20171022_004304a.csv
+VAL@PB	790.89	791.1700000000001	BUK4_20171022_004304a.csv
+VAL@PB	792.4300000000001	792.99	BUK4_20171022_004304a.csv
+VAL@PB	793.0600000000001	793.27	BUK4_20171022_004304a.csv
+VAL@PB	793.62	794.04	BUK4_20171022_004304a.csv
+VAL@PB	794.46	794.6700000000001	BUK4_20171022_004304a.csv
+VAL@PB	794.74	795.23	BUK4_20171022_004304a.csv
+VAL@PB	795.79	796.28	BUK4_20171022_004304a.csv
+VAL@PB	796.5600000000001	796.77	BUK4_20171022_004304a.csv
+VAL@PB	797.6800000000001	797.89	BUK4_20171022_004304a.csv
+VAL@PB	797.96	798.1700000000001	BUK4_20171022_004304a.csv
+VAL@PB	798.59	799.08	BUK4_20171022_004304a.csv
+VAL@PB	799.4300000000001	800.0600000000001	BUK4_20171022_004304a.csv
+VAL@PB	800.13	801.74	BUK4_20171022_004304a.csv
+VAL@PB	801.88	802.65	BUK4_20171022_004304a.csv
+VAL@PB	803.07	803.4200000000001	BUK4_20171022_004304a.csv
+VAL@PB	803.49	803.9100000000001	BUK4_20171022_004304a.csv
+VAL@PB	804.0500000000001	805.03	BUK4_20171022_004304a.csv
+VAL@PB	805.52	806.29	BUK4_20171022_004304a.csv
+VAL@PB	806.71	806.99	BUK4_20171022_004304a.csv
+VAL@PB	807.13	807.5500000000001	BUK4_20171022_004304a.csv
+VAL@PB	807.83	809.02	BUK4_20171022_004304a.csv
+VAL@PB	809.09	809.37	BUK4_20171022_004304a.csv
+VAL@PB	809.44	809.86	BUK4_20171022_004304a.csv
+VAL@PB	809.9300000000001	810.4200000000001	BUK4_20171022_004304a.csv
+VAL@PB	810.49	811.33	BUK4_20171022_004304a.csv
+VAL@PB	811.6800000000001	811.89	BUK4_20171022_004304a.csv
+VAL@PB	811.96	812.52	BUK4_20171022_004304a.csv
+VAL@PB	812.8	813.29	BUK4_20171022_004304a.csv
+VAL@PB	813.71	814.27	BUK4_20171022_004304a.csv
+VAL@PB	814.62	815.8100000000001	BUK4_20171022_004304a.csv
+VAL@PB	816.44	817.5600000000001	BUK4_20171022_004304a.csv
+VAL@PB	817.77	818.12	BUK4_20171022_004304a.csv
+VAL@PB	818.26	818.47	BUK4_20171022_004304a.csv
+VAL@PB	818.54	819.1	BUK4_20171022_004304a.csv
+VAL@PB	819.1700000000001	819.59	BUK4_20171022_004304a.csv
+VAL@PB	819.6600000000001	819.87	BUK4_20171022_004304a.csv
+VAL@PB	819.94	820.4300000000001	BUK4_20171022_004304a.csv
+VAL@PB	820.71	820.9200000000001	BUK4_20171022_004304a.csv
+VAL@PB	821.0600000000001	822.25	BUK4_20171022_004304a.csv
+VAL@PB	822.32	822.53	BUK4_20171022_004304a.csv
+VAL@PB	822.6	823.3	BUK4_20171022_004304a.csv
+VAL@PB	823.37	823.6500000000001	BUK4_20171022_004304a.csv
+VAL@PB	823.72	824.28	BUK4_20171022_004304a.csv
+VAL@PB	824.5600000000001	825.19	BUK4_20171022_004304a.csv
+VAL@PB	825.26	825.6800000000001	BUK4_20171022_004304a.csv
+VAL@PB	825.75	825.96	BUK4_20171022_004304a.csv
+VAL@PB	826.24	826.87	BUK4_20171022_004304a.csv
+VAL@PB	826.94	827.1500000000001	BUK4_20171022_004304a.csv
+VAL@PB	827.22	827.57	BUK4_20171022_004304a.csv
+VAL@PB	827.64	828.83	BUK4_20171022_004304a.csv
+VAL@PB	828.9000000000001	829.74	BUK4_20171022_004304a.csv
+VAL@PB	829.8100000000001	830.58	BUK4_20171022_004304a.csv
+VAL@PB	830.6500000000001	831.0	BUK4_20171022_004304a.csv
+VAL@PB	831.14	831.35	BUK4_20171022_004304a.csv
+VAL@PB	831.4200000000001	831.7	BUK4_20171022_004304a.csv
+VAL@PB	832.12	832.6800000000001	BUK4_20171022_004304a.csv
+VAL@PB	832.89	833.24	BUK4_20171022_004304a.csv
+VAL@PB	833.3100000000001	833.87	BUK4_20171022_004304a.csv
+VAL@PB	835.34	836.95	BUK4_20171022_004304a.csv
+VAL@PB	837.02	837.51	BUK4_20171022_004304a.csv
+VAL@PB	837.58	837.79	BUK4_20171022_004304a.csv
+VAL@PB	838.14	838.35	BUK4_20171022_004304a.csv
+VAL@PB	838.4200000000001	839.96	BUK4_20171022_004304a.csv
+VAL@PB	840.1	840.38	BUK4_20171022_004304a.csv
+VAL@PB	841.01	841.36	BUK4_20171022_004304a.csv
+VAL@PB	841.4300000000001	841.9200000000001	BUK4_20171022_004304a.csv
+VAL@PB	841.99	842.62	BUK4_20171022_004304a.csv
+VAL@PB	842.9000000000001	843.39	BUK4_20171022_004304a.csv
+VAL@PB	843.74	844.09	BUK4_20171022_004304a.csv
+VAL@PB	844.23	844.44	BUK4_20171022_004304a.csv
+VAL@PB	844.6500000000001	844.9300000000001	BUK4_20171022_004304a.csv
+VAL@PB	845.49	845.77	BUK4_20171022_004304a.csv
+VAL@PB	846.05	846.26	BUK4_20171022_004304a.csv
+VAL@PB	846.47	846.6800000000001	BUK4_20171022_004304a.csv
+VAL@PB	846.75	847.03	BUK4_20171022_004304a.csv
+VAL@PB	847.52	848.5	BUK4_20171022_004304a.csv
+VAL@PB	848.71	849.0600000000001	BUK4_20171022_004304a.csv
+VAL@PB	849.27	849.48	BUK4_20171022_004304a.csv
+VAL@PB	850.25	850.46	BUK4_20171022_004304a.csv
+VAL@PB	850.8100000000001	851.1600000000001	BUK4_20171022_004304a.csv
+VAL@PB	851.23	851.44	BUK4_20171022_004304a.csv
+VAL@PB	851.51	851.72	BUK4_20171022_004304a.csv
+VAL@PB	851.86	852.28	BUK4_20171022_004304a.csv
+VAL@PB	852.35	852.63	BUK4_20171022_004304a.csv
+VAL@PB	853.54	853.96	BUK4_20171022_004304a.csv
+VAL@PB	855.57	855.78	BUK4_20171022_004304a.csv
+VAL@PB	857.32	857.74	BUK4_20171022_004304a.csv
+VAL@PB	857.8100000000001	858.3	BUK4_20171022_004304a.csv
+VAL@PB	858.51	858.9300000000001	BUK4_20171022_004304a.csv
+VAL@PB	859.07	859.4200000000001	BUK4_20171022_004304a.csv
+VAL@PB	860.33	860.61	BUK4_20171022_004304a.csv
+VAL@PB	861.03	861.3100000000001	BUK4_20171022_004304a.csv
+VAL@PB	861.6600000000001	861.94	BUK4_20171022_004304a.csv
+VAL@PB	862.08	862.36	BUK4_20171022_004304a.csv
+VAL@PB	862.9200000000001	863.13	BUK4_20171022_004304a.csv
+VAL@PB	863.69	863.97	BUK4_20171022_004304a.csv
+VAL@PB	864.46	864.6700000000001	BUK4_20171022_004304a.csv
+VAL@PB	865.09	865.86	BUK4_20171022_004304a.csv
+VAL@PB	865.9300000000001	866.49	BUK4_20171022_004304a.csv
+VAL@PB	867.54	867.89	BUK4_20171022_004304a.csv
+VAL@PB	868.94	869.1500000000001	BUK4_20171022_004304a.csv
+VAL@PB	869.22	869.71	BUK4_20171022_004304a.csv
+VAL@PB	870.0600000000001	870.62	BUK4_20171022_004304a.csv
+VAL@PB	871.11	871.32	BUK4_20171022_004304a.csv
+VAL@PB	871.46	871.6700000000001	BUK4_20171022_004304a.csv
+VAL@PB	872.02	872.23	BUK4_20171022_004304a.csv
+VAL@PB	872.58	873.63	BUK4_20171022_004304a.csv
+VAL@PB	873.7	873.9100000000001	BUK4_20171022_004304a.csv
+VAL@PB	875.73	875.94	BUK4_20171022_004304a.csv
+VAL@PB	876.71	876.99	BUK4_20171022_004304a.csv
+VAL@PB	877.13	877.48	BUK4_20171022_004304a.csv
+VAL@PB	878.32	879.23	BUK4_20171022_004304a.csv
+VAL@PB	879.9300000000001	880.21	BUK4_20171022_004304a.csv
+VAL@PB	880.35	880.84	BUK4_20171022_004304a.csv
+VAL@PB	880.9100000000001	881.19	BUK4_20171022_004304a.csv
+VAL@PB	882.1700000000001	882.45	BUK4_20171022_004304a.csv
+VAL@PB	882.52	882.87	BUK4_20171022_004304a.csv
+VAL@PB	883.5	883.85	BUK4_20171022_004304a.csv
+VAL@PB	884.0600000000001	884.55	BUK4_20171022_004304a.csv
+VAL@PB	884.62	884.83	BUK4_20171022_004304a.csv
+VAL@PB	885.11	885.39	BUK4_20171022_004304a.csv
+VAL@PB	885.8100000000001	886.3	BUK4_20171022_004304a.csv
+VAL@PB	886.6500000000001	887.0	BUK4_20171022_004304a.csv
+VAL@PB	887.07	887.77	BUK4_20171022_004304a.csv
+VAL@PB	887.84	888.05	BUK4_20171022_004304a.csv
+VAL@PB	888.12	888.47	BUK4_20171022_004304a.csv
+VAL@PB	888.61	888.96	BUK4_20171022_004304a.csv
+VAL@PB	889.03	889.87	BUK4_20171022_004304a.csv
+VAL@PB	890.4300000000001	890.71	BUK4_20171022_004304a.csv
+VAL@PB	890.99	891.27	BUK4_20171022_004304a.csv
+VAL@PB	891.55	891.76	BUK4_20171022_004304a.csv
+VAL@PB	891.83	892.25	BUK4_20171022_004304a.csv
+VAL@PB	892.74	893.09	BUK4_20171022_004304a.csv
+VAL@PB	893.51	894.28	BUK4_20171022_004304a.csv
+VAL@PB	895.26	895.47	BUK4_20171022_004304a.csv
+VAL@PB	896.03	896.24	BUK4_20171022_004304a.csv
+VAL@PB	896.38	896.59	BUK4_20171022_004304a.csv
+VAL@PB	896.87	897.29	BUK4_20171022_004304a.csv
+VAL@PB	897.5	897.85	BUK4_20171022_004304a.csv
+VAL@PB	897.9200000000001	898.27	BUK4_20171022_004304a.csv
+VAL@PB	899.32	899.74	BUK4_20171022_004304a.csv
+VAL@PB	900.02	900.23	BUK4_20171022_004304a.csv
+VAL@PB	900.51	900.72	BUK4_20171022_004304a.csv
+VAL@PB	900.93	901.14	BUK4_20171022_004304a.csv
+VAL@PB	901.7	902.05	BUK4_20171022_004304a.csv
+VAL@PB	902.33	902.82	BUK4_20171022_004304a.csv
+VAL@PB	904.22	904.43	BUK4_20171022_004304a.csv
+VAL@PB	905.13	905.41	BUK4_20171022_004304a.csv
+VAL@PB	905.9	906.11	BUK4_20171022_004304a.csv
+VAL@PB	906.18	906.46	BUK4_20171022_004304a.csv
+VAL@PB	906.53	906.95	BUK4_20171022_004304a.csv
+VAL@PB	907.51	907.86	BUK4_20171022_004304a.csv
+VAL@PB	908.0	908.21	BUK4_20171022_004304a.csv
+VAL@PB	908.7	909.33	BUK4_20171022_004304a.csv
+VAL@PB	909.4	909.96	BUK4_20171022_004304a.csv
+VAL@PB	910.24	910.45	BUK4_20171022_004304a.csv
+VAL@PB	911.22	911.57	BUK4_20171022_004304a.csv
+VAL@PB	911.64	911.99	BUK4_20171022_004304a.csv
+VAL@PB	912.97	913.25	BUK4_20171022_004304a.csv
+VAL@PB	913.39	913.74	BUK4_20171022_004304a.csv
+VAL@PB	913.81	914.09	BUK4_20171022_004304a.csv
+VAL@PB	914.65	915.0	BUK4_20171022_004304a.csv
+VAL@PB	916.26	916.47	BUK4_20171022_004304a.csv
+VAL@PB	916.61	916.89	BUK4_20171022_004304a.csv
+VAL@PB	917.59	918.08	BUK4_20171022_004304a.csv
+VAL@PB	918.43	918.64	BUK4_20171022_004304a.csv
+VAL@PB	918.92	919.55	BUK4_20171022_004304a.csv
+VAL@PB	919.62	919.9	BUK4_20171022_004304a.csv
+VAL@PB	920.32	920.53	BUK4_20171022_004304a.csv
+VAL@PB	920.74	920.95	BUK4_20171022_004304a.csv
+VAL@PB	921.79	922.0	BUK4_20171022_004304a.csv
+VAL@PB	922.28	922.56	BUK4_20171022_004304a.csv
+VAL@PB	922.91	923.33	BUK4_20171022_004304a.csv
+VAL@PB	923.54	923.82	BUK4_20171022_004304a.csv
+VAL@PB	924.38	924.66	BUK4_20171022_004304a.csv
+VAL@PB	924.8	925.08	BUK4_20171022_004304a.csv
+VAL@PB	925.36	925.57	BUK4_20171022_004304a.csv
+VAL@PB	926.2	926.48	BUK4_20171022_004304a.csv
+VAL@PB	927.74	927.95	BUK4_20171022_004304a.csv
+VAL@PB	929.63	930.33	BUK4_20171022_004304a.csv
+VAL@PB	930.82	931.31	BUK4_20171022_004304a.csv
+VAL@PB	931.73	932.01	BUK4_20171022_004304a.csv
+VAL@PB	932.15	932.43	BUK4_20171022_004304a.csv
+VAL@PB	932.99	933.27	BUK4_20171022_004304a.csv
+VAL@PB	933.34	933.69	BUK4_20171022_004304a.csv
+VAL@PB	934.11	934.6	BUK4_20171022_004304a.csv
+VAL@PB	935.37	935.65	BUK4_20171022_004304a.csv
+VAL@PB	935.93	936.28	BUK4_20171022_004304a.csv
+VAL@PB	937.19	937.47	BUK4_20171022_004304a.csv
+VAL@PB	938.1	938.38	BUK4_20171022_004304a.csv
+VAL@PB	938.73	939.22	BUK4_20171022_004304a.csv
+VAL@PB	939.85	940.06	BUK4_20171022_004304a.csv
+VAL@PB	940.13	940.41	BUK4_20171022_004304a.csv
+VAL@PB	940.55	940.97	BUK4_20171022_004304a.csv
+VAL@PB	941.11	941.39	BUK4_20171022_004304a.csv
+VAL@PB	941.46	941.67	BUK4_20171022_004304a.csv
+VAL@PB	942.23	942.44	BUK4_20171022_004304a.csv
+VAL@PB	942.58	943.14	BUK4_20171022_004304a.csv
+VAL@PB	943.28	943.49	BUK4_20171022_004304a.csv
+VAL@PB	943.7	944.19	BUK4_20171022_004304a.csv
+VAL@PB	944.33	944.68	BUK4_20171022_004304a.csv
+VAL@PB	944.82	945.03	BUK4_20171022_004304a.csv
+VAL@PB	945.1	945.38	BUK4_20171022_004304a.csv
+VAL@PB	945.45	945.66	BUK4_20171022_004304a.csv
+VAL@PB	945.94	946.29	BUK4_20171022_004304a.csv
+VAL@PB	947.34	947.62	BUK4_20171022_004304a.csv
+VAL@PB	948.67	948.88	BUK4_20171022_004304a.csv
+VAL@PB	949.37	949.65	BUK4_20171022_004304a.csv
+VAL@PB	949.93	950.28	BUK4_20171022_004304a.csv
+VAL@PB	950.49	951.26	BUK4_20171022_004304a.csv
+VAL@PB	951.61	951.96	BUK4_20171022_004304a.csv
+VAL@PB	952.31	952.59	BUK4_20171022_004304a.csv
+VAL@PB	952.73	953.43	BUK4_20171022_004304a.csv
+VAL@PB	953.92	954.34	BUK4_20171022_004304a.csv
+VAL@PB	954.48	954.69	BUK4_20171022_004304a.csv
+VAL@PB	954.76	955.39	BUK4_20171022_004304a.csv
+VAL@PB	955.6	955.81	BUK4_20171022_004304a.csv
+VAL@PB	957.07	957.28	BUK4_20171022_004304a.csv
+VAL@PB	958.05	958.4	BUK4_20171022_004304a.csv
+VAL@PB	958.61	958.82	BUK4_20171022_004304a.csv
+VAL@PB	959.59	959.87	BUK4_20171022_004304a.csv
+VAL@PB	959.94	960.43	BUK4_20171022_004304a.csv
+VAL@PB	960.78	961.83	BUK4_20171022_004304a.csv
+VAL@PB	961.9	962.18	BUK4_20171022_004304a.csv
+VAL@PB	962.25	962.46	BUK4_20171022_004304a.csv
+VAL@PB	962.95	963.23	BUK4_20171022_004304a.csv
+VAL@PB	963.37	963.93	BUK4_20171022_004304a.csv
+VAL@PB	964.07	964.42	BUK4_20171022_004304a.csv
+VAL@PB	965.47	965.82	BUK4_20171022_004304a.csv
+VAL@PB	965.89	966.17	BUK4_20171022_004304a.csv
+VAL@PB	966.38	966.66	BUK4_20171022_004304a.csv
+VAL@PB	966.73	967.01	BUK4_20171022_004304a.csv
+VAL@PB	967.22	967.5	BUK4_20171022_004304a.csv
+VAL@PB	967.78	968.55	BUK4_20171022_004304a.csv
+VAL@PB	968.62	968.83	BUK4_20171022_004304a.csv
+VAL@PB	969.25	969.46	BUK4_20171022_004304a.csv
+VAL@PB	970.02	970.23	BUK4_20171022_004304a.csv
+VAL@PB	970.79	971.07	BUK4_20171022_004304a.csv
+VAL@PB	971.21	971.42	BUK4_20171022_004304a.csv
+VAL@PB	971.98	972.96	BUK4_20171022_004304a.csv
+VAL@PB	973.03	973.38	BUK4_20171022_004304a.csv
+VAL@PB	973.45	973.8	BUK4_20171022_004304a.csv
+VAL@PB	973.87	974.29	BUK4_20171022_004304a.csv
+VAL@PB	974.43	974.78	BUK4_20171022_004304a.csv
+VAL@PB	974.85	975.48	BUK4_20171022_004304a.csv
+VAL@PB	975.55	976.11	BUK4_20171022_004304a.csv
+VAL@PB	976.39	976.88	BUK4_20171022_004304a.csv
+VAL@PB	977.93	978.14	BUK4_20171022_004304a.csv
+VAL@PB	978.21	978.56	BUK4_20171022_004304a.csv
+VAL@PB	978.63	978.98	BUK4_20171022_004304a.csv
+VAL@PB	979.4	979.89	BUK4_20171022_004304a.csv
+VAL@PB	980.03	980.52	BUK4_20171022_004304a.csv
+VAL@PB	981.64	981.85	BUK4_20171022_004304a.csv
+VAL@PB	982.55	983.04	BUK4_20171022_004304a.csv
+VAL@PB	984.02	984.37	BUK4_20171022_004304a.csv
+VAL@PB	984.79	985.0	BUK4_20171022_004304a.csv
+VAL@PB	985.07	985.42	BUK4_20171022_004304a.csv
+VAL@PB	985.49	986.47	BUK4_20171022_004304a.csv
+VAL@PB	987.17	987.45	BUK4_20171022_004304a.csv
+VAL@PB	987.52	988.01	BUK4_20171022_004304a.csv
+VAL@PB	988.92	989.13	BUK4_20171022_004304a.csv
+VAL@PB	989.34	989.55	BUK4_20171022_004304a.csv
+VAL@PB	989.76	990.18	BUK4_20171022_004304a.csv
+VAL@PB	990.74	991.3	BUK4_20171022_004304a.csv
+VAL@PB	992.56	993.33	BUK4_20171022_004304a.csv
+VAL@PB	993.4	993.89	BUK4_20171022_004304a.csv
+VAL@PB	994.1	994.73	BUK4_20171022_004304a.csv
+VAL@PB	994.87	995.08	BUK4_20171022_004304a.csv
+VAL@PB	995.64	995.92	BUK4_20171022_004304a.csv
+VAL@PB	996.06	996.27	BUK4_20171022_004304a.csv
+VAL@PB	996.41	996.69	BUK4_20171022_004304a.csv
+VAL@PB	997.53	997.74	BUK4_20171022_004304a.csv
+VAL@PB	997.88	998.23	BUK4_20171022_004304a.csv
+VAL@PB	998.3	998.51	BUK4_20171022_004304a.csv
+VAL@PB	998.86	999.21	BUK4_20171022_004304a.csv
+VAL@PB	999.49	1000.33	BUK4_20171022_004304a.csv
+VAL@PB	1000.4	1000.82	BUK4_20171022_004304a.csv
+VAL@PB	1001.66	1001.87	BUK4_20171022_004304a.csv
+VAL@PB	1003.41	1003.76	BUK4_20171022_004304a.csv
+VAL@PB	1003.83	1004.04	BUK4_20171022_004304a.csv
+VAL@PB	1004.25	1004.6	BUK4_20171022_004304a.csv
+VAL@PB	1004.88	1005.09	BUK4_20171022_004304a.csv
+VAL@PB	1005.23	1006.0	BUK4_20171022_004304a.csv
+VAL@PB	1006.07	1006.35	BUK4_20171022_004304a.csv
+VAL@PB	1006.42	1006.7	BUK4_20171022_004304a.csv
+VAL@PB	1006.98	1007.61	BUK4_20171022_004304a.csv
+VAL@PB	1008.66	1009.01	BUK4_20171022_004304a.csv
+VAL@PB	1009.29	1009.5	BUK4_20171022_004304a.csv
+VAL@PB	1009.64	1009.92	BUK4_20171022_004304a.csv
+VAL@PB	1009.99	1010.2	BUK4_20171022_004304a.csv
+VAL@PB	1010.27	1010.55	BUK4_20171022_004304a.csv
+VAL@PB	1010.76	1011.18	BUK4_20171022_004304a.csv
+VAL@PB	1011.74	1012.16	BUK4_20171022_004304a.csv
+VAL@PB	1012.23	1012.58	BUK4_20171022_004304a.csv
+VAL@PB	1013.35	1013.56	BUK4_20171022_004304a.csv
+VAL@PB	1013.63	1013.91	BUK4_20171022_004304a.csv
+VAL@PB	1014.05	1014.75	BUK4_20171022_004304a.csv
+VAL@PB	1015.24	1015.52	BUK4_20171022_004304a.csv
+VAL@PB	1016.01	1016.57	BUK4_20171022_004304a.csv
+VAL@PB	1017.62	1017.9	BUK4_20171022_004304a.csv
+VAL@PB	1017.97	1018.39	BUK4_20171022_004304a.csv
+VAL@PB	1018.46	1018.74	BUK4_20171022_004304a.csv
+VAL@PB	1018.81	1019.02	BUK4_20171022_004304a.csv
+VAL@PB	1019.93	1020.14	BUK4_20171022_004304a.csv
+VAL@PB	1020.98	1021.33	BUK4_20171022_004304a.csv
+VAL@PB	1021.61	1021.82	BUK4_20171022_004304a.csv
+VAL@PB	1022.66	1023.15	BUK4_20171022_004304a.csv
+VAL@PB	1026.51	1026.93	BUK4_20171022_004304a.csv
+VAL@PB	1028.47	1028.75	BUK4_20171022_004304a.csv
+VAL@PB	1028.89	1029.45	BUK4_20171022_004304a.csv
+VAL@PB	1030.08	1030.92	BUK4_20171022_004304a.csv
+VAL@PB	345.52	345.92	BUK5_20161101_002104a.csv
+VAL@PB	346.37	347.52	BUK5_20161101_002104a.csv
+VAL@PB	348.22	348.82	BUK5_20161101_002104a.csv
+VAL@PB	348.87	350.02	BUK5_20161101_002104a.csv
+VAL@PB	350.22	350.62	BUK5_20161101_002104a.csv
+VAL@PB	350.97	352.47	BUK5_20161101_002104a.csv
+VAL@PB	352.52	354.37	BUK5_20161101_002104a.csv
+VAL@PB	354.82	355.17	BUK5_20161101_002104a.csv
+VAL@PB	355.47	356.27	BUK5_20161101_002104a.csv
+VAL@PB	356.67	356.92	BUK5_20161101_002104a.csv
+VAL@PB	357.42	357.67	BUK5_20161101_002104a.csv
+VAL@PB	359.02	359.27	BUK5_20161101_002104a.csv
+VAL@PB	359.32	360.02	BUK5_20161101_002104a.csv
+VAL@PB	360.22	360.77	BUK5_20161101_002104a.csv
+VAL@PB	360.82	361.07	BUK5_20161101_002104a.csv
+VAL@PB	361.32	361.57	BUK5_20161101_002104a.csv
+VAL@PB	361.77	362.12	BUK5_20161101_002104a.csv
+VAL@PB	362.17	362.52	BUK5_20161101_002104a.csv
+VAL@PB	362.62	363.32	BUK5_20161101_002104a.csv
+VAL@PB	364.27	364.72	BUK5_20161101_002104a.csv
+VAL@PB	365.47	365.77	BUK5_20161101_002104a.csv
+VAL@PB	368.47	368.72	BUK5_20161101_002104a.csv
+VAL@PB	369.72	369.92	BUK5_20161101_002104a.csv
+VAL@PB	370.07	370.32	BUK5_20161101_002104a.csv
+VAL@PB	371.07	371.32	BUK5_20161101_002104a.csv
+VAL@PB	371.37	371.62	BUK5_20161101_002104a.csv
+VAL@PB	371.87	372.12	BUK5_20161101_002104a.csv
+VAL@PB	372.27	372.57	BUK5_20161101_002104a.csv
+VAL@PB	373.62	373.97	BUK5_20161101_002104a.csv
+VAL@PB	374.02	374.27	BUK5_20161101_002104a.csv
+VAL@PB	374.32	374.62	BUK5_20161101_002104a.csv
+VAL@PB	376.12	376.37	BUK5_20161101_002104a.csv
+VAL@PB	376.47	376.77	BUK5_20161101_002104a.csv
+VAL@PB	376.82	377.87	BUK5_20161101_002104a.csv
+VAL@PB	378.12	378.67	BUK5_20161101_002104a.csv
+VAL@PB	378.92	379.27	BUK5_20161101_002104a.csv
+VAL@PB	380.32	380.62	BUK5_20161101_002104a.csv
+VAL@PB	380.67	381.52	BUK5_20161101_002104a.csv
+VAL@PB	381.87	382.32	BUK5_20161101_002104a.csv
+VAL@PB	382.37	383.07	BUK5_20161101_002104a.csv
+VAL@PB	383.72	384.37	BUK5_20161101_002104a.csv
+VAL@PB	384.42	385.27	BUK5_20161101_002104a.csv
+VAL@PB	385.32	385.57	BUK5_20161101_002104a.csv
+VAL@PB	385.62	386.27	BUK5_20161101_002104a.csv
+VAL@PB	386.57	387.22	BUK5_20161101_002104a.csv
+VAL@PB	387.92	388.22	BUK5_20161101_002104a.csv
+VAL@PB	388.37	388.82	BUK5_20161101_002104a.csv
+VAL@PB	388.87	389.87	BUK5_20161101_002104a.csv
+VAL@PB	389.92	390.42	BUK5_20161101_002104a.csv
+VAL@PB	390.67	391.07	BUK5_20161101_002104a.csv
+VAL@PB	392.32	392.67	BUK5_20161101_002104a.csv
+VAL@PB	393.82	394.22	BUK5_20161101_002104a.csv
+VAL@PB	395.12	395.52	BUK5_20161101_002104a.csv
+VAL@PB	396.42	397.32	BUK5_20161101_002104a.csv
+VAL@PB	397.37	397.97	BUK5_20161101_002104a.csv
+VAL@PB	398.02	398.42	BUK5_20161101_002104a.csv
+VAL@PB	398.92	399.22	BUK5_20161101_002104a.csv
+VAL@PB	399.92	400.27	BUK5_20161101_002104a.csv
+VAL@PB	401.27	401.52	BUK5_20161101_002104a.csv
+VAL@PB	402.07	402.42	BUK5_20161101_002104a.csv
+VAL@PB	402.52	403.07	BUK5_20161101_002104a.csv
+VAL@PB	403.22	403.42	BUK5_20161101_002104a.csv
+VAL@PB	404.12	404.37	BUK5_20161101_002104a.csv
+VAL@PB	404.42	405.37	BUK5_20161101_002104a.csv
+VAL@PB	406.12	406.52	BUK5_20161101_002104a.csv
+VAL@PB	406.57	407.02	BUK5_20161101_002104a.csv
+VAL@PB	407.17	407.62	BUK5_20161101_002104a.csv
+VAL@PB	407.72	408.37	BUK5_20161101_002104a.csv
+VAL@PB	408.97	409.27	BUK5_20161101_002104a.csv
+VAL@PB	411.12	411.37	BUK5_20161101_002104a.csv
+VAL@PB	411.47	411.87	BUK5_20161101_002104a.csv
+VAL@PB	412.67	413.02	BUK5_20161101_002104a.csv
+VAL@PB	413.32	414.22	BUK5_20161101_002104a.csv
+VAL@PB	415.67	415.87	BUK5_20161101_002104a.csv
+VAL@PB	416.17	416.42	BUK5_20161101_002104a.csv
+VAL@PB	417.42	417.77	BUK5_20161101_002104a.csv
+VAL@PB	418.42	418.62	BUK5_20161101_002104a.csv
+VAL@PB	419.17	419.52	BUK5_20161101_002104a.csv
+VAL@PB	419.62	419.87	BUK5_20161101_002104a.csv
+VAL@PB	422.72	423.02	BUK5_20161101_002104a.csv
+VAL@PB	424.02	424.22	BUK5_20161101_002104a.csv
+VAL@PB	429.62	430.02	BUK5_20161101_002104a.csv
+VAL@PB	430.32	430.77	BUK5_20161101_002104a.csv
+VAL@PB	430.87	431.12	BUK5_20161101_002104a.csv
+VAL@PB	431.27	431.52	BUK5_20161101_002104a.csv
+VAL@PB	431.57	431.82	BUK5_20161101_002104a.csv
+VAL@PB	432.37	432.62	BUK5_20161101_002104a.csv
+VAL@PB	432.72	433.07	BUK5_20161101_002104a.csv
+VAL@PB	434.82	435.42	BUK5_20161101_002104a.csv
+VAL@PB	435.52	436.32	BUK5_20161101_002104a.csv
+VAL@PB	436.77	436.97	BUK5_20161101_002104a.csv
+VAL@PB	437.02	437.62	BUK5_20161101_002104a.csv
+VAL@PB	437.67	437.92	BUK5_20161101_002104a.csv
+VAL@PB	437.97	438.32	BUK5_20161101_002104a.csv
+VAL@PB	438.67	438.97	BUK5_20161101_002104a.csv
+VAL@PB	440.52	440.77	BUK5_20161101_002104a.csv
+VAL@PB	441.37	442.02	BUK5_20161101_002104a.csv
+VAL@PB	442.77	442.97	BUK5_20161101_002104a.csv
+VAL@PB	443.07	443.37	BUK5_20161101_002104a.csv
+VAL@PB	443.57	443.82	BUK5_20161101_002104a.csv
+VAL@PB	443.87	444.12	BUK5_20161101_002104a.csv
+VAL@PB	444.67	444.92	BUK5_20161101_002104a.csv
+VAL@PB	445.02	445.22	BUK5_20161101_002104a.csv
+VAL@PB	445.62	445.87	BUK5_20161101_002104a.csv
+VAL@PB	450.52	450.82	BUK5_20161101_002104a.csv
+VAL@PB	451.47	451.92	BUK5_20161101_002104a.csv
+VAL@PB	452.22	452.97	BUK5_20161101_002104a.csv
+VAL@PB	453.57	453.87	BUK5_20161101_002104a.csv
+VAL@PB	454.42	454.62	BUK5_20161101_002104a.csv
+VAL@PB	456.77	456.97	BUK5_20161101_002104a.csv
+VAL@PB	457.17	457.37	BUK5_20161101_002104a.csv
+VAL@PB	461.12	461.47	BUK5_20161101_002104a.csv
+VAL@PB	461.52	462.07	BUK5_20161101_002104a.csv
+VAL@PB	462.67	463.42	BUK5_20161101_002104a.csv
+VAL@PB	463.47	463.92	BUK5_20161101_002104a.csv
+VAL@PB	465.32	465.62	BUK5_20161101_002104a.csv
+VAL@PB	465.92	466.17	BUK5_20161101_002104a.csv
+VAL@PB	466.22	466.47	BUK5_20161101_002104a.csv
+VAL@PB	466.77	467.02	BUK5_20161101_002104a.csv
+VAL@PB	469.97	470.27	BUK5_20161101_002104a.csv
+VAL@PB	471.27	471.57	BUK5_20161101_002104a.csv
+VAL@PB	471.77	472.07	BUK5_20161101_002104a.csv
+VAL@PB	472.42	472.67	BUK5_20161101_002104a.csv
+VAL@PB	473.72	474.32	BUK5_20161101_002104a.csv
+VAL@PB	476.02	476.27	BUK5_20161101_002104a.csv
+VAL@PB	476.47	476.77	BUK5_20161101_002104a.csv
+VAL@PB	477.72	478.17	BUK5_20161101_002104a.csv
+VAL@PB	480.17	480.37	BUK5_20161101_002104a.csv
+VAL@PB	480.82	481.12	BUK5_20161101_002104a.csv
+VAL@PB	481.67	481.92	BUK5_20161101_002104a.csv
+VAL@PB	482.87	483.87	BUK5_20161101_002104a.csv
+VAL@PB	485.22	485.47	BUK5_20161101_002104a.csv
+VAL@PB	485.87	486.17	BUK5_20161101_002104a.csv
+VAL@PB	486.37	487.07	BUK5_20161101_002104a.csv
+VAL@PB	487.77	488.32	BUK5_20161101_002104a.csv
+VAL@PB	488.42	488.62	BUK5_20161101_002104a.csv
+VAL@PB	489.07	489.32	BUK5_20161101_002104a.csv
+VAL@PB	489.57	489.97	BUK5_20161101_002104a.csv
+VAL@PB	490.47	490.72	BUK5_20161101_002104a.csv
+VAL@PB	491.92	492.22	BUK5_20161101_002104a.csv
+VAL@PB	492.27	492.62	BUK5_20161101_002104a.csv
+VAL@PB	492.77	493.77	BUK5_20161101_002104a.csv
+VAL@PB	494.17	494.62	BUK5_20161101_002104a.csv
+VAL@PB	494.72	495.02	BUK5_20161101_002104a.csv
+VAL@PB	496.22	496.47	BUK5_20161101_002104a.csv
+VAL@PB	497.22	497.57	BUK5_20161101_002104a.csv
+VAL@PB	498.12	498.47	BUK5_20161101_002104a.csv
+VAL@PB	498.57	499.12	BUK5_20161101_002104a.csv
+VAL@PB	499.17	499.77	BUK5_20161101_002104a.csv
+VAL@PB	499.92	500.27	BUK5_20161101_002104a.csv
+VAL@PB	501.02	501.62	BUK5_20161101_002104a.csv
+VAL@PB	502.27	502.52	BUK5_20161101_002104a.csv
+VAL@PB	502.62	503.17	BUK5_20161101_002104a.csv
+VAL@PB	503.32	503.72	BUK5_20161101_002104a.csv
+VAL@PB	503.77	504.22	BUK5_20161101_002104a.csv
+VAL@PB	505.47	505.82	BUK5_20161101_002104a.csv
+VAL@PB	507.17	508.12	BUK5_20161101_002104a.csv
+VAL@PB	508.17	508.67	BUK5_20161101_002104a.csv
+VAL@PB	509.87	510.32	BUK5_20161101_002104a.csv
+VAL@PB	512.17	512.77	BUK5_20161101_002104a.csv
+VAL@PB	516.22	516.52	BUK5_20161101_002104a.csv
+VAL@PB	516.92	517.17	BUK5_20161101_002104a.csv
+VAL@PB	517.8199999999999	518.17	BUK5_20161101_002104a.csv
+VAL@PB	518.8199999999999	519.12	BUK5_20161101_002104a.csv
+VAL@PB	519.17	519.37	BUK5_20161101_002104a.csv
+VAL@PB	519.42	519.67	BUK5_20161101_002104a.csv
+VAL@PB	520.17	521.12	BUK5_20161101_002104a.csv
+VAL@PB	522.12	522.47	BUK5_20161101_002104a.csv
+VAL@PB	522.77	522.97	BUK5_20161101_002104a.csv
+VAL@PB	524.37	524.72	BUK5_20161101_002104a.csv
+VAL@PB	524.77	525.22	BUK5_20161101_002104a.csv
+VAL@PB	527.52	527.72	BUK5_20161101_002104a.csv
+VAL@PB	529.5699999999999	529.77	BUK5_20161101_002104a.csv
+VAL@PB	530.47	530.87	BUK5_20161101_002104a.csv
+VAL@PB	531.02	531.22	BUK5_20161101_002104a.csv
+VAL@PB	532.27	532.72	BUK5_20161101_002104a.csv
+VAL@PB	532.87	533.22	BUK5_20161101_002104a.csv
+VAL@PB	534.97	535.47	BUK5_20161101_002104a.csv
+VAL@PB	535.77	536.02	BUK5_20161101_002104a.csv
+VAL@PB	536.5699999999999	537.3199999999999	BUK5_20161101_002104a.csv
+VAL@PB	537.37	537.77	BUK5_20161101_002104a.csv
+VAL@PB	537.87	538.37	BUK5_20161101_002104a.csv
+VAL@PB	538.42	538.77	BUK5_20161101_002104a.csv
+VAL@PB	538.8199999999999	539.12	BUK5_20161101_002104a.csv
+VAL@PB	539.22	539.52	BUK5_20161101_002104a.csv
+VAL@PB	539.92	540.12	BUK5_20161101_002104a.csv
+VAL@PB	540.3199999999999	540.67	BUK5_20161101_002104a.csv
+VAL@PB	541.87	542.5699999999999	BUK5_20161101_002104a.csv
+VAL@PB	542.92	543.12	BUK5_20161101_002104a.csv
+VAL@PB	543.17	543.62	BUK5_20161101_002104a.csv
+VAL@PB	544.17	544.62	BUK5_20161101_002104a.csv
+VAL@PB	544.8199999999999	545.27	BUK5_20161101_002104a.csv
+VAL@PB	545.72	546.22	BUK5_20161101_002104a.csv
+VAL@PB	546.42	547.22	BUK5_20161101_002104a.csv
+VAL@PB	547.77	548.02	BUK5_20161101_002104a.csv
+VAL@PB	548.27	548.52	BUK5_20161101_002104a.csv
+VAL@PB	549.92	550.17	BUK5_20161101_002104a.csv
+VAL@PB	551.27	551.47	BUK5_20161101_002104a.csv
+VAL@PB	552.37	552.72	BUK5_20161101_002104a.csv
+VAL@PB	553.12	553.37	BUK5_20161101_002104a.csv
+VAL@PB	553.8199999999999	554.12	BUK5_20161101_002104a.csv
+VAL@PB	555.27	556.0699999999999	BUK5_20161101_002104a.csv
+VAL@PB	556.12	556.37	BUK5_20161101_002104a.csv
+VAL@PB	557.0699999999999	557.62	BUK5_20161101_002104a.csv
+VAL@PB	558.42	558.72	BUK5_20161101_002104a.csv
+VAL@PB	560.0699999999999	560.27	BUK5_20161101_002104a.csv
+VAL@PB	561.42	561.72	BUK5_20161101_002104a.csv
+VAL@PB	562.87	563.5699999999999	BUK5_20161101_002104a.csv
+VAL@PB	565.0699999999999	565.3199999999999	BUK5_20161101_002104a.csv
+VAL@PB	565.37	565.77	BUK5_20161101_002104a.csv
+VAL@PB	566.27	566.47	BUK5_20161101_002104a.csv
+VAL@PB	566.52	566.87	BUK5_20161101_002104a.csv
+VAL@PB	568.12	568.37	BUK5_20161101_002104a.csv
+VAL@PB	568.62	568.87	BUK5_20161101_002104a.csv
+VAL@PB	569.02	569.22	BUK5_20161101_002104a.csv
+VAL@PB	569.5699999999999	570.17	BUK5_20161101_002104a.csv
+VAL@PB	570.3199999999999	570.8199999999999	BUK5_20161101_002104a.csv
+VAL@PB	571.22	571.52	BUK5_20161101_002104a.csv
+VAL@PB	571.87	572.12	BUK5_20161101_002104a.csv
+VAL@PB	572.37	572.62	BUK5_20161101_002104a.csv
+VAL@PB	573.17	573.37	BUK5_20161101_002104a.csv
+VAL@PB	573.52	573.8199999999999	BUK5_20161101_002104a.csv
+VAL@PB	574.12	574.62	BUK5_20161101_002104a.csv
+VAL@PB	574.8199999999999	575.0699999999999	BUK5_20161101_002104a.csv
+VAL@PB	575.12	575.37	BUK5_20161101_002104a.csv
+VAL@PB	576.52	576.87	BUK5_20161101_002104a.csv
+VAL@PB	577.12	577.47	BUK5_20161101_002104a.csv
+VAL@PB	577.52	577.87	BUK5_20161101_002104a.csv
+VAL@PB	578.02	578.37	BUK5_20161101_002104a.csv
+VAL@PB	579.27	579.47	BUK5_20161101_002104a.csv
+VAL@PB	580.8199999999999	581.17	BUK5_20161101_002104a.csv
+VAL@PB	581.22	581.47	BUK5_20161101_002104a.csv
+VAL@PB	581.52	581.97	BUK5_20161101_002104a.csv
+VAL@PB	582.12	582.67	BUK5_20161101_002104a.csv
+VAL@PB	583.17	583.62	BUK5_20161101_002104a.csv
+VAL@PB	584.5699999999999	584.8199999999999	BUK5_20161101_002104a.csv
+VAL@PB	584.87	585.12	BUK5_20161101_002104a.csv
+VAL@PB	586.5699999999999	586.97	BUK5_20161101_002104a.csv
+VAL@PB	587.0699999999999	587.3199999999999	BUK5_20161101_002104a.csv
+VAL@PB	587.5699999999999	587.92	BUK5_20161101_002104a.csv
+VAL@PB	588.02	588.52	BUK5_20161101_002104a.csv
+VAL@PB	589.5699999999999	589.87	BUK5_20161101_002104a.csv
+VAL@PB	589.97	590.3199999999999	BUK5_20161101_002104a.csv
+VAL@PB	590.77	591.22	BUK5_20161101_002104a.csv
+VAL@PB	591.8199999999999	592.3199999999999	BUK5_20161101_002104a.csv
+VAL@PB	593.17	593.52	BUK5_20161101_002104a.csv
+VAL@PB	593.62	593.87	BUK5_20161101_002104a.csv
+VAL@PB	247.77	248.01	BUK5_20180921_015906a.csv
+VAL@PB	259.77	260.01	BUK5_20180921_015906a.csv
+VAL@PB	274.89	275.13	BUK5_20180921_015906a.csv
+VAL@PB	287.05	287.29	BUK5_20180921_015906a.csv
+VAL@PB	290.01	290.25	BUK5_20180921_015906a.csv
+VAL@PB	292.81	293.05	BUK5_20180921_015906a.csv
+VAL@PB	321.05	321.29	BUK5_20180921_015906a.csv
+VAL@PB	331.77	332.01	BUK5_20180921_015906a.csv
+VAL@PB	346.33000000000004	346.65	BUK5_20180921_015906a.csv
+VAL@PB	373.4500000000001	373.69	BUK5_20180921_015906a.csv
+VAL@PB	379.13	379.4500000000001	BUK5_20180921_015906a.csv
+VAL@PB	401.05	401.29	BUK5_20180921_015906a.csv
+VAL@PB	407.85	408.17	BUK5_20180921_015906a.csv
+VAL@PB	427.53	427.77	BUK5_20180921_015906a.csv
+VAL@PB	435.93	436.17	BUK5_20180921_015906a.csv
+VAL@PB	437.05	437.29	BUK5_20180921_015906a.csv
+VAL@PB	440.89	441.13	BUK5_20180921_015906a.csv
+VAL@PB	447.37	447.77	BUK5_20180921_015906a.csv
+VAL@PB	457.29	457.53	BUK5_20180921_015906a.csv
+VAL@PB	462.33	462.81	BUK5_20180921_015906a.csv
+VAL@PB	462.89	463.13	BUK5_20180921_015906a.csv
+VAL@PB	467.37	467.61	BUK5_20180921_015906a.csv
+VAL@PB	479.85	480.09	BUK5_20180921_015906a.csv
+VAL@PB	483.69	484.01	BUK5_20180921_015906a.csv
+VAL@PB	484.5700000000001	484.81	BUK5_20180921_015906a.csv
+VAL@PB	486.5700000000001	486.81	BUK5_20180921_015906a.csv
+VAL@PB	488.89	489.13	BUK5_20180921_015906a.csv
+VAL@PB	493.21	493.53	BUK5_20180921_015906a.csv
+VAL@PB	504.17	504.49	BUK5_20180921_015906a.csv
+VAL@PB	508.5700000000001	508.89	BUK5_20180921_015906a.csv
+VAL@PB	529.61	529.85	BUK5_20180921_015906a.csv
+VAL@PB	548.33	548.65	BUK5_20180921_015906a.csv
+VAL@PB	558.49	558.73	BUK5_20180921_015906a.csv
+VAL@PB	564.33	564.57	BUK5_20180921_015906a.csv
+VAL@PB	575.77	576.01	BUK5_20180921_015906a.csv
+VAL@PB	578.49	578.73	BUK5_20180921_015906a.csv
+VAL@PB	591.05	591.29	BUK5_20180921_015906a.csv
+VAL@PB	594.41	594.65	BUK5_20180921_015906a.csv
+VAL@PB	608.73	608.97	BUK5_20180921_015906a.csv
+VAL@PB	610.17	610.41	BUK5_20180921_015906a.csv
+VAL@PB	620.49	620.73	BUK5_20180921_015906a.csv
+VAL@PB	628.17	628.41	BUK5_20180921_015906a.csv

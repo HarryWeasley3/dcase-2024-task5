@@ -1,0 +1,461 @@
+{
+  "settings": {
+    "timeline_mode": "global_grid",
+    "overlap_aggregation": "max",
+    "query_selection_mode": "all_windows_streaming",
+    "query_batch_size": 32,
+    "primary_key": "0.55-0.65"
+  },
+  "no_post_primary": {
+    "key": "0.55-0.65",
+    "overall": {
+      "precision": 0.3861752144420917,
+      "recall": 0.10966722723334861,
+      "fmeasure": 17.082,
+      "precision-avg": 0.48051599621106345,
+      "recall-avg": 0.4896299212224979,
+      "fmeasure-avg": 44.981
+    },
+    "per_set": {
+      "HB": {
+        "precision": 0.804185351270553,
+        "recall": 0.8126888217522659,
+        "f-measure": 0.8084147257700977
+      },
+      "PB": {
+        "precision": 0.2564102564102564,
+        "recall": 0.04081632653061224,
+        "f-measure": 0.07042253521126761
+      },
+      "ME": {
+        "precision": 0.38095238095238093,
+        "recall": 0.6153846153846154,
+        "f-measure": 0.47058823529411764
+      }
+    },
+    "per_audio": {
+      "BUK4_20171022_004304a.wav": {
+        "TP": 8,
+        "FP": 13,
+        "FN": 9,
+        "precision": 0.38095238095238093,
+        "recall": 0.47058823529411764,
+        "fmeasure": 0.42105263157894735
+      },
+      "BUK5_20161101_002104a.wav": {
+        "TP": 0,
+        "FP": 13,
+        "FN": 88,
+        "precision": 1e-05,
+        "recall": 1e-05,
+        "fmeasure": 1e-05
+      },
+      "BUK5_20180921_015906a.wav": {
+        "TP": 2,
+        "FP": 3,
+        "FN": 21,
+        "precision": 0.4,
+        "recall": 0.08695652173913043,
+        "fmeasure": 0.14285714285714285
+      },
+      "ME1.wav": {
+        "TP": 7,
+        "FP": 31,
+        "FN": 4,
+        "precision": 0.18421052631578946,
+        "recall": 0.6363636363636364,
+        "fmeasure": 0.2857142857142857
+      },
+      "ME2.wav": {
+        "TP": 25,
+        "FP": 21,
+        "FN": 16,
+        "precision": 0.5434782608695652,
+        "recall": 0.6097560975609756,
+        "fmeasure": 0.5747126436781609
+      },
+      "R4_cleaned recording_13-10-17.wav": {
+        "TP": 18,
+        "FP": 4,
+        "FN": 1,
+        "precision": 0.8181818181818182,
+        "recall": 0.9473684210526315,
+        "fmeasure": 0.8780487804878049
+      },
+      "R4_cleaned recording_16-10-17.wav": {
+        "TP": 29,
+        "FP": 8,
+        "FN": 1,
+        "precision": 0.7837837837837838,
+        "recall": 0.9666666666666667,
+        "fmeasure": 0.8656716417910447
+      },
+      "R4_cleaned recording_17-10-17.wav": {
+        "TP": 36,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fmeasure": 1.0
+      },
+      "R4_cleaned recording_TEL_19-10-17.wav": {
+        "TP": 51,
+        "FP": 1,
+        "FN": 3,
+        "precision": 0.9807692307692307,
+        "recall": 0.9444444444444444,
+        "fmeasure": 0.9622641509433962
+      },
+      "R4_cleaned recording_TEL_20-10-17.wav": {
+        "TP": 64,
+        "FP": 17,
+        "FN": 0,
+        "precision": 0.7901234567901234,
+        "recall": 1.0,
+        "fmeasure": 0.8827586206896552
+      },
+      "R4_cleaned recording_TEL_23-10-17.wav": {
+        "TP": 71,
+        "FP": 23,
+        "FN": 13,
+        "precision": 0.7553191489361702,
+        "recall": 0.8452380952380952,
+        "fmeasure": 0.797752808988764
+      },
+      "R4_cleaned recording_TEL_24-10-17.wav": {
+        "TP": 99,
+        "FP": 8,
+        "FN": 0,
+        "precision": 0.9252336448598131,
+        "recall": 1.0,
+        "fmeasure": 0.9611650485436893
+      },
+      "R4_cleaned recording_TEL_25-10-17.wav": {
+        "TP": 94,
+        "FP": 14,
+        "FN": 5,
+        "precision": 0.8703703703703703,
+        "recall": 0.9494949494949495,
+        "fmeasure": 0.9082125603864735
+      },
+      "file_423_487.wav": {
+        "TP": 57,
+        "FP": 1,
+        "FN": 0,
+        "precision": 0.9827586206896551,
+        "recall": 1.0,
+        "fmeasure": 0.991304347826087
+      },
+      "file_97_113.wav": {
+        "TP": 19,
+        "FP": 55,
+        "FN": 101,
+        "precision": 0.25675675675675674,
+        "recall": 0.15833333333333333,
+        "fmeasure": 0.1958762886597938
+      }
+    }
+  },
+  "best_no_post": {
+    "key": "0.55-0.65",
+    "overall": {
+      "precision": 0.3861752144420917,
+      "recall": 0.10966722723334861,
+      "fmeasure": 17.082,
+      "precision-avg": 0.48051599621106345,
+      "recall-avg": 0.4896299212224979,
+      "fmeasure-avg": 44.981
+    },
+    "per_set": {
+      "HB": {
+        "precision": 0.804185351270553,
+        "recall": 0.8126888217522659,
+        "f-measure": 0.8084147257700977
+      },
+      "PB": {
+        "precision": 0.2564102564102564,
+        "recall": 0.04081632653061224,
+        "f-measure": 0.07042253521126761
+      },
+      "ME": {
+        "precision": 0.38095238095238093,
+        "recall": 0.6153846153846154,
+        "f-measure": 0.47058823529411764
+      }
+    },
+    "per_audio": {
+      "BUK4_20171022_004304a.wav": {
+        "TP": 8,
+        "FP": 13,
+        "FN": 9,
+        "precision": 0.38095238095238093,
+        "recall": 0.47058823529411764,
+        "fmeasure": 0.42105263157894735
+      },
+      "BUK5_20161101_002104a.wav": {
+        "TP": 0,
+        "FP": 13,
+        "FN": 88,
+        "precision": 1e-05,
+        "recall": 1e-05,
+        "fmeasure": 1e-05
+      },
+      "BUK5_20180921_015906a.wav": {
+        "TP": 2,
+        "FP": 3,
+        "FN": 21,
+        "precision": 0.4,
+        "recall": 0.08695652173913043,
+        "fmeasure": 0.14285714285714285
+      },
+      "ME1.wav": {
+        "TP": 7,
+        "FP": 31,
+        "FN": 4,
+        "precision": 0.18421052631578946,
+        "recall": 0.6363636363636364,
+        "fmeasure": 0.2857142857142857
+      },
+      "ME2.wav": {
+        "TP": 25,
+        "FP": 21,
+        "FN": 16,
+        "precision": 0.5434782608695652,
+        "recall": 0.6097560975609756,
+        "fmeasure": 0.5747126436781609
+      },
+      "R4_cleaned recording_13-10-17.wav": {
+        "TP": 18,
+        "FP": 4,
+        "FN": 1,
+        "precision": 0.8181818181818182,
+        "recall": 0.9473684210526315,
+        "fmeasure": 0.8780487804878049
+      },
+      "R4_cleaned recording_16-10-17.wav": {
+        "TP": 29,
+        "FP": 8,
+        "FN": 1,
+        "precision": 0.7837837837837838,
+        "recall": 0.9666666666666667,
+        "fmeasure": 0.8656716417910447
+      },
+      "R4_cleaned recording_17-10-17.wav": {
+        "TP": 36,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fmeasure": 1.0
+      },
+      "R4_cleaned recording_TEL_19-10-17.wav": {
+        "TP": 51,
+        "FP": 1,
+        "FN": 3,
+        "precision": 0.9807692307692307,
+        "recall": 0.9444444444444444,
+        "fmeasure": 0.9622641509433962
+      },
+      "R4_cleaned recording_TEL_20-10-17.wav": {
+        "TP": 64,
+        "FP": 17,
+        "FN": 0,
+        "precision": 0.7901234567901234,
+        "recall": 1.0,
+        "fmeasure": 0.8827586206896552
+      },
+      "R4_cleaned recording_TEL_23-10-17.wav": {
+        "TP": 71,
+        "FP": 23,
+        "FN": 13,
+        "precision": 0.7553191489361702,
+        "recall": 0.8452380952380952,
+        "fmeasure": 0.797752808988764
+      },
+      "R4_cleaned recording_TEL_24-10-17.wav": {
+        "TP": 99,
+        "FP": 8,
+        "FN": 0,
+        "precision": 0.9252336448598131,
+        "recall": 1.0,
+        "fmeasure": 0.9611650485436893
+      },
+      "R4_cleaned recording_TEL_25-10-17.wav": {
+        "TP": 94,
+        "FP": 14,
+        "FN": 5,
+        "precision": 0.8703703703703703,
+        "recall": 0.9494949494949495,
+        "fmeasure": 0.9082125603864735
+      },
+      "file_423_487.wav": {
+        "TP": 57,
+        "FP": 1,
+        "FN": 0,
+        "precision": 0.9827586206896551,
+        "recall": 1.0,
+        "fmeasure": 0.991304347826087
+      },
+      "file_97_113.wav": {
+        "TP": 19,
+        "FP": 55,
+        "FN": 101,
+        "precision": 0.25675675675675674,
+        "recall": 0.15833333333333333,
+        "fmeasure": 0.1958762886597938
+      }
+    }
+  },
+  "best_processed": {
+    "mode": "post_proc",
+    "key": "0.55-0.65",
+    "param": 0.2,
+    "overall": {
+      "precision": 0.3861752144420917,
+      "recall": 0.10966722723334861,
+      "fmeasure": 17.082,
+      "precision-avg": 0.48051599621106345,
+      "recall-avg": 0.4896299212224979,
+      "fmeasure-avg": 44.981
+    },
+    "per_set": {
+      "HB": {
+        "precision": 0.804185351270553,
+        "recall": 0.8126888217522659,
+        "f-measure": 0.8084147257700977
+      },
+      "PB": {
+        "precision": 0.2564102564102564,
+        "recall": 0.04081632653061224,
+        "f-measure": 0.07042253521126761
+      },
+      "ME": {
+        "precision": 0.38095238095238093,
+        "recall": 0.6153846153846154,
+        "f-measure": 0.47058823529411764
+      }
+    },
+    "per_audio": {
+      "BUK4_20171022_004304a.wav": {
+        "TP": 8,
+        "FP": 13,
+        "FN": 9,
+        "precision": 0.38095238095238093,
+        "recall": 0.47058823529411764,
+        "fmeasure": 0.42105263157894735
+      },
+      "BUK5_20161101_002104a.wav": {
+        "TP": 0,
+        "FP": 13,
+        "FN": 88,
+        "precision": 1e-05,
+        "recall": 1e-05,
+        "fmeasure": 1e-05
+      },
+      "BUK5_20180921_015906a.wav": {
+        "TP": 2,
+        "FP": 3,
+        "FN": 21,
+        "precision": 0.4,
+        "recall": 0.08695652173913043,
+        "fmeasure": 0.14285714285714285
+      },
+      "ME1.wav": {
+        "TP": 7,
+        "FP": 31,
+        "FN": 4,
+        "precision": 0.18421052631578946,
+        "recall": 0.6363636363636364,
+        "fmeasure": 0.2857142857142857
+      },
+      "ME2.wav": {
+        "TP": 25,
+        "FP": 21,
+        "FN": 16,
+        "precision": 0.5434782608695652,
+        "recall": 0.6097560975609756,
+        "fmeasure": 0.5747126436781609
+      },
+      "R4_cleaned recording_13-10-17.wav": {
+        "TP": 18,
+        "FP": 4,
+        "FN": 1,
+        "precision": 0.8181818181818182,
+        "recall": 0.9473684210526315,
+        "fmeasure": 0.8780487804878049
+      },
+      "R4_cleaned recording_16-10-17.wav": {
+        "TP": 29,
+        "FP": 8,
+        "FN": 1,
+        "precision": 0.7837837837837838,
+        "recall": 0.9666666666666667,
+        "fmeasure": 0.8656716417910447
+      },
+      "R4_cleaned recording_17-10-17.wav": {
+        "TP": 36,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fmeasure": 1.0
+      },
+      "R4_cleaned recording_TEL_19-10-17.wav": {
+        "TP": 51,
+        "FP": 1,
+        "FN": 3,
+        "precision": 0.9807692307692307,
+        "recall": 0.9444444444444444,
+        "fmeasure": 0.9622641509433962
+      },
+      "R4_cleaned recording_TEL_20-10-17.wav": {
+        "TP": 64,
+        "FP": 17,
+        "FN": 0,
+        "precision": 0.7901234567901234,
+        "recall": 1.0,
+        "fmeasure": 0.8827586206896552
+      },
+      "R4_cleaned recording_TEL_23-10-17.wav": {
+        "TP": 71,
+        "FP": 23,
+        "FN": 13,
+        "precision": 0.7553191489361702,
+        "recall": 0.8452380952380952,
+        "fmeasure": 0.797752808988764
+      },
+      "R4_cleaned recording_TEL_24-10-17.wav": {
+        "TP": 99,
+        "FP": 8,
+        "FN": 0,
+        "precision": 0.9252336448598131,
+        "recall": 1.0,
+        "fmeasure": 0.9611650485436893
+      },
+      "R4_cleaned recording_TEL_25-10-17.wav": {
+        "TP": 94,
+        "FP": 14,
+        "FN": 5,
+        "precision": 0.8703703703703703,
+        "recall": 0.9494949494949495,
+        "fmeasure": 0.9082125603864735
+      },
+      "file_423_487.wav": {
+        "TP": 57,
+        "FP": 1,
+        "FN": 0,
+        "precision": 0.9827586206896551,
+        "recall": 1.0,
+        "fmeasure": 0.991304347826087
+      },
+      "file_97_113.wav": {
+        "TP": 19,
+        "FP": 55,
+        "FN": 101,
+        "precision": 0.25675675675675674,
+        "recall": 0.15833333333333333,
+        "fmeasure": 0.1958762886597938
+      }
+    }
+  }
+}

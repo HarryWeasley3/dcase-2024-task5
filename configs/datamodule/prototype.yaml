@@ -11,3 +11,17 @@ num_workers: 2
 pin_memory: True
 persistent_workers: True
 prefetch_factor: 2
+
+# Optional per-stage overrides. Leave null to fall back to the global values above.
+train_num_workers: null
+val_num_workers: null
+test_num_workers: null
+train_pin_memory: null
+val_pin_memory: null
+test_pin_memory: null
+train_persistent_workers: null
+val_persistent_workers: null
+test_persistent_workers: null
+train_prefetch_factor: null
+val_prefetch_factor: null
+test_prefetch_factor: null

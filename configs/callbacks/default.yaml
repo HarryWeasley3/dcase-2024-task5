@@ -4,6 +4,7 @@ model_checkpoint:
   mode: "max" # "max" means higher metric value is better, can be also "min"
   save_top_k: 1 # save k best models (determined by above metric)
   save_last: True # additionaly always save model from last epoch
+  save_weights_only: False # set True to reduce checkpoint RAM/disk usage, but you can't resume optimizer state
   verbose: False
   dirpath: "checkpoints/"
   filename: "epoch_{epoch:03d}_val_acc_{val/acc:.2f}"

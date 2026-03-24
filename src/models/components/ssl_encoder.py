@@ -211,14 +211,19 @@ class SSLBEATsEncoder(nn.Module):
 
     def get_token_time_stride_sec(self, hop_mel: float, sr: float) -> float:
         """
-        Compute the token time stride in seconds for BEATs patch embedding.
-        Uses Conv2d stride along time (not patch size) to account for overlap.
-        Falls back to 1 if unavailable.
+        Compute the token time stride in seconds for BEATs feature frames.
+        
+        【BUG FIX】: The time stride should be based on the feature extraction hop (hop_mel),
+        NOT the patch embedding stride. Patch stride is already accounted for in the feature 
+        extraction process and should NOT be multiplied again.
+        
+        Patch stride affects HOW patches are created internally, but prob_final frames are 
+        already in the correct time resolution: each frame = hop_mel samples = hop_mel/sr seconds.
+        
+        Previously: stride_t * hop_mel / sr = 16 * 0.01 = 0.16s (WRONG - off by 16x!)
+        Correct: hop_mel / sr = 0.01s (per feature frame)
         """
-        if hasattr(self.backbone, "patch_embedding"):
-            stride = self.backbone.patch_embedding.stride
-            stride_t = stride[0] if isinstance(stride, (tuple, list)) else stride
-            return float(stride_t) * float(hop_mel) / float(sr)
+        # Time stride per feature frame (in seconds) - always based on mel-spectrogram hop
         return float(hop_mel) / float(sr)
 
 

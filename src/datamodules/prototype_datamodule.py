@@ -36,6 +36,18 @@ class PrototypeDataModule(LightningDataModule):
         pin_memory: bool = False,
         persistent_workers: bool = False,
         prefetch_factor: int = 2,
+        train_num_workers: Optional[int] = None,
+        val_num_workers: Optional[int] = None,
+        test_num_workers: Optional[int] = None,
+        train_pin_memory: Optional[bool] = None,
+        val_pin_memory: Optional[bool] = None,
+        test_pin_memory: Optional[bool] = None,
+        train_persistent_workers: Optional[bool] = None,
+        val_persistent_workers: Optional[bool] = None,
+        test_persistent_workers: Optional[bool] = None,
+        train_prefetch_factor: Optional[int] = None,
+        val_prefetch_factor: Optional[int] = None,
+        test_prefetch_factor: Optional[int] = None,
     ):
         super().__init__()
 
@@ -50,13 +62,52 @@ class PrototypeDataModule(LightningDataModule):
         self.data_train: Optional[Dataset] = None
         self.data_val: Optional[Dataset] = None
         self.data_test: Optional[Dataset] = None
-        self.init()
+        self.dataset: Optional[Dataset] = None
+        self.val_dataset: Optional[Dataset] = None
+        self.train_loader: Optional[DataLoader] = None
+        self.val_loader: Optional[DataLoader] = None
+        self.test_loader_instance: Optional[DataLoader] = None
+        self.sampler = None
+        self.val_sampler = None
+
+    def _stage_key(self, stage: Optional[str]) -> Optional[str]:
+        if stage is None:
+            return None
+        return str(stage).lower()
+
+    def _loader_value(self, split: str, key: str):
+        split_value = getattr(self.hparams, f"{split}_{key}", None)
+        if split_value is not None:
+            return split_value
+        return getattr(self.hparams, key)
+
+    def _loader_kwargs(self, split: str):
+        num_workers = int(self._loader_value(split, "num_workers"))
+        pin_memory = bool(self._loader_value(split, "pin_memory"))
+        persistent_workers = bool(self._loader_value(split, "persistent_workers"))
+        prefetch_factor = self._loader_value(split, "prefetch_factor")
+        kwargs = {
+            "num_workers": num_workers,
+            "pin_memory": pin_memory,
+        }
+        if num_workers > 0:
+            kwargs["persistent_workers"] = persistent_workers
+            if prefetch_factor is not None:
+                kwargs["prefetch_factor"] = int(prefetch_factor)
+        return kwargs
 
     def setup(self, stage: Optional[str] = None):
-        pass
+        stage_key = self._stage_key(stage)
+        if stage_key in (None, "fit", "validate"):
+            self._setup_fit()
+        if stage_key in (None, "test", "predict"):
+            self._setup_test()
 
-    def init(self, stage: Optional[str] = None):
-        """Load data. Set variables: `self.data_train`, `self.data_val`, `self.data_test`.
+    def _setup_fit(self):
+        if self.train_loader is not None and self.val_loader is not None:
+            return
+
+        """Load data. Set variables: `self.data_train`, `self.data_val`.
 
         This method is called by lightning when doing `trainer.fit()` and `trainer.test()`,
         so be careful not to execute the random split twice! The `stage` can be used to
@@ -87,6 +138,7 @@ class PrototypeDataModule(LightningDataModule):
                 features=self.hparams.features,
                 train_param=self.hparams.train_param,
             )
+        self.data_train = self.dataset
 
         self.sampler = IdentityBatchSampler(
             self.hparams.train_param,
@@ -101,10 +153,7 @@ class PrototypeDataModule(LightningDataModule):
         self.train_loader = torch.utils.data.DataLoader(
             self.dataset,
             batch_sampler=self.sampler,
-            num_workers=self.hparams.num_workers,
-            pin_memory=self.hparams.pin_memory,
-            persistent_workers=self.hparams.persistent_workers,
-            prefetch_factor=self.hparams.prefetch_factor,
+            **self._loader_kwargs("train"),
         )
 
         # Validation dataset
@@ -113,6 +162,7 @@ class PrototypeDataModule(LightningDataModule):
             features=self.hparams.features,
             train_param=self.hparams.train_param,
         )
+        self.data_val = self.val_dataset
         self.val_sampler = IdentityBatchSampler(
             self.hparams.train_param,
             self.val_dataset.eval_class_idxs,
@@ -126,16 +176,14 @@ class PrototypeDataModule(LightningDataModule):
         self.val_loader = torch.utils.data.DataLoader(
             self.val_dataset,
             batch_sampler=self.val_sampler,
-            num_workers=self.hparams.num_workers,
-            pin_memory=self.hparams.pin_memory,
-            persistent_workers=self.hparams.persistent_workers,
-            prefetch_factor=self.hparams.prefetch_factor,
+            **self._loader_kwargs("val"),
         )
 
+    def _setup_test(self):
+        if self.data_test is not None:
+            return
+
         from src.datamodules.components.test_loader import PrototypeTestSet
-        from src.datamodules.components.test_loader_ada_seglen import (
-            PrototypeAdaSeglenTestSet,
-        )
         from src.datamodules.components.test_loader_ada_seglen_better_neg_v2 import (
             PrototypeAdaSeglenBetterNegTestSetV2,
         )
@@ -156,18 +204,44 @@ class PrototypeDataModule(LightningDataModule):
             )
 
     def train_dataloader(self):
+        self._setup_fit()
         return self.train_loader
 
     def val_dataloader(self):
+        self._setup_fit()
         return self.val_loader
 
     def test_dataloader(self):
-        return DataLoader(
+        self._setup_test()
+        self.test_loader_instance = DataLoader(
             dataset=self.data_test,
             batch_size=1,
-            num_workers=self.hparams.num_workers,
-            pin_memory=self.hparams.pin_memory,
-            persistent_workers=self.hparams.persistent_workers,
-            prefetch_factor=self.hparams.prefetch_factor,
             shuffle=False,
+            **self._loader_kwargs("test"),
         )
+        return self.test_loader_instance
+
+    def _clear_dataset_cache(self, dataset: Optional[Dataset]):
+        if dataset is None:
+            return
+        for attr in (
+            "_pos_seg_cache",
+            "_neg_seg_cache",
+            "_mmap_cache",
+            "segment_buffer",
+            "start_end_buffer",
+        ):
+            value = getattr(dataset, attr, None)
+            if hasattr(value, "clear"):
+                value.clear()
+        order = getattr(dataset, "_mmap_cache_order", None)
+        if hasattr(order, "clear"):
+            order.clear()
+
+    def clear_runtime_caches(self, split: Optional[str] = None):
+        split_key = self._stage_key(split)
+        if split_key in (None, "fit", "validate"):
+            self._clear_dataset_cache(self.dataset)
+            self._clear_dataset_cache(self.val_dataset)
+        if split_key in (None, "test", "predict"):
+            self._clear_dataset_cache(self.data_test)

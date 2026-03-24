@@ -630,6 +630,12 @@ import pandas as pd
 from torch.utils.data import Dataset
 
 from src.datamodules.components.pcen import Feature_Extractor
+from src.utils.sequence_supervision import (
+    build_sequence_supervision_plan,
+    resize_mask,
+    resize_time_first_array,
+    sequence_target_frames,
+)
 
 class PrototypeDynamicArrayDataSet(Dataset):
     def __init__(self, path: dict = {}, features: dict = {}, train_param: dict = {}):
@@ -681,6 +687,8 @@ class PrototypeDynamicArrayDataSet(Dataset):
         self._mmap_cache = {}
         self._mmap_cache_order = []
         self._mmap_cache_max = 4
+        if bool(getattr(self.train_param, "negative_train_contrast", False)) and self._sequence_event_enabled():
+            raise ValueError("negative_train_contrast and sequence-like supervision cannot be enabled together.")
 
     def __len__(self):
         return self.length
@@ -776,12 +784,73 @@ class PrototypeDynamicArrayDataSet(Dataset):
             print(f"Error loading {feature_path}: {e}")
             return np.zeros((128, 1000)) # 返回假数据防止崩溃
 
+    def _sequence_event_enabled(self):
+        return bool(
+            getattr(self.train_param, "sequence_event_loss", False)
+            or getattr(self.train_param, "local_matcher_train_enabled", False)
+            or getattr(self.train_param, "frame_ref_train_enabled", False)
+        )
+
+    def _sequence_context_frames(self):
+        return sequence_target_frames(self.train_param, self.fps)
+
+    def _slice_time_region(self, pcen, start_frame, end_frame):
+        is_time_first = pcen.shape[0] > pcen.shape[1]
+        start_frame = max(int(start_frame), 0)
+        end_frame = max(int(end_frame), start_frame)
+        if is_time_first:
+            return np.array(pcen[start_frame:end_frame, :])
+        return np.array(pcen[:, start_frame:end_frame]).T
+
+    def _build_sequence_context(self, start, end, pcen):
+        is_time_first = pcen.shape[0] > pcen.shape[1]
+        pcen_len = int(pcen.shape[0] if is_time_first else pcen.shape[1])
+        event_start = max(int(start * self.fps), 0)
+        event_end = min(max(int(end * self.fps), event_start + 1), pcen_len)
+        plan = build_sequence_supervision_plan(
+            event_start=event_start,
+            event_end=event_end,
+            total_frames=pcen_len,
+            train_param=self.train_param,
+            fps=self.fps,
+        )
+        raw_context_len = int(plan["raw_context_frames"])
+        target_len = int(plan["target_frames"])
+        ctx_start = int(plan["ctx_start"])
+        ctx_end = int(plan["ctx_end"])
+
+        x = self._slice_time_region(pcen, ctx_start, ctx_end)
+        if x.shape[0] < raw_context_len:
+            x = np.pad(x, ((0, raw_context_len - x.shape[0]), (0, 0)))
+        x = self._normalize(x.astype(np.float32))
+
+        mask = np.zeros((raw_context_len,), dtype=np.float32)
+        rel_start = max(event_start - ctx_start, 0)
+        rel_end = min(event_end - ctx_start, raw_context_len)
+        if rel_end > rel_start:
+            mask[rel_start:rel_end] = 1.0
+        if raw_context_len != target_len:
+            x = resize_time_first_array(x, target_len)
+            mask = resize_mask(mask, target_len)
+        return x.astype(np.float32, copy=False), mask.astype(np.float32, copy=False)
+
     def __getitem__(self, idx):
         class_name = self.classes[idx]
-        segment = self._get_pos_segment_cached(class_name)
+        if self._sequence_event_enabled():
+            segment, seq_context, seq_mask = self._get_pos_example_cached(class_name)
+        else:
+            segment = self._get_pos_segment_cached(class_name)
         self.cnt += 1
 
         if not self.train_param.negative_train_contrast:
+            if self._sequence_event_enabled():
+                return (
+                    segment.astype(np.float32),
+                    self.classes2int[class_name],
+                    class_name,
+                    seq_context.astype(np.float32),
+                    seq_mask.astype(np.float32),
+                )
             return segment.astype(np.float32), self.classes2int[class_name], class_name
         else:
             segment_neg = self._get_neg_segment_cached(class_name)
@@ -792,6 +861,25 @@ class PrototypeDynamicArrayDataSet(Dataset):
                 self.classes2int[class_name] * 2 + 1,
                 class_name,
             )
+
+    def _get_pos_example_cached(self, class_name):
+        buf = self._pos_seg_cache.get(class_name)
+        if buf:
+            return buf.pop()
+
+        segment_idx = np.random.randint(len(self.meta[class_name]["info"]))
+        start, end = self.meta[class_name]["info"][segment_idx]
+        file_path = self.meta[class_name]["file"][segment_idx]
+        pcen_data = self._load_feature_mmap(file_path)
+
+        buf = []
+        seg_len = int(self.seg_len * self.fps)
+        for _ in range(self._seg_cache_max):
+            segment = self.select_segment(start, end, pcen_data, seg_len=seg_len)
+            seq_context, seq_mask = self._build_sequence_context(start, end, pcen_data)
+            buf.append((segment, seq_context, seq_mask))
+        self._pos_seg_cache[class_name] = buf
+        return buf.pop()
 
     def _get_pos_segment_cached(self, class_name):
         # Use cached segments first to reduce small random I/O.

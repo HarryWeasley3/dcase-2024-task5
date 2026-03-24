@@ -1,0 +1,154 @@
+# debug_plot.py - Quick Reference Card
+
+## ⚡ 30-Second Startup
+
+```bash
+cd /home/llxxll/pyProj/dcase-t5/baselines/dcase2024_task5
+source /home/llxxll/APP/miniconda3/etc/profile.d/conda.sh
+conda activate dcase
+
+# Run with checkpoint alone (auto-discovery)
+python debug_plot.py --ckpt logs/experiments/runs/baseline/2026-03-18_00-44-45/checkpoints/epoch_020_val_acc_0.98.ckpt
+
+# OR generate dummy data for testing
+python debug_plot.py --ckpt logs/experiments/runs/baseline/2026-03-18_00-44-45/checkpoints/epoch_020_val_acc_0.98.ckpt --generate-dummy
+```
+
+**Output:** `debug_result.png` (ready in 30-60 seconds)
+
+---
+
+## 📊 What You're Looking At
+
+| Part | What | Means |
+|------|------|-------|
+| Green boxes (top) | Ground truth | Where bird calls actually occur |
+| Blue curve (middle) | Curve A | Probability from frame-by-frame evaluation |
+| Red curve (bottom) | Curve B | Probability from sliding-window evaluation |
+
+---
+
+## ✅ Good vs ❌ Bad Signs
+
+| Good ✅ | Bad ❌ |
+|--------|--------|
+| Blue & Red similar | Blue ≠ Red (feature mismatch!) |
+| Both peak at green | Neither responds to green blocks |
+| 0.0-1.0 range used | Both flat at 0.5 |
+
+---
+
+## 🎯 Most Likely Diagnosis
+
+If you have:
+- **98% val_acc but 5% F-measure** + **Curves A ≠ B**  
+→ **你找到元凶了:** 特征空间错位！训练时用池化特征，测试时用未池化 Token
+
+**解决方案:**
+1. 让评估也用池化特征（与训练一致）
+2. 或者让训练也用未池化 Token（与评估一致）
+
+---
+
+## 📝 Input Checklist
+
+Required:
+- ✓ Checkpoint file (.ckpt)
+- ✓ Pre-extracted features (.npy shape [T, 128])
+- ✓ Labels CSV (columns: Audiofile, Starttime, Endtime)
+
+Optional:
+- ✗ Audio file (.wav) - NOT needed, uses pre-extracted features only
+
+---
+
+## 3️⃣ Critical Implementation Details
+
+### 1. Prototype = Average of pooled support features
+```python
+# NOT just stacking, NOT averaging without pooling
+# Use model's forward() with default pooling applied
+prototype = support_features_pooled.mean(dim=0)
+```
+
+### 2. Time conversion is deterministic
+```python
+# Exact formula: frame_index = int(time_seconds * 100)
+# With sr=16000, hop_mel=160 → 100 frames/second
+seg_len_frames = int(0.2 * 100) = 20 frames exactly
+```
+
+### 3. Distance → Probability uses softmax
+```python
+# d² = Σ(query - prototype)²
+# prob = softmax(-d²)  # Negative distance
+# Result: similar to training code, NOT random sigmoid
+```
+
+---
+
+## 🐛 If It Fails
+
+| Error | Fix |
+|-------|-----|
+| "No .npy features found" | Provide `--features` or run `data_preparation.py` |
+| "ModuleNotFoundError: numpy" | `conda activate dcase` before running |
+| "Checkpoint not found" | Use absolute path or relative to workspace root |
+| "Shape mismatch" | Verify feature file shape is [T_frames, 128] |
+| Both curves flat at 0.5 | Use real features, not dummy data |
+
+---
+
+## 💾 What Gets Created
+
+```
+debug_result.png          ← Your diagnostic plot (open in any image viewer)
+test_audio_logmel.npy     ← Dummy features (if --generate-dummy used)
+dummy_labels.csv          ← Dummy labels (if --generate-dummy used)
+```
+
+---
+
+## 🚀 Power Tips
+
+**Process multiple files:**
+```bash
+ls data/*_logmel.npy | while read f; do
+  python debug_plot.py --ckpt <ckpt> --features "$f" --output "debug_$(basename $f).png"
+done
+```
+
+**Use GPU for speedup:**
+```bash
+python debug_plot.py --ckpt <ckpt> --device cuda
+```
+
+**Custom window size:**
+Edit line 350 in `debug_plot.py`:
+```python
+seg_len=0.3,  # Instead of 0.2s
+hop_seg=0.075  # Instead of 0.05s
+```
+
+---
+
+## 📚 Full Documentation
+
+See: `README_debug_plot.md` for detailed usage  
+See: `IMPLEMENTATION_SUMMARY.md` for technical details
+
+---
+
+## ✨ You Now Have Everything Needed
+
+✅ Complete `debug_plot.py` script  
+✅ Accurate 3 implementation details  
+✅ Instant visual diagnosis  
+✅ <60 second runtime  
+
+**One command to diagnose your feature space mismatch:**
+```bash
+python debug_plot.py --ckpt <checkpoint>
+```
+
+**That's it!** 看图表，5秒内做出诊断。🎯

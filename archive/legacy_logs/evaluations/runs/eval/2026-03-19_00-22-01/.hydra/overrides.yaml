@@ -1,0 +1,3 @@
+- datamodule.num_workers=0
+- datamodule.pin_memory=false
+- datamodule.persistent_workers=false

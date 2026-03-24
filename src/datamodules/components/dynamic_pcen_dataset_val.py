@@ -20,6 +20,12 @@ from tqdm import tqdm
 
 from src.datamodules.components.Datagenerator import Datagen_test
 from src.datamodules.components.pcen import Feature_Extractor
+from src.utils.sequence_supervision import (
+    build_sequence_supervision_plan,
+    resize_mask,
+    resize_time_first_array,
+    sequence_target_frames,
+)
 
 # logmel.npy: log mel spectrogram
 # .npy: PCEN spectrogram
@@ -83,7 +89,6 @@ class PrototypeDynamicArrayDataSetVal(Dataset):
         self.build_meta()
         # self.build_mask()
         # self.load_mask()
-        self.build_buffer()
 
         self.classes = list(self.meta.keys())
         self.classes2int = self.get_class2int()
@@ -97,6 +102,12 @@ class PrototypeDynamicArrayDataSetVal(Dataset):
         self._pos_seg_cache = {}
         self._neg_seg_cache = {}
         self._seg_cache_max = 3
+        # Keep only a few open feature mappings per process to limit host RAM growth.
+        self._mmap_cache = {}
+        self._mmap_cache_order = []
+        self._mmap_cache_max = 4
+        if bool(getattr(self.train_param, "negative_train_contrast", False)) and self._sequence_event_enabled():
+            raise ValueError("negative_train_contrast and sequence-like supervision cannot be enabled together.")
 
     def __len__(self):
         # Every two hours of positive data
@@ -104,8 +115,19 @@ class PrototypeDynamicArrayDataSetVal(Dataset):
 
     def __getitem__(self, idx):
         class_name = self.classes[idx]
-        segment = self._get_pos_segment_cached(class_name)
+        if self._sequence_event_enabled():
+            segment, seq_context, seq_mask = self._get_pos_example_cached(class_name)
+        else:
+            segment = self._get_pos_segment_cached(class_name)
         if not self.train_param.negative_train_contrast:
+            if self._sequence_event_enabled():
+                return (
+                    segment.astype(np.float32),
+                    self.classes2int[class_name],
+                    class_name,
+                    seq_context.astype(np.float32),
+                    seq_mask.astype(np.float32),
+                )
             return segment.astype(np.float32), self.classes2int[class_name], class_name
         else:
             segment_neg = self._get_neg_segment_cached(class_name)
@@ -118,6 +140,56 @@ class PrototypeDynamicArrayDataSetVal(Dataset):
                 class_name,
             )
 
+    def _sequence_event_enabled(self):
+        return bool(
+            getattr(self.train_param, "sequence_event_loss", False)
+            or getattr(self.train_param, "local_matcher_train_enabled", False)
+            or getattr(self.train_param, "frame_ref_train_enabled", False)
+        )
+
+    def _sequence_context_frames(self):
+        return sequence_target_frames(self.train_param, self.fps)
+
+    def _slice_time_region(self, pcen, start_frame, end_frame):
+        is_time_first = pcen.shape[0] > pcen.shape[1]
+        start_frame = max(int(start_frame), 0)
+        end_frame = max(int(end_frame), start_frame)
+        if is_time_first:
+            return np.array(pcen[start_frame:end_frame, :])
+        return np.array(pcen[:, start_frame:end_frame]).T
+
+    def _build_sequence_context(self, start, end, pcen):
+        is_time_first = pcen.shape[0] > pcen.shape[1]
+        pcen_len = int(pcen.shape[0] if is_time_first else pcen.shape[1])
+        event_start = max(int(start * self.fps), 0)
+        event_end = min(max(int(end * self.fps), event_start + 1), pcen_len)
+        plan = build_sequence_supervision_plan(
+            event_start=event_start,
+            event_end=event_end,
+            total_frames=pcen_len,
+            train_param=self.train_param,
+            fps=self.fps,
+        )
+        raw_context_len = int(plan["raw_context_frames"])
+        target_len = int(plan["target_frames"])
+        ctx_start = int(plan["ctx_start"])
+        ctx_end = int(plan["ctx_end"])
+
+        x = self._slice_time_region(pcen, ctx_start, ctx_end)
+        if x.shape[0] < raw_context_len:
+            x = np.pad(x, ((0, raw_context_len - x.shape[0]), (0, 0)))
+        x = self._normalize(x.astype(np.float32))
+
+        mask = np.zeros((raw_context_len,), dtype=np.float32)
+        rel_start = max(event_start - ctx_start, 0)
+        rel_end = min(event_end - ctx_start, raw_context_len)
+        if rel_end > rel_start:
+            mask[rel_start:rel_end] = 1.0
+        if raw_context_len != target_len:
+            x = resize_time_first_array(x, target_len)
+            mask = resize_mask(mask, target_len)
+        return x.astype(np.float32, copy=False), mask.astype(np.float32, copy=False)
+
     def _get_pos_segment_cached(self, class_name):
         # Use cached segments first to reduce small random I/O/slicing.
         buf = self._pos_seg_cache.get(class_name)
@@ -126,12 +198,30 @@ class PrototypeDynamicArrayDataSetVal(Dataset):
 
         segment_idx = np.random.randint(len(self.meta[class_name]["info"]))
         start, end = self.meta[class_name]["info"][segment_idx]
-        pcen_data = self.pcen[self.meta[class_name]["file"][segment_idx]]
+        pcen_data = self._load_feature(self.meta[class_name]["file"][segment_idx])
 
         buf = []
         seg_len = int(self.seg_len * self.fps)
         for _ in range(self._seg_cache_max):
             buf.append(self.select_segment(start, end, pcen_data, seg_len=seg_len, class_name=class_name))
+        self._pos_seg_cache[class_name] = buf
+        return buf.pop()
+
+    def _get_pos_example_cached(self, class_name):
+        buf = self._pos_seg_cache.get(class_name)
+        if buf:
+            return buf.pop()
+
+        segment_idx = np.random.randint(len(self.meta[class_name]["info"]))
+        start, end = self.meta[class_name]["info"][segment_idx]
+        pcen_data = self._load_feature(self.meta[class_name]["file"][segment_idx])
+
+        buf = []
+        seg_len = int(self.seg_len * self.fps)
+        for _ in range(self._seg_cache_max):
+            segment = self.select_segment(start, end, pcen_data, seg_len=seg_len, class_name=class_name)
+            seq_context, seq_mask = self._build_sequence_context(start, end, pcen_data)
+            buf.append((segment, seq_context, seq_mask))
         self._pos_seg_cache[class_name] = buf
         return buf.pop()
 
@@ -147,7 +237,7 @@ class PrototypeDynamicArrayDataSetVal(Dataset):
             segment_idx = np.random.randint(len(self.meta[class_name]["neg_info"]))
             start, end = self.meta[class_name]["neg_info"][segment_idx]
 
-        pcen_data = self.pcen[self.meta[class_name]["neg_file"][segment_idx]]
+        pcen_data = self._load_feature(self.meta[class_name]["neg_file"][segment_idx])
         buf = []
         seg_len = int(self.seg_len * self.fps)
         for _ in range(self._seg_cache_max):
@@ -173,16 +263,17 @@ class PrototypeDynamicArrayDataSetVal(Dataset):
     def build_buffer(self):
         for file in tqdm(self.all_csv_files):
             audio_path = file.replace("csv", "wav")
-            if audio_path in self.pcen:
-                continue
-            if self.use_offline_features and self.offline_feat_dir:
-                feat_path = self._resolve_feature_path(audio_path, split="Validation_Set")
-                self.pcen[audio_path] = np.load(feat_path, mmap_mode="r")
-            else:
-                self.pcen[audio_path] = self.fe.extract_feature(audio_path)
+            self._load_feature(audio_path)
 
     def calculate_feature_mean_std(self):
-        A = [self.pcen[k] for k in self.pcen.keys()]
+        unique_audio = sorted(
+            {
+                audio_path
+                for meta in self.meta.values()
+                for audio_path in meta["file"] + meta["neg_file"]
+            }
+        )
+        A = [self._load_feature(audio_path) for audio_path in unique_audio]
         N = float(sum([i.size for i in A]))
         mean_ = sum([i.sum() for i in A]) / N
         std_ = np.sqrt(sum([((i - mean_) ** 2).sum() for i in A]) / N)
@@ -200,7 +291,7 @@ class PrototypeDynamicArrayDataSetVal(Dataset):
         segment = self.select_segment(
             start,
             end,
-            self.pcen[self.meta[class_name]["neg_file"][segment_idx]],
+            self._load_feature(self.meta[class_name]["neg_file"][segment_idx]),
             seg_len=int(self.seg_len * self.fps),
             class_name=class_name,
         )
@@ -212,7 +303,7 @@ class PrototypeDynamicArrayDataSetVal(Dataset):
         segment = self.select_segment(
             start,
             end,
-            self.pcen[self.meta[class_name]["file"][segment_idx]],
+            self._load_feature(self.meta[class_name]["file"][segment_idx]),
             seg_len=int(self.seg_len * self.fps),
             class_name=class_name,
         )
@@ -300,6 +391,32 @@ class PrototypeDynamicArrayDataSetVal(Dataset):
                 rel = os.path.splitext(rel)[0] + ".npy"
                 return os.path.join(self.offline_feat_dir, split, rel)
         return file_path.replace(".wav", f"_{suffix}.npy")
+
+    def _cache_get(self, feature_path):
+        if feature_path in self._mmap_cache:
+            return self._mmap_cache[feature_path]
+        return None
+
+    def _cache_put(self, feature_path, arr):
+        self._mmap_cache[feature_path] = arr
+        self._mmap_cache_order.append(feature_path)
+        if len(self._mmap_cache_order) > self._mmap_cache_max:
+            old = self._mmap_cache_order.pop(0)
+            if old in self._mmap_cache:
+                del self._mmap_cache[old]
+
+    def _load_feature(self, file_path):
+        feature_path = self._resolve_feature_path(file_path, split="Validation_Set")
+        cached = self._cache_get(feature_path)
+        if cached is not None:
+            return cached
+
+        if self.use_offline_features and self.offline_feat_dir:
+            data = np.load(feature_path, mmap_mode="r")
+        else:
+            data = self.fe.extract_feature(file_path)
+        self._cache_put(feature_path, data)
+        return data
 
     def _apply_specaugment(self, x):
         if self.specaugment_time_mask <= 0 and self.specaugment_freq_mask <= 0:

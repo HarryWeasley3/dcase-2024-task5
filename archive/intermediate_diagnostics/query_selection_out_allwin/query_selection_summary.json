@@ -1,0 +1,304 @@
+{
+  "status": "completed",
+  "pb_only": {
+    "all_windows_streaming": {
+      "summary": {
+        "mode": "all_windows_streaming",
+        "pb_best_processed": {
+          "precision": 0.25,
+          "recall": 0.016,
+          "f-measure": 0.03007518796992481
+        },
+        "pb_no_post": {
+          "precision": 0.2222222222222222,
+          "recall": 0.016,
+          "f-measure": 0.029850746268656716
+        },
+        "gt_event_total": 233,
+        "gt_event_covered_total": 232,
+        "gt_coverage_ratio_total": 0.9957081545064378,
+        "zero_prediction_files": [
+          "BUK1_20181011_001004.wav",
+          "BUK1_20181013_023504.wav",
+          "BUK4_20161011_000804.wav",
+          "BUK5_20161101_002104a.wav"
+        ]
+      },
+      "per_file": [
+        {
+          "audio_name": "BUK1_20181011_001004.wav",
+          "subset": "PB",
+          "mode": "all_windows_streaming",
+          "total_query_windows": 28704,
+          "selected_query_windows": 28704,
+          "selection_ratio": 1.0,
+          "query_range_sec": [
+            362.66,
+            1798.0
+          ],
+          "covered_intervals_sec_preview": [
+            [
+              362.66,
+              1798.0
+            ]
+          ],
+          "hole_intervals_sec_preview": [],
+          "hole_interval_count": 0,
+          "gt_event_count_post5": 32,
+          "gt_events_covered": 32,
+          "gt_coverage_ratio": 1.0,
+          "gt_events_in_holes": 0,
+          "prob_gt_mean": 0.4777231216430664,
+          "prob_gt_max": 0.5723684430122375,
+          "prob_bg_mean": 0.4422936737537384,
+          "prob_bg_max": 0.5723684430122375,
+          "best_processed": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "no_post": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "zero_predictions_primary": true
+        },
+        {
+          "audio_name": "BUK1_20181013_023504.wav",
+          "subset": "PB",
+          "mode": "all_windows_streaming",
+          "total_query_windows": 39146,
+          "selected_query_windows": 39146,
+          "selection_ratio": 1.0,
+          "query_range_sec": [
+            232.04,
+            1798.0
+          ],
+          "covered_intervals_sec_preview": [
+            [
+              232.04,
+              1798.0
+            ]
+          ],
+          "hole_intervals_sec_preview": [],
+          "hole_interval_count": 0,
+          "gt_event_count_post5": 24,
+          "gt_events_covered": 24,
+          "gt_coverage_ratio": 1.0,
+          "gt_events_in_holes": 0,
+          "prob_gt_mean": 0.48201581835746765,
+          "prob_gt_max": 0.514904260635376,
+          "prob_bg_mean": 0.4772380292415619,
+          "prob_bg_max": 0.5481855869293213,
+          "best_processed": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "no_post": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "zero_predictions_primary": true
+        },
+        {
+          "audio_name": "BUK4_20161011_000804.wav",
+          "subset": "PB",
+          "mode": "all_windows_streaming",
+          "total_query_windows": 51109,
+          "selected_query_windows": 51109,
+          "selection_ratio": 1.0,
+          "query_range_sec": [
+            264.64,
+            1798.0
+          ],
+          "covered_intervals_sec_preview": [
+            [
+              264.64,
+              1798.0
+            ]
+          ],
+          "hole_intervals_sec_preview": [],
+          "hole_interval_count": 0,
+          "gt_event_count_post5": 47,
+          "gt_events_covered": 47,
+          "gt_coverage_ratio": 1.0,
+          "gt_events_in_holes": 0,
+          "prob_gt_mean": 0.48196226358413696,
+          "prob_gt_max": 0.5102839469909668,
+          "prob_bg_mean": 0.4760051965713501,
+          "prob_bg_max": 0.5344242453575134,
+          "best_processed": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "no_post": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "zero_predictions_primary": true
+        },
+        {
+          "audio_name": "BUK4_20171022_004304a.wav",
+          "subset": "PB",
+          "mode": "all_windows_streaming",
+          "total_query_windows": 15958,
+          "selected_query_windows": 15958,
+          "selection_ratio": 1.0,
+          "query_range_sec": [
+            680.75,
+            1798.0
+          ],
+          "covered_intervals_sec_preview": [
+            [
+              680.75,
+              1798.0
+            ]
+          ],
+          "hole_intervals_sec_preview": [],
+          "hole_interval_count": 0,
+          "gt_event_count_post5": 19,
+          "gt_events_covered": 18,
+          "gt_coverage_ratio": 0.9473684210526315,
+          "gt_events_in_holes": 1,
+          "prob_gt_mean": 0.5995491147041321,
+          "prob_gt_max": 0.9472626447677612,
+          "prob_bg_mean": 0.17466643452644348,
+          "prob_bg_max": 0.9024276733398438,
+          "best_processed": {
+            "tp": 3,
+            "fp": 9,
+            "fn": 14,
+            "f1": 0.20689655172413793,
+            "precision": 0.25,
+            "recall": 0.17647058823529413
+          },
+          "no_post": {
+            "tp": 3,
+            "fp": 10,
+            "fn": 14,
+            "f1": 0.2,
+            "precision": 0.23076923076923078,
+            "recall": 0.17647058823529413
+          },
+          "zero_predictions_primary": false
+        },
+        {
+          "audio_name": "BUK5_20161101_002104a.wav",
+          "subset": "PB",
+          "mode": "all_windows_streaming",
+          "total_query_windows": 29082,
+          "selected_query_windows": 29082,
+          "selection_ratio": 1.0,
+          "query_range_sec": [
+            343.75,
+            1798.0
+          ],
+          "covered_intervals_sec_preview": [
+            [
+              343.75,
+              1798.0
+            ]
+          ],
+          "hole_intervals_sec_preview": [],
+          "hole_interval_count": 0,
+          "gt_event_count_post5": 88,
+          "gt_events_covered": 88,
+          "gt_coverage_ratio": 1.0,
+          "gt_events_in_holes": 0,
+          "prob_gt_mean": 0.47536107897758484,
+          "prob_gt_max": 0.5664219856262207,
+          "prob_bg_mean": 0.44078242778778076,
+          "prob_bg_max": 0.5664219856262207,
+          "best_processed": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "no_post": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "zero_predictions_primary": true
+        },
+        {
+          "audio_name": "BUK5_20180921_015906a.wav",
+          "subset": "PB",
+          "mode": "all_windows_streaming",
+          "total_query_windows": 19476,
+          "selected_query_windows": 19476,
+          "selection_ratio": 1.0,
+          "query_range_sec": [
+            237.64000000000001,
+            1796.0
+          ],
+          "covered_intervals_sec_preview": [
+            [
+              237.64000000000001,
+              1796.0
+            ]
+          ],
+          "hole_intervals_sec_preview": [],
+          "hole_interval_count": 0,
+          "gt_event_count_post5": 23,
+          "gt_events_covered": 23,
+          "gt_coverage_ratio": 1.0,
+          "gt_events_in_holes": 0,
+          "prob_gt_mean": 0.49379977583885193,
+          "prob_gt_max": 0.713296115398407,
+          "prob_bg_mean": 0.4126542806625366,
+          "prob_bg_max": 0.7557272911071777,
+          "best_processed": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 22,
+            "f1": 0.07407407407407407,
+            "precision": 0.25,
+            "recall": 0.043478260869565216
+          },
+          "no_post": {
+            "tp": 1,
+            "fp": 4,
+            "fn": 22,
+            "f1": 0.07142857142857142,
+            "precision": 0.2,
+            "recall": 0.043478260869565216
+          },
+          "zero_predictions_primary": false
+        }
+      ]
+    }
+  },
+  "best_mode": "all_windows_streaming",
+  "full_validation": null,
+  "query_batch_size_override": 32
+}

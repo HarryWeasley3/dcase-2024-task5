@@ -1,0 +1,636 @@
+event_label	onset	offset	filename
+VAL@HB	219.57	273.81	R4_cleaned recording_13-10-17.csv
+VAL@HB	290.93	300.53	R4_cleaned recording_13-10-17.csv
+VAL@HB	325.01	376.69	R4_cleaned recording_13-10-17.csv
+VAL@HB	395.73	479.41	R4_cleaned recording_13-10-17.csv
+VAL@HB	498.61	566.45	R4_cleaned recording_13-10-17.csv
+VAL@HB	581.81	626.9300000000001	R4_cleaned recording_13-10-17.csv
+VAL@HB	654.29	693.97	R4_cleaned recording_13-10-17.csv
+VAL@HB	714.45	766.77	R4_cleaned recording_13-10-17.csv
+VAL@HB	785.3299999999999	812.05	R4_cleaned recording_13-10-17.csv
+VAL@HB	836.53	890.77	R4_cleaned recording_13-10-17.csv
+VAL@HB	916.21	981.33	R4_cleaned recording_13-10-17.csv
+VAL@HB	998.93	1049.65	R4_cleaned recording_13-10-17.csv
+VAL@HB	1074.77	1091.09	R4_cleaned recording_13-10-17.csv
+VAL@HB	1092.69	1093.97	R4_cleaned recording_13-10-17.csv
+VAL@HB	1096.53	1126.93	R4_cleaned recording_13-10-17.csv
+VAL@HB	1130.45	1132.21	R4_cleaned recording_13-10-17.csv
+VAL@HB	1158.29	1252.53	R4_cleaned recording_13-10-17.csv
+VAL@HB	1274.13	1290.61	R4_cleaned recording_13-10-17.csv
+VAL@HB	1315.73	1355.41	R4_cleaned recording_13-10-17.csv
+VAL@HB	1376.85	1465.49	R4_cleaned recording_13-10-17.csv
+VAL@HB	1490.45	1534.93	R4_cleaned recording_13-10-17.csv
+VAL@HB	1559.89	1566.61	R4_cleaned recording_13-10-17.csv
+VAL@HB	1573.49	1580.0500000000002	R4_cleaned recording_13-10-17.csv
+VAL@HB	1587.09	1589.8100000000002	R4_cleaned recording_13-10-17.csv
+VAL@HB	114.83	159.31	R4_cleaned recording_16-10-17.csv
+VAL@HB	189.71	203.15	R4_cleaned recording_16-10-17.csv
+VAL@HB	222.19	268.91	R4_cleaned recording_16-10-17.csv
+VAL@HB	296.43	304.43	R4_cleaned recording_16-10-17.csv
+VAL@HB	322.35	342.35	R4_cleaned recording_16-10-17.csv
+VAL@HB	352.59	371.15	R4_cleaned recording_16-10-17.csv
+VAL@HB	408.11	448.11	R4_cleaned recording_16-10-17.csv
+VAL@HB	470.67	544.11	R4_cleaned recording_16-10-17.csv
+VAL@HB	568.59	655.47	R4_cleaned recording_16-10-17.csv
+VAL@HB	690.19	781.5500000000001	R4_cleaned recording_16-10-17.csv
+VAL@HB	809.23	851.3100000000001	R4_cleaned recording_16-10-17.csv
+VAL@HB	870.83	883.1500000000001	R4_cleaned recording_16-10-17.csv
+VAL@HB	912.59	961.71	R4_cleaned recording_16-10-17.csv
+VAL@HB	967.95	984.27	R4_cleaned recording_16-10-17.csv
+VAL@HB	1010.03	1015.31	R4_cleaned recording_16-10-17.csv
+VAL@HB	1035.47	1088.59	R4_cleaned recording_16-10-17.csv
+VAL@HB	1107.47	1125.71	R4_cleaned recording_16-10-17.csv
+VAL@HB	1152.4299999999998	1160.27	R4_cleaned recording_16-10-17.csv
+VAL@HB	1183.31	1202.03	R4_cleaned recording_16-10-17.csv
+VAL@HB	1220.11	1289.71	R4_cleaned recording_16-10-17.csv
+VAL@HB	1308.11	1326.35	R4_cleaned recording_16-10-17.csv
+VAL@HB	1342.19	1366.99	R4_cleaned recording_16-10-17.csv
+VAL@HB	1397.23	1437.71	R4_cleaned recording_16-10-17.csv
+VAL@HB	1456.11	1478.99	R4_cleaned recording_16-10-17.csv
+VAL@HB	1493.39	1556.27	R4_cleaned recording_16-10-17.csv
+VAL@HB	1577.87	1598.83	R4_cleaned recording_16-10-17.csv
+VAL@HB	1611.31	1630.03	R4_cleaned recording_16-10-17.csv
+VAL@HB	1640.91	1704.11	R4_cleaned recording_16-10-17.csv
+VAL@HB	1721.39	1752.27	R4_cleaned recording_16-10-17.csv
+VAL@HB	1770.35	1834.99	R4_cleaned recording_16-10-17.csv
+VAL@HB	1847.15	1892.59	R4_cleaned recording_16-10-17.csv
+VAL@HB	1909.23	1912.59	R4_cleaned recording_16-10-17.csv
+VAL@HB	1937.87	1945.39	R4_cleaned recording_16-10-17.csv
+VAL@HB	1963.31	1986.83	R4_cleaned recording_16-10-17.csv
+VAL@HB	87.95	144.26999999999998	R4_cleaned recording_17-10-17.csv
+VAL@HB	153.07	167.79	R4_cleaned recording_17-10-17.csv
+VAL@HB	176.11	226.35	R4_cleaned recording_17-10-17.csv
+VAL@HB	236.43	284.59000000000003	R4_cleaned recording_17-10-17.csv
+VAL@HB	293.39	314.35	R4_cleaned recording_17-10-17.csv
+VAL@HB	331.47	335.79	R4_cleaned recording_17-10-17.csv
+VAL@HB	345.23	360.27	R4_cleaned recording_17-10-17.csv
+VAL@HB	368.11	425.87	R4_cleaned recording_17-10-17.csv
+VAL@HB	432.75	463.63	R4_cleaned recording_17-10-17.csv
+VAL@HB	473.23	564.59	R4_cleaned recording_17-10-17.csv
+VAL@HB	575.3100000000001	580.11	R4_cleaned recording_17-10-17.csv
+VAL@HB	590.67	607.15	R4_cleaned recording_17-10-17.csv
+VAL@HB	618.99	639.15	R4_cleaned recording_17-10-17.csv
+VAL@HB	650.1899999999999	701.71	R4_cleaned recording_17-10-17.csv
+VAL@HB	713.87	766.51	R4_cleaned recording_17-10-17.csv
+VAL@HB	772.59	799.63	R4_cleaned recording_17-10-17.csv
+VAL@HB	808.11	856.43	R4_cleaned recording_17-10-17.csv
+VAL@HB	864.59	893.87	R4_cleaned recording_17-10-17.csv
+VAL@HB	902.19	922.67	R4_cleaned recording_17-10-17.csv
+VAL@HB	933.07	974.67	R4_cleaned recording_17-10-17.csv
+VAL@HB	983.63	989.71	R4_cleaned recording_17-10-17.csv
+VAL@HB	1000.43	1030.03	R4_cleaned recording_17-10-17.csv
+VAL@HB	1037.55	1149.0700000000002	R4_cleaned recording_17-10-17.csv
+VAL@HB	1167.3100000000002	1202.19	R4_cleaned recording_17-10-17.csv
+VAL@HB	1209.23	1272.75	R4_cleaned recording_17-10-17.csv
+VAL@HB	1282.99	1331.15	R4_cleaned recording_17-10-17.csv
+VAL@HB	1342.19	1404.11	R4_cleaned recording_17-10-17.csv
+VAL@HB	1413.23	1465.5500000000002	R4_cleaned recording_17-10-17.csv
+VAL@HB	1476.11	1509.71	R4_cleaned recording_17-10-17.csv
+VAL@HB	1523.3100000000002	1550.35	R4_cleaned recording_17-10-17.csv
+VAL@HB	1560.59	1593.39	R4_cleaned recording_17-10-17.csv
+VAL@HB	1600.43	1646.35	R4_cleaned recording_17-10-17.csv
+VAL@HB	1656.59	1694.67	R4_cleaned recording_17-10-17.csv
+VAL@HB	1704.7500000000002	1748.59	R4_cleaned recording_17-10-17.csv
+VAL@HB	1757.71	1767.47	R4_cleaned recording_17-10-17.csv
+VAL@HB	1778.19	1803.95	R4_cleaned recording_17-10-17.csv
+VAL@HB	229.97	231.41	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	239.41	268.85	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	278.29	412.21	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	432.21	466.93	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	485.65	521.01	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	557.97	628.05	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	636.21	675.25	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	682.77	741.49	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	754.61	782.45	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	797.1700000000001	825.1700000000001	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	834.9300000000001	878.61	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	888.0500000000001	915.09	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	926.29	950.13	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	957.81	980.37	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	995.25	1025.17	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1035.09	1054.13	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1078.93	1119.89	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1131.09	1148.37	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1160.05	1184.69	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1194.13	1217.97	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1228.69	1265.17	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1272.53	1307.41	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1316.53	1341.49	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1350.13	1364.53	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1374.61	1429.01	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1438.45	1457.65	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1467.25	1523.5700000000002	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1531.41	1549.97	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1558.45	1582.77	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1592.53	1607.89	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1615.5700000000002	1662.77	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1674.29	1693.81	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1702.13	1733.3300000000002	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1744.21	1756.85	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1765.01	1810.29	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1823.89	1833.65	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1842.93	1897.01	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1908.21	1951.09	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	1967.57	1997.01	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	2003.73	2036.37	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	2053.97	2081.01	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	2090.45	2099.73	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	2119.25	2141.65	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	2147.57	2179.41	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	2186.45	2238.13	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	2246.77	2277.81	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	2287.41	2346.77	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	2359.57	2382.13	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	2391.41	2413.81	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	2427.73	2444.05	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	2453.81	2476.69	R4_cleaned recording_TEL_19-10-17.csv
+VAL@HB	81.06	81.7	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	100.58	130.34	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	166.34	174.82	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	181.7	214.34	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	221.54	244.9	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	253.86	303.3	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	313.06	327.94	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	334.5	378.18	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	387.78	425.38	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	432.74	442.66	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	449.22	463.46	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	474.02	503.62	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	511.94	526.5	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	534.8199999999999	562.34	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	570.5	616.4200000000001	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	632.9000000000001	668.0999999999999	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	678.8199999999999	722.98	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	735.6200000000001	761.54	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	768.0999999999999	825.22	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	833.22	842.5	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	849.3800000000001	861.06	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	877.3800000000001	898.3399999999999	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	904.74	918.66	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	924.9	943.14	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	949.7	958.5	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	970.82	974.82	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1012.26	1021.7	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1035.14	1041.86	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1052.26	1081.38	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1088.26	1124.9	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1134.98	1146.34	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1151.62	1216.74	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1226.98	1242.98	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1250.82	1302.82	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1306.98	1361.22	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1367.14	1379.94	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1386.66	1397.22	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1406.98	1453.06	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1456.1	1470.66	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1479.94	1523.3	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1530.02	1539.78	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1546.82	1572.1	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1582.34	1597.86	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1604.26	1623.78	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1628.42	1696.42	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1701.7	1728.26	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1735.78	1747.3	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1748.9	1752.26	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1763.14	1784.9	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1791.3	1812.42	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1822.98	1846.82	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1854.02	1859.62	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1867.62	1918.82	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1926.82	1962.82	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	1970.02	1997.7	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	2005.06	2015.46	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	2021.38	2073.38	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	2098.98	2126.1800000000003	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	2133.06	2136.9	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	2155.14	2168.9	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	2180.26	2229.38	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	2246.82	2292.26	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	2303.62	2309.54	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	2325.7	2330.82	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	2339.62	2344.74	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	2350.98	2404.1	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	2416.9	2445.7	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	2453.86	2478.18	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	2486.34	2502.98	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	2510.02	2550.18	R4_cleaned recording_TEL_20-10-17.csv
+VAL@HB	72.4	73.36	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	108.4	151.28	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	156.08	174.16000000000005	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	178.8	191.44	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	196.88	254.64	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	260.08000000000004	299.6	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	305.20000000000005	316.56	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	328.56000000000006	352.72	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	384.4	404.88	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	409.68000000000006	441.2000000000001	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	441.84	443.76	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	454.96	475.76	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	481.52	502.64	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	509.84	529.04	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	539.12	558.48	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	563.44	588.88	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	594.0	640.56	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	645.84	662.3199999999999	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	667.12	686.3199999999999	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	703.12	705.04	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	710.48	805.36	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	813.36	818.0	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	821.04	853.68	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	856.56	875.76	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	881.2	946.48	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	951.76	973.52	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	976.24	992.4	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	998.64	1114.96	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1116.72	1137.0400000000002	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1140.88	1143.44	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1143.7600000000002	1171.6	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1181.5200000000002	1184.24	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1200.4	1203.2800000000002	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1217.68	1257.0400000000002	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1268.88	1284.5600000000002	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1290.3200000000002	1306.8000000000002	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1309.0400000000002	1347.92	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1352.4	1403.44	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1409.68	1477.68	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1488.88	1504.72	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1526.16	1534.48	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1547.2800000000002	1549.0400000000002	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1549.36	1563.12	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1570.0000000000002	1587.6	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1590.96	1616.2400000000002	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1618.0000000000002	1662.0000000000002	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1665.5200000000002	1690.16	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1702.8000000000002	1711.92	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1717.0400000000002	1729.36	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1730.16	1746.8000000000002	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1752.2400000000002	1780.72	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1787.44	1808.24	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1811.92	1825.2	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1835.28	1860.24	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1871.44	1879.6	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1886.32	1914.0	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1919.92	1960.4	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1967.28	1984.24	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	1994.0	2034.32	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2040.24	2078.32	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2083.6	2095.6	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2096.56	2115.28	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2123.28	2146.0	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2151.76	2186.48	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2191.44	2213.2000000000003	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2220.56	2234.32	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2250.48	2258.1600000000003	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2262.1600000000003	2273.6800000000003	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2279.44	2314.8	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2321.36	2338.8	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2348.24	2370.1600000000003	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2377.04	2403.28	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2406.48	2424.7200000000003	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2432.88	2438.48	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2444.4	2464.7200000000003	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2470.96	2482.48	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2488.08	2501.2000000000003	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2506.32	2528.4	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2538.32	2565.6800000000003	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2570.0	2652.08	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2657.52	2676.24	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2682.96	2697.2000000000003	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2704.7200000000003	2710.96	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2718.8	2723.28	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2738.96	2887.1200000000003	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	2893.04	2904.4	R4_cleaned recording_TEL_23-10-17.csv
+VAL@HB	88.36	92.36	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	93.0	108.04	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	116.84	126.12	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	130.28	138.44	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	161.16	194.92	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	201.16	223.88	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	230.12	275.24	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	282.76	351.72	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	359.88	415.24	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	425.48	439.08	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	450.6	494.12	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	500.2000000000001	533.48	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	540.52	573.8	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	583.72	605.96	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	615.72	638.9200000000001	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	656.52	669.32	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	681.96	713.64	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	722.44	768.36	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	776.6800000000001	793.8000000000001	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	801.1600000000001	812.0400000000001	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	833.32	844.52	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	854.9200000000001	861.48	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	868.84	886.9200000000001	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	899.24	914.28	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	922.6	928.84	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	936.04	964.84	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	974.12	993.64	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1001.96	1018.44	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1033.64	1060.84	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1071.88	1107.88	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1116.84	1153.0	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1157.16	1192.36	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1201.64	1238.6	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1248.04	1268.52	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1277.8	1302.28	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1310.76	1332.04	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1340.36	1355.4	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1370.9199999999998	1410.12	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1417.32	1429.96	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1438.76	1452.6799999999998	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1458.28	1490.9199999999998	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1500.04	1545.0	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1553.0	1569.64	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1577.48	1591.88	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1601.16	1643.4	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1647.56	1695.4	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1704.6799999999998	1710.4399999999998	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1717.96	1731.56	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1738.76	1762.6	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1768.2	1788.84	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1795.4	1829.96	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1841.8	1853.16	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1862.28	1877.8	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1889.0	1914.12	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1925.32	1928.68	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1935.24	1984.52	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	1994.12	2001.48	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2013.48	2018.6	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2027.56	2046.92	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2054.6	2069.32	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2077.16	2099.4	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2126.6	2134.92	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2136.84	2137.1600000000003	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2137.32	2138.92	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2151.24	2171.88	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2184.2000000000003	2197.48	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2205.6400000000003	2225.0	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2233.1600000000003	2263.88	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2273.8	2277.32	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2285.6400000000003	2308.52	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2316.52	2324.84	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2330.92	2366.92	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2373.8	2384.52	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2393.1600000000003	2429.6400000000003	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2443.7200000000003	2459.0800000000004	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2469.96	2476.84	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2488.6800000000003	2497.32	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2507.0800000000004	2556.6800000000003	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2562.92	2602.1200000000003	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2612.2000000000003	2629.48	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2640.6800000000003	2658.92	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2667.24	2677.48	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2686.6000000000004	2725.96	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2733.6400000000003	2749.96	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2763.7200000000003	2772.84	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2787.24	2796.84	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2809.0	2819.88	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2830.1200000000003	2838.44	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2853.0	2888.36	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2897.8	2911.88	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2917.48	2925.32	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2934.76	2957.0	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	2969.48	2998.92	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	3008.04	3019.24	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	3026.44	3051.5600000000004	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	3057.32	3068.36	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	3073.48	3083.5600000000004	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	3087.5600000000004	3111.88	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	3117.8	3142.28	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	3149.6400000000003	3154.28	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	3162.44	3184.6800000000003	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	3191.0800000000004	3211.7200000000003	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	3224.84	3245.32	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	3258.28	3263.7200000000003	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	3271.0800000000004	3283.24	R4_cleaned recording_TEL_24-10-17.csv
+VAL@HB	91.12	136.4	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	144.07999999999998	184.4	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	193.52	198.48	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	213.36	241.52	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	250.64	290.32	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	296.72	314.32	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	337.52	343.92	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	353.84	359.6	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	370.0	411.44	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	426.8	434.8	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	441.52	480.72	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	489.04	503.92	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	511.92	554.8000000000001	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	561.36	623.28	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	635.12	663.6	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	673.68	681.04	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	690.32	718.48	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	727.76	743.76	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	751.92	766.16	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	777.52	786.48	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	800.56	821.04	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	823.92	830.48	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	837.68	853.68	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	868.72	934.48	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	942.96	980.88	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	990.32	1028.72	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1037.04	1050.3200000000002	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1060.88	1094.64	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1113.36	1119.76	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1128.88	1169.52	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1185.36	1235.44	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1246.32	1260.08	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1268.72	1295.6	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1317.52	1378.16	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1386.48	1417.2	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1425.84	1455.92	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1466.8	1471.76	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1489.36	1535.92	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1545.04	1580.88	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1619.6	1669.84	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1677.36	1710.32	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1717.68	1739.6	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1747.12	1778.8	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1786.16	1817.04	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1825.84	1829.52	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1838.64	1907.92	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1918.0	1924.88	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1929.36	1939.28	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1946.0	1982.32	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	1994.64	2014.32	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2022.32	2052.08	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2053.36	2053.6800000000003	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2056.24	2076.4	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2086.96	2150.32	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2161.52	2183.44	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2190.8	2201.52	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2215.12	2224.24	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2233.52	2265.84	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2274.0	2286.8	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2298.0	2301.36	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2313.52	2346.48	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2356.4	2382.32	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2390.48	2414.0	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2424.08	2455.92	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2465.2	2524.7200000000003	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2533.36	2562.16	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2571.12	2602.8	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2610.96	2654.32	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2663.12	2684.4	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2693.04	2741.84	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2750.8	2775.28	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2781.68	2818.8	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2828.7200000000003	2840.56	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2844.56	2865.84	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2866.8	2879.92	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2886.0	2920.56	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2932.88	2950.32	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2959.44	2985.04	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	2991.6	3021.68	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	3031.44	3074.64	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	3083.28	3107.12	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	3117.2	3130.8	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	3139.12	3162.32	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	3169.52	3192.4	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	3207.6	3212.4	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	3221.84	3230.64	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	3259.28	3270.8	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	3271.76	3292.88	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	3300.7200000000003	3328.08	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	3334.16	3366.32	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	3372.24	3408.56	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	3415.92	3436.08	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	3442.8	3473.84	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	3509.68	3526.8	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	3533.04	3586.32	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	3608.88	3614.8	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	3623.12	3634.8	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	3642.96	3659.12	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	3677.36	3691.76	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	3701.68	3710.48	R4_cleaned recording_TEL_25-10-17.csv
+VAL@HB	93.47	95.23	file_423_487.csv
+VAL@HB	106.91	161.79000000000002	file_423_487.csv
+VAL@HB	171.55	206.27	file_423_487.csv
+VAL@HB	214.59	228.67	file_423_487.csv
+VAL@HB	239.07	247.55	file_423_487.csv
+VAL@HB	258.43	265.95	file_423_487.csv
+VAL@HB	276.35	328.35	file_423_487.csv
+VAL@HB	340.51	366.11	file_423_487.csv
+VAL@HB	376.35	418.27	file_423_487.csv
+VAL@HB	427.0700000000001	447.23	file_423_487.csv
+VAL@HB	456.35	486.91	file_423_487.csv
+VAL@HB	495.87	532.19	file_423_487.csv
+VAL@HB	542.11	588.99	file_423_487.csv
+VAL@HB	599.23	617.63	file_423_487.csv
+VAL@HB	630.27	678.11	file_423_487.csv
+VAL@HB	690.11	746.9100000000001	file_423_487.csv
+VAL@HB	759.23	777.63	file_423_487.csv
+VAL@HB	787.23	805.7900000000001	file_423_487.csv
+VAL@HB	815.87	836.0300000000001	file_423_487.csv
+VAL@HB	846.2700000000001	875.23	file_423_487.csv
+VAL@HB	887.3900000000001	910.59	file_423_487.csv
+VAL@HB	919.07	948.35	file_423_487.csv
+VAL@HB	960.35	988.19	file_423_487.csv
+VAL@HB	1001.47	1035.55	file_423_487.csv
+VAL@HB	1046.11	1075.71	file_423_487.csv
+VAL@HB	1086.43	1114.75	file_423_487.csv
+VAL@HB	1127.07	1148.99	file_423_487.csv
+VAL@HB	1160.67	1194.11	file_423_487.csv
+VAL@HB	1206.27	1242.59	file_423_487.csv
+VAL@HB	1256.35	1293.63	file_423_487.csv
+VAL@HB	1310.43	1343.71	file_423_487.csv
+VAL@HB	1353.31	1390.27	file_423_487.csv
+VAL@HB	1399.55	1437.15	file_423_487.csv
+VAL@HB	1450.43	1499.71	file_423_487.csv
+VAL@HB	1513.79	1540.99	file_423_487.csv
+VAL@HB	1552.35	1578.59	file_423_487.csv
+VAL@HB	1589.95	1624.03	file_423_487.csv
+VAL@HB	1636.67	1659.39	file_423_487.csv
+VAL@HB	1668.8300000000002	1684.51	file_423_487.csv
+VAL@HB	1694.91	1716.99	file_423_487.csv
+VAL@HB	1727.71	1760.19	file_423_487.csv
+VAL@HB	1770.27	1776.51	file_423_487.csv
+VAL@HB	1787.23	1835.55	file_423_487.csv
+VAL@HB	1847.39	1878.75	file_423_487.csv
+VAL@HB	1890.75	1919.07	file_423_487.csv
+VAL@HB	1932.35	1967.07	file_423_487.csv
+VAL@HB	1984.19	2002.11	file_423_487.csv
+VAL@HB	2012.51	2034.11	file_423_487.csv
+VAL@HB	2045.31	2082.11	file_423_487.csv
+VAL@HB	2093.63	2118.75	file_423_487.csv
+VAL@HB	2128.67	2191.55	file_423_487.csv
+VAL@HB	2202.43	2235.07	file_423_487.csv
+VAL@HB	2246.43	2274.59	file_423_487.csv
+VAL@HB	2283.55	2317.63	file_423_487.csv
+VAL@HB	2328.19	2349.47	file_423_487.csv
+VAL@HB	2359.87	2382.75	file_423_487.csv
+VAL@HB	2392.51	2416.51	file_423_487.csv
+VAL@HB	2426.27	2443.23	file_423_487.csv
+VAL@HB	83.39999999999999	117.96	file_97_113.csv
+VAL@HB	144.84	173.0	file_97_113.csv
+VAL@HB	183.08	237.0	file_97_113.csv
+VAL@HB	248.52	269.0	file_97_113.csv
+VAL@HB	279.08000000000004	286.92	file_97_113.csv
+VAL@HB	297.96000000000004	307.56	file_97_113.csv
+VAL@HB	317.96000000000004	340.04	file_97_113.csv
+VAL@HB	352.20000000000005	359.88	file_97_113.csv
+VAL@HB	370.12	453.3200000000001	file_97_113.csv
+VAL@HB	465.64	524.52	file_97_113.csv
+VAL@HB	531.08	535.4	file_97_113.csv
+VAL@HB	581.64	628.84	file_97_113.csv
+VAL@HB	638.92	651.0799999999999	file_97_113.csv
+VAL@HB	661.16	666.76	file_97_113.csv
+VAL@HB	675.56	697.8	file_97_113.csv
+VAL@HB	708.84	717.48	file_97_113.csv
+VAL@HB	734.4399999999999	737.0	file_97_113.csv
+VAL@HB	768.84	777.16	file_97_113.csv
+VAL@HB	794.12	809.48	file_97_113.csv
+VAL@HB	820.1999999999999	835.72	file_97_113.csv
+VAL@HB	845.0	874.4399999999999	file_97_113.csv
+VAL@HB	898.28	907.72	file_97_113.csv
+VAL@HB	908.84	910.12	file_97_113.csv
+VAL@HB	927.24	937.0	file_97_113.csv
+VAL@HB	976.52	993.48	file_97_113.csv
+VAL@HB	1001.64	1022.44	file_97_113.csv
+VAL@HB	1037.48	1055.88	file_97_113.csv
+VAL@HB	1075.4	1083.4	file_97_113.csv
+VAL@HB	1159.24	1187.4	file_97_113.csv
+VAL@HB	1188.84	1272.2	file_97_113.csv
+VAL@HB	1336.36	1351.24	file_97_113.csv
+VAL@HB	1356.5200000000002	1372.36	file_97_113.csv
+VAL@HB	1391.5600000000002	1398.92	file_97_113.csv
+VAL@HB	1402.12	1445.64	file_97_113.csv
+VAL@HB	1449.16	1457.48	file_97_113.csv
+VAL@HB	1465.16	1469.16	file_97_113.csv
+VAL@HB	1469.8000000000002	1472.5200000000002	file_97_113.csv
+VAL@HB	1473.64	1517.0	file_97_113.csv
+VAL@HB	1537.96	1543.4	file_97_113.csv
+VAL@HB	1569.16	1570.7600000000002	file_97_113.csv
+VAL@HB	1580.2	1583.5600000000002	file_97_113.csv
+VAL@HB	1589.8000000000002	1594.12	file_97_113.csv
+VAL@HB	1604.68	1702.6	file_97_113.csv
+VAL@HB	1715.4	1769.3200000000002	file_97_113.csv
+VAL@HB	1769.48	1773.96	file_97_113.csv
+VAL@HB	1816.52	1827.72	file_97_113.csv
+VAL@HB	1837.0	1851.24	file_97_113.csv
+VAL@HB	1855.88	1910.6	file_97_113.csv
+VAL@HB	1917.8	1922.76	file_97_113.csv
+VAL@HB	1930.28	1993.48	file_97_113.csv
+VAL@HB	1998.28	2052.84	file_97_113.csv
+VAL@HB	2073.32	2077.48	file_97_113.csv
+VAL@HB	2085.8	2105.8	file_97_113.csv
+VAL@HB	2121.16	2201.8	file_97_113.csv
+VAL@HB	2205.8	2217.64	file_97_113.csv
+VAL@HB	2224.68	2241.48	file_97_113.csv
+VAL@HB	2246.6	2271.72	file_97_113.csv
+VAL@HB	2278.6	2341.16	file_97_113.csv
+VAL@HB	2341.32	2346.76	file_97_113.csv
+VAL@HB	2350.12	2358.76	file_97_113.csv
+VAL@HB	2391.08	2404.36	file_97_113.csv
+VAL@HB	2407.88	2453.48	file_97_113.csv
+VAL@HB	2455.56	2484.68	file_97_113.csv
+VAL@HB	2491.08	2510.92	file_97_113.csv
+VAL@HB	2523.08	2559.4	file_97_113.csv
+VAL@HB	2567.72	2583.56	file_97_113.csv
+VAL@HB	2607.72	2662.12	file_97_113.csv
+VAL@HB	2666.12	2765.0	file_97_113.csv
+VAL@ME	7.88	9.0	ME2.csv
+VAL@ME	807.72	808.04	ME2.csv
+VAL@PB	237.77	238.09	BUK5_20180921_015906a.csv

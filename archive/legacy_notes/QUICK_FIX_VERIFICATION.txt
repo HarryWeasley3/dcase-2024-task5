@@ -1,0 +1,95 @@
+【快速执行指南】RAM内存泄漏修复 - 立即验证
+
+=== 修复概要 ===
+已修复：
+  ✓ 死穴1 - np.append O(N²) 灾难 → O(N) Python列表
+  ✓ 死穴2 - Tensor计算图 → .tolist()剥离
+  ✓ 死穴3 - 垃圾回收缺失 → gc.collect()注入
+  ✓ 死穴4 - 多进程内存倍增 → num_workers=0
+
+=== 立即验证 ===
+
+【步骤1】检查修改是否生效
+
+# 查看__init__中的list初始化
+grep -n "self.name_arr = \[\]" src/models/prototype_module.py
+预期: 第77-80行应该显示list而非np.array
+
+# 查看test_step中的list.extend
+grep -n "extend(" src/models/prototype_module.py
+预期: 出现多个extend调用（替代np.append）
+
+# 查看gc.collect()注入
+grep -n "gc.collect()" src/models/prototype_module.py
+预期: 至少3处gc.collect()调用
+
+# 查看num_workers配置
+grep -n "num_workers: 0" configs/test.yaml
+预期: 第22行显示 num_workers: 0
+
+【步骤2】执行测试（10分钟运行时间）
+
+cd /home/llxxll/pyProj/dcase-t5/baselines/dcase2024_task5
+
+# 运行单一测试（无并行）
+timeout 600 python test.py 2>&1 | tee test_memory_fixed.log
+
+【步骤3】监控内存使用（另开终端）
+
+# 实时监控内存占用（单位: KB）
+watch -n 1 'ps aux | grep python | grep test.py | awk "{print \"PID:\", \$2, \"MEM(KB):\", \$6}"'
+
+预期观察：
+  ✓ 内存占用不超过 500 MB
+  ✓ 每个音频处理完后有明显下降
+  ✓ 无累积趋势
+  ✗ 不应突然跳增到1GB+
+
+【步骤4】验证成功标记
+
+检查输出中是否包含：
+  ✓ "[L2 Normalization] Enabled..." （说明config加载正常）
+  ✓ "Iteration number 0, 1, 2" （说明迭代正常）
+  ✓ "Best Result:" （说明完整运行）
+  ✓ "Saving pickle!" （说明PSDS计算完成）
+
+检查是否**无**以下错误：
+  ✗ "Killed" 或 "killed"
+  ✗ "MemoryError"
+  ✗ "OOM"
+  ✗ "out of memory"
+
+【步骤5】对比测试结果
+
+# 查看生成的CSV
+ls -lh 0.5/Eval_raw.csv  # 应该显示可用的文件，而非处理中断
+
+# 查看概率矩阵是否保存（可选）
+ls -lh prob_comb/  # 应该看到所有音频的.npy文件
+
+=== 若遇到问题 ===
+
+问题1: 仍然出现OOM
+排查: 
+  1. 检查proto_datamodule.py中的num_workers是否被覆盖了
+  2. 查看是否还有其他np.append调用未替换
+  3. 检查gc.collect()是否被正确调用
+
+问题2: 脚本变慢
+原因: gc.collect()会有轻微影响（正常）
+处理: 接受性能权衡，内存稳定更重要
+
+问题3: 内存仍在缓慢增长
+原因: 可能有其他泄漏点（如prob_comb保存）
+排查: 检查save时是否存在大型临时变量
+
+=== 最终检查清单 ===
+
+[ ] 已备份原文件（可选）
+[ ] 已应用所有4个修复
+[ ] test.yaml已包含datamodule配置块
+[ ] 已验证grep输出确认修改生效
+[ ] 已运行python test.py并成功完成（或至少3+个音频）
+[ ] 内存占用保持在<600MB
+
+完成所有检查后，该修复已验证成功！

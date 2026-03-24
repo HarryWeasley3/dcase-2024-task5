@@ -1,0 +1,20 @@
+{
+  "legacy": {
+    "no_post_primary": null,
+    "no_post_primary_path": null,
+    "best_processed": null,
+    "best_processed_path": null
+  },
+  "reconstructed": {
+    "no_post_primary": null,
+    "no_post_primary_path": null,
+    "best_processed": null,
+    "best_processed_path": null
+  },
+  "global_grid": {
+    "no_post_primary": null,
+    "no_post_primary_path": null,
+    "best_processed": null,
+    "best_processed_path": null
+  }
+}

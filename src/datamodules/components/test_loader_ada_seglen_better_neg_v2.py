@@ -631,6 +631,10 @@ class PrototypeAdaSeglenBetterNegTestSetV2(Dataset):
         self._mmap_cache = {}
         self._mmap_cache_order = []
         self._mmap_cache_max = 2
+        self.query_selection_mode = str(
+            getattr(self.eval_param, "query_selection_mode", "all_windows_streaming")
+        )
+        self.query_window_cap = int(getattr(self.eval_param, "query_window_cap", 5000))
 
     def __len__(self):
         return len(self.all_csv_files)
@@ -713,13 +717,196 @@ class PrototypeAdaSeglenBetterNegTestSetV2(Dataset):
             return x
         return (x - self.norm_mean) / (self.norm_std + 1e-8)
 
+    def _build_all_query_window_starts(self, strt_indx_query, end_idx_neg, seg_len, hop_seg):
+        starts = []
+        hop_query = 0
+        while end_idx_neg - (strt_indx_query + hop_query) > seg_len:
+            window_start = max(int(strt_indx_query + hop_query) - seg_len // 2, 0)
+            starts.append(int(window_start))
+            assert hop_seg > 0
+            hop_query += hop_seg
+        if end_idx_neg > seg_len:
+            starts.append(int(end_idx_neg - seg_len))
+        return starts
+
+    def _select_query_window_starts(self, all_starts, mode=None, cap=None):
+        mode = str(mode or self.query_selection_mode)
+        cap = self.query_window_cap if cap is None else int(cap)
+        if len(all_starts) == 0:
+            return []
+        if mode == "all_windows_streaming":
+            return list(all_starts)
+
+        if mode == "head_tail_cap":
+            if cap <= 0:
+                return [all_starts[-1]]
+            if len(all_starts) == 1:
+                return list(all_starts)
+            # Reproduce the legacy behavior exactly:
+            # keep the first `cap` sliding windows, then always append the last window.
+            while_starts = list(all_starts[:-1])
+            last_start = int(all_starts[-1])
+            if len(while_starts) >= cap:
+                return while_starts[:cap] + [last_start]
+            return list(all_starts)
+
+        if mode == "uniform_cap":
+            if cap <= 0 or len(all_starts) <= 1:
+                return [all_starts[-1]]
+            budget = min(len(all_starts), cap + 1)
+            if budget == len(all_starts):
+                return list(all_starts)
+            # Uniformly spread the same approximate budget across the whole query range.
+            idx = np.linspace(0, len(all_starts) - 1, num=budget, dtype=np.int64)
+            idx = np.unique(idx)
+            return [int(all_starts[i]) for i in idx.tolist()]
+
+        raise ValueError(f"Unsupported query_selection_mode: {mode}")
+
+    def _extract_query_patches_from_starts(self, pcen, selected_starts, seg_len):
+        feat_query = []
+        valid_starts = []
+        for start_frame in selected_starts:
+            patch_query = pcen[int(start_frame) : int(start_frame) + int(seg_len)]
+            if patch_query.shape[0] < seg_len:
+                continue
+            patch_query = self._normalize(patch_query.astype(np.float32))
+            feat_query.append(patch_query)
+            valid_starts.append(int(start_frame))
+        return feat_query, valid_starts
+
+    def _interval_union(self, starts, seg_len):
+        if not starts:
+            return []
+        intervals = sorted((int(s), int(s) + int(seg_len)) for s in starts)
+        merged = [list(intervals[0])]
+        for start, end in intervals[1:]:
+            if start <= merged[-1][1]:
+                merged[-1][1] = max(merged[-1][1], end)
+            else:
+                merged.append([start, end])
+        return [(int(a), int(b)) for a, b in merged]
+
+    def _interval_complement(self, covered, query_start, query_end):
+        holes = []
+        cur = int(query_start)
+        for start, end in covered:
+            if start > cur:
+                holes.append((cur, int(start)))
+            cur = max(cur, int(end))
+        if cur < int(query_end):
+            holes.append((cur, int(query_end)))
+        return holes
+
+    def _count_events_overlapping_intervals(self, gt_events, intervals, fps):
+        covered = 0
+        hole_hits = 0
+        for start_sec, end_sec in gt_events:
+            start_f = int(np.floor(float(start_sec) * fps))
+            end_f = int(np.ceil(float(end_sec) * fps))
+            overlaps_covered = any(end_f > a and start_f < b for a, b in intervals)
+            if overlaps_covered:
+                covered += 1
+            else:
+                hole_hits += 1
+        return covered, hole_hits
+
+    def inspect_query_selection(self, csv_path, mode=None, cap=None):
+        audio_path = csv_path.replace("csv", "wav")
+        df_eval = pd.read_csv(csv_path, header=0, index_col=False)
+        key = self.find_positive_label(df_eval)
+        q_list = df_eval[key].to_numpy()
+        index_sup = np.where(q_list == "POS")[0][: self.train_param.n_shot]
+        pcen = self._load_feature_mmap(audio_path)
+
+        start_time, end_time = time_2_frame(df_eval.copy(), self.fps, padding=0.025)
+        difference = [end_time[i] - start_time[i] for i in index_sup]
+        max_len = max(difference) if difference else 100
+        if max_len < 8:
+            seg_len = 8
+        elif max_len < self.test_seglen_len_lim:
+            seg_len = max_len
+        elif max_len <= self.test_seglen_len_lim * 2:
+            seg_len = max_len // 2
+        elif max_len < 500:
+            seg_len = max_len // 4
+        else:
+            seg_len = max_len // 8
+        hop_seg = max(1, seg_len // self.test_hoplen_fenmu)
+
+        strt_indx_query = int(end_time[index_sup[-1]])
+        end_idx_neg = int(pcen.shape[0] - 1)
+        all_starts = self._build_all_query_window_starts(strt_indx_query, end_idx_neg, seg_len, hop_seg)
+        selected = self._select_query_window_starts(all_starts, mode=mode, cap=cap)
+
+        query_start = int(all_starts[0]) if all_starts else 0
+        query_end = int(all_starts[-1] + seg_len) if all_starts else 0
+        covered_union = self._interval_union(selected, seg_len)
+        hole_union = self._interval_complement(covered_union, query_start, query_end)
+        covered_frames = sum(b - a for a, b in covered_union)
+        total_query_frames = max(query_end - query_start, 0)
+        gt_events_post5 = []
+        ref_post5 = df_eval.iloc[self.train_param.n_shot :].copy()
+        for _, row in ref_post5.iterrows():
+            if row[key] == "POS":
+                gt_events_post5.append((float(row["Starttime"]), float(row["Endtime"])))
+        gt_covered, gt_in_hole = self._count_events_overlapping_intervals(
+            gt_events_post5, covered_union, self.fps
+        )
+
+        frame_sec = float(self.features.hop_mel) / float(self.features.sr)
+        return {
+            "audio_name": os.path.basename(audio_path),
+            "subset": os.path.basename(os.path.dirname(csv_path)),
+            "mode": str(mode or self.query_selection_mode),
+            "cap": int(self.query_window_cap if cap is None else cap),
+            "seg_len_frames": int(seg_len),
+            "seg_len_sec": float(seg_len * frame_sec),
+            "hop_seg_frames": int(hop_seg),
+            "hop_seg_sec": float(hop_seg * frame_sec),
+            "total_query_windows": int(len(all_starts)),
+            "selected_query_windows": int(len(selected)),
+            "selection_ratio": float(len(selected) / len(all_starts)) if len(all_starts) > 0 else 0.0,
+            "coverage_time_ratio": float(covered_frames / total_query_frames) if total_query_frames > 0 else 0.0,
+            "query_range_sec": [float(query_start * frame_sec), float(query_end * frame_sec)],
+            "covered_intervals_sec": [
+                [float(a * frame_sec), float(b * frame_sec)] for a, b in covered_union[:20]
+            ],
+            "hole_intervals_sec": [
+                [float(a * frame_sec), float(b * frame_sec)] for a, b in hole_union[:20]
+            ],
+            "hole_interval_count": int(len(hole_union)),
+            "max_hole_sec": float(max((b - a) * frame_sec for a, b in hole_union) if hole_union else 0.0),
+            "gt_event_count_post5": int(len(gt_events_post5)),
+            "gt_events_covered": int(gt_covered),
+            "gt_events_in_holes": int(gt_in_hole),
+            "all_query_window_starts": np.asarray(all_starts, dtype=np.int64),
+            "selected_query_window_starts": np.asarray(selected, dtype=np.int64),
+            "audio_frame_count": int(pcen.shape[0]),
+        }
+
     def __getitem__(self, idx):
         feat_file = self.all_csv_files[idx]
         res = self.read_file(feat_file)
         # 解包数据
-        (X_pos, X_neg, X_query, X_pos_neg, X_neg_neg, X_query_neg,
-         max_len, neg_min_length, strt_index_query, audio_path,
-         hop_seg, hop_seg_neg, mask, seg_len) = res
+        (
+            X_pos,
+            X_neg,
+            X_query,
+            X_pos_neg,
+            X_neg_neg,
+            X_query_neg,
+            max_len,
+            neg_min_length,
+            strt_index_query,
+            audio_path,
+            hop_seg,
+            hop_seg_neg,
+            mask,
+            seg_len,
+            query_window_starts,
+            query_window_starts_neg,
+        ) = res
         
         return (
             (
@@ -729,7 +916,12 @@ class PrototypeAdaSeglenBetterNegTestSetV2(Dataset):
                 X_pos_neg.astype(np.float32),
                 X_neg_neg.astype(np.float32),
                 X_query_neg.astype(np.float32),
-                hop_seg, hop_seg_neg, max_len, neg_min_length,
+                hop_seg,
+                hop_seg_neg,
+                max_len,
+                neg_min_length,
+                query_window_starts.astype(np.int64),
+                query_window_starts_neg.astype(np.int64),
             ),
             strt_index_query, audio_path, seg_len,
         )
@@ -748,7 +940,6 @@ class PrototypeAdaSeglenBetterNegTestSetV2(Dataset):
     # 【核心修复 2】: 限制最大切片数量，防止 OOM
     def segment(self, pcen, hop_seg, index_sup, start_time, end_time, seg_len, negative_onset_offset, negative_pcen=None):
         hop_neg = 0
-        hop_query = 0
         strt_indx_query = end_time[index_sup[-1]]
         end_idx_neg = pcen.shape[0] - 1
         feat_neg, feat_pos, feat_query = [], [], []
@@ -769,18 +960,19 @@ class PrototypeAdaSeglenBetterNegTestSetV2(Dataset):
 
         # 动态步长与数量限制
         current_hop = max(1, hop_seg // 2)
-        MAX_SAMPLES = 5000 # 限制最大样本数
+        negative_max_samples = 5000  # Keep negative sampling untouched in this round.
+        query_window_cap = int(self.query_window_cap)
         
         estimated = negative_segments.shape[0] // current_hop
-        if estimated > MAX_SAMPLES:
-            current_hop = max(current_hop, negative_segments.shape[0] // MAX_SAMPLES)
+        if estimated > negative_max_samples:
+            current_hop = max(current_hop, negative_segments.shape[0] // negative_max_samples)
 
         hop_neg = 0
         while negative_segments.shape[0] - hop_neg > seg_len:
             patch_neg = negative_segments[int(hop_neg) : int(hop_neg + seg_len)]
             patch_neg = self._normalize(patch_neg.astype(np.float32))
             feat_neg.append(patch_neg)
-            if len(feat_neg) >= MAX_SAMPLES: break
+            if len(feat_neg) >= negative_max_samples: break
             hop_neg += current_hop
         
         if len(feat_neg) == 0 and negative_segments.shape[0] >= seg_len:
@@ -789,9 +981,21 @@ class PrototypeAdaSeglenBetterNegTestSetV2(Dataset):
             feat_neg.append(patch_neg)
 
         # --- 处理正样本 (Positive) ---
+        support_counter = 0
         for index in index_sup:
             str_ind = int(start_time[index])
             end_ind = int(end_time[index])
+            
+            # 【DEBUG PROTOTYPE SLICING】Print frame index calculation for first 2 support samples
+            if support_counter < 2:
+                print(f"\n[DEBUG PROTOTYPE SLICING]")
+                print(f"  Support Sample {support_counter}:")
+                print(f"  GT Time (raw param): {start_time[index]:.3f}s to {end_time[index]:.3f}s")
+                print(f"  Calculated Frame Index: {str_ind} to {end_ind} (length={end_ind-str_ind})")
+                print(f"  Token Stride Sec used: {1.0/self.fps:.4f} (fps={self.fps:.1f})")
+                print(f"  Feature Tensor Shape: {pcen.shape} (Time x Freq)")
+                support_counter += 1
+            
             pos_region = pcen[str_ind:end_ind]
             if end_ind - str_ind > seg_len:
                 shift = 0
@@ -815,24 +1019,29 @@ class PrototypeAdaSeglenBetterNegTestSetV2(Dataset):
                 feat_pos.append(patch_pos)
 
         # --- 处理查询样本 (Query) ---
-        query_base = max(int(strt_indx_query) - seg_len // 2, 0)
-        query_region = pcen[query_base:end_idx_neg]
-        while end_idx_neg - (strt_indx_query + hop_query) > seg_len:
-            start_rel = max(int(strt_indx_query + hop_query) - query_base - seg_len // 2, 0)
-            end_rel = start_rel + seg_len
-            patch_query = query_region[start_rel:end_rel]
-            patch_query = self._normalize(patch_query.astype(np.float32))
-            feat_query.append(patch_query)
-            assert hop_seg > 0
-            hop_query += hop_seg
-            if len(feat_query) >= MAX_SAMPLES: break # 同样限制 Query
+        all_query_window_starts = self._build_all_query_window_starts(
+            strt_indx_query=int(strt_indx_query),
+            end_idx_neg=int(end_idx_neg),
+            seg_len=int(seg_len),
+            hop_seg=int(hop_seg),
+        )
+        query_window_starts = self._select_query_window_starts(
+            all_query_window_starts,
+            mode=self.query_selection_mode,
+            cap=query_window_cap,
+        )
+        if self.query_selection_mode == "all_windows_streaming":
+            # Keep only the selection metadata. Query patches will be consumed in mini-batches
+            # during evaluation to avoid materializing a huge tensor on the GPU path.
+            feat_query = []
+        else:
+            feat_query, query_window_starts = self._extract_query_patches_from_starts(
+                pcen,
+                query_window_starts,
+                seg_len,
+            )
 
-        if end_idx_neg > seg_len:
-            patch_query = query_region[-seg_len:]
-            patch_query = self._normalize(patch_query.astype(np.float32))
-            feat_query.append(patch_query)
-
-        return feat_pos, feat_neg, feat_query, strt_indx_query
+        return feat_pos, feat_neg, feat_query, strt_indx_query, query_window_starts
 
     def read_file(self, file):
         audio_path = file.replace("csv", "wav")
@@ -895,17 +1104,26 @@ class PrototypeAdaSeglenBetterNegTestSetV2(Dataset):
             valid_len = min(pcen.shape[0], index.shape[0])
             slice_start = end_time[index_sup[-1]]
             if slice_start < valid_len:
-                tail_region = pcen[slice_start:valid_len]
-                neg_pcen = tail_region[index[slice_start:valid_len]]
-                if neg_pcen.shape[0] < 20: neg_pcen = None
+                selected_mask = index[slice_start:valid_len]
+                # Fail closed: an all-True mask would inject the whole post-shot tail,
+                # including positives, into the negative prototype.
+                if np.asarray(selected_mask).astype(bool).all():
+                    print(
+                        f"[WARN] Skip freq-mask negative augmentation for {os.path.basename(audio_path)}: "
+                        "mask selected the entire tail region."
+                    )
+                else:
+                    tail_region = pcen[slice_start:valid_len]
+                    neg_pcen = tail_region[selected_mask]
+                    if neg_pcen.shape[0] < 20: neg_pcen = None
 
         # 执行切片
-        feat_pos, feat_neg, feat_query, strt_indx_query = self.segment(
+        feat_pos, feat_neg, feat_query, strt_indx_query, query_window_starts = self.segment(
             pcen, hop_seg, index_sup, start_time, end_time, seg_len,
             negative_onset_offset, negative_pcen=neg_pcen,
         )
         if self.train_param.negative_seg_search:
-            feat_pos_neg, feat_neg_neg, feat_query_neg, _ = self.segment(
+            feat_pos_neg, feat_neg_neg, feat_query_neg, _, query_window_starts_neg = self.segment(
                 pcen, hop_seg_neg, index_sup, start_time, end_time, seg_len_neg,
                 negative_onset_offset, negative_pcen=neg_pcen,
             )
@@ -913,6 +1131,7 @@ class PrototypeAdaSeglenBetterNegTestSetV2(Dataset):
             feat_pos_neg, feat_neg_neg, feat_query_neg = [], [], []
             hop_seg_neg = 0
             seg_len_neg = seg_len
+            query_window_starts_neg = []
 
         # 辅助函数：堆叠为 (N, Time, Freq)
         def stack_trans(lst, sl):
@@ -929,6 +1148,8 @@ class PrototypeAdaSeglenBetterNegTestSetV2(Dataset):
             stack_trans(feat_query_neg, seg_len_neg),
             max_len, neg_min_length, strt_indx_query, audio_path,
             hop_seg, hop_seg_neg, mask, seg_len,
+            np.asarray(query_window_starts, dtype=np.int64),
+            np.asarray(query_window_starts_neg, dtype=np.int64),
         )
 
     # 简化的辅助函数

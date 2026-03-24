@@ -1,0 +1,36 @@
+{
+  "gate_pass": false,
+  "reason": "dead_quartet majority-positive criterion failed before training",
+  "dead_quartet_major_metrics": {
+    "frame_margin_auc": -0.015039413633922027,
+    "margin_p95_gap": -0.005238729156553823,
+    "gt_topk_tail": -0.0022199843078851145
+  },
+  "dead_quartet_major_positive_count": 0,
+  "dead_quartet_hardbg_tail_rank_delta": -8.674444881850985e-05,
+  "controls": {
+    "positive_controls": {
+      "token_margin_auc": -0.0001223104074832282,
+      "frame_margin_auc": 0.005758099743321421,
+      "margin_gap": -0.08532305061817169,
+      "margin_p95_gap": -0.1222862914204601,
+      "gt_topk_tail": -0.1598611712455753,
+      "gt_p95_tail": -0.12019486427307147,
+      "hardbg_topk_tail": -0.1289066910743717,
+      "hardbg_p95_tail": -0.19391964673995954,
+      "hardbg_tail_rank": -2.3790019352376568e-05
+    },
+    "regression_controls": {
+      "token_margin_auc": 0.018361936044209437,
+      "frame_margin_auc": 0.0030439797520100953,
+      "margin_gap": -0.038265347480773926,
+      "margin_p95_gap": 0.11265938878059245,
+      "gt_topk_tail": 0.19925044775009226,
+      "gt_p95_tail": -0.01606630682945287,
+      "hardbg_topk_tail": -0.16738128662109375,
+      "hardbg_p95_tail": -0.030678123235702515,
+      "hardbg_tail_rank": -0.011338835040215822
+    }
+  },
+  "next_action": "stop_before_training"
+}

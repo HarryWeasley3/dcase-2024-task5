@@ -80,6 +80,7 @@
 
 import numpy as np
 import os
+import json
 from glob import glob
 from tqdm import tqdm
 import torch
@@ -121,6 +122,14 @@ class Feature_Extractor:
         self.update_mean_std()
         self.feature_lens = []
 
+    def _get_mean_std_cache_path(self, suffix):
+        cache_name = (
+            f"feature_stats_{suffix}_sr{self.sr}_hop{self.hop}_mels{self.n_mels}.json"
+        )
+        if self.use_offline_features and self.offline_feat_dir:
+            return os.path.join(self.offline_feat_dir, cache_name)
+        return os.path.join(os.getcwd(), ".cache", cache_name)
+
     def _resolve_feature_path(self, audio_path, suffix):
         if self.use_offline_features and self.offline_feat_dir:
             for split_name in ["Training_Set", "Validation_Set", "Test_Set"]:
@@ -137,6 +146,16 @@ class Feature_Extractor:
             return
         print("Calculating mean and std (Incremental Method)")
         for suffix in self.feature_types if (feature_types is None) else feature_types:
+            cache_path = self._get_mean_std_cache_path(suffix)
+            if os.path.exists(cache_path):
+                with open(cache_path, "r") as f:
+                    cached = json.load(f)
+                Feature_Extractor.mean_std[suffix] = [
+                    float(cached["mean"]),
+                    float(cached["std"]),
+                ]
+                print(f"Loaded cached Mean/Std from: {cache_path}")
+                continue
             print("Calculating: ", suffix)
             
             # === 【修改开始】 ===
@@ -170,6 +189,9 @@ class Feature_Extractor:
             std = np.sqrt(variance)
             
             Feature_Extractor.mean_std[suffix] = [mean, std]
+            os.makedirs(os.path.dirname(cache_path), exist_ok=True)
+            with open(cache_path, "w") as f:
+                json.dump({"mean": float(mean), "std": float(std)}, f)
             # === 【修改结束】 ===
             
         print("Calculated Mean/Std:", Feature_Extractor.mean_std)

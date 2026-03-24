@@ -1,0 +1,297 @@
+{
+  "base": "upstream_geometry_audit/upstream_geometry_audit.json",
+  "scopes": {
+    "proj_only": "plasticity_audit/proj_only/proj_only_upstream.json",
+    "proj_last1": "plasticity_audit/proj_last1/proj_last1_upstream.json",
+    "proj_last2": "plasticity_audit/proj_last2/proj_last2_upstream.json"
+  },
+  "group_summary": {
+    "proj_only": {
+      "dead_quartet": {
+        "delta_token_margin_auc": 0.002063142200546264,
+        "delta_frame_margin_auc": 0.002782728984422028,
+        "delta_margin_gap": -0.004440870136022568,
+        "delta_margin_p95_gap": -0.011241699382662805,
+        "count": 4
+      },
+      "positive_controls": {
+        "delta_token_margin_auc": 0.0028022467725908884,
+        "delta_frame_margin_auc": 0.006860174966740629,
+        "delta_margin_gap": -0.1189107745885849,
+        "delta_margin_p95_gap": -0.2175671204924584,
+        "count": 2
+      },
+      "regression_controls": {
+        "delta_token_margin_auc": -0.0022292875253867583,
+        "delta_frame_margin_auc": 0.003922474662792275,
+        "delta_margin_gap": 0.02512049674987793,
+        "delta_margin_p95_gap": -0.02831080555916854,
+        "count": 2
+      }
+    },
+    "proj_last1": {
+      "dead_quartet": {
+        "delta_token_margin_auc": 0.0071693815977193764,
+        "delta_frame_margin_auc": 0.011177297044537848,
+        "delta_margin_gap": -0.01863699033856392,
+        "delta_margin_p95_gap": -0.0395329095423222,
+        "count": 4
+      },
+      "positive_controls": {
+        "delta_token_margin_auc": 0.0019829510499442815,
+        "delta_frame_margin_auc": 0.004772238174079069,
+        "delta_margin_gap": -0.26395581662654877,
+        "delta_margin_p95_gap": -0.483170101046562,
+        "count": 2
+      },
+      "regression_controls": {
+        "delta_token_margin_auc": -0.0019242621744556265,
+        "delta_frame_margin_auc": 0.003505125725848157,
+        "delta_margin_gap": -0.5034468173980713,
+        "delta_margin_p95_gap": -0.5112418055534451,
+        "count": 2
+      }
+    },
+    "proj_last2": {
+      "dead_quartet": {
+        "delta_token_margin_auc": 0.007704578169138027,
+        "delta_frame_margin_auc": 0.013169861933124,
+        "delta_margin_gap": -0.019410590641200542,
+        "delta_margin_p95_gap": -0.03801677171140912,
+        "count": 4
+      },
+      "positive_controls": {
+        "delta_token_margin_auc": 0.005059962090066539,
+        "delta_frame_margin_auc": 0.008016027407978188,
+        "delta_margin_gap": -0.33895443379879,
+        "delta_margin_p95_gap": -0.6040230214595798,
+        "count": 2
+      },
+      "regression_controls": {
+        "delta_token_margin_auc": -0.0035965551611834012,
+        "delta_frame_margin_auc": 0.004005916480213312,
+        "delta_margin_gap": -0.32917308807373047,
+        "delta_margin_p95_gap": -0.4938844680786232,
+        "count": 2
+      }
+    }
+  },
+  "per_file_delta": {
+    "proj_only:BUK1_20181011_001004.wav": {
+      "scope": "proj_only",
+      "group": "dead_quartet",
+      "audio_name": "BUK1_20181011_001004.wav",
+      "delta_token_margin_auc": 0.004550276020521937,
+      "delta_frame_margin_auc": 0.0031107862575496803,
+      "delta_margin_gap": -0.0019104927778244019,
+      "delta_margin_p95_gap": 0.0201922088861467
+    },
+    "proj_only:BUK1_20181013_023504.wav": {
+      "scope": "proj_only",
+      "group": "dead_quartet",
+      "audio_name": "BUK1_20181013_023504.wav",
+      "delta_token_margin_auc": -0.013551559047276895,
+      "delta_frame_margin_auc": -0.010166608103008512,
+      "delta_margin_gap": -0.014116697013378143,
+      "delta_margin_p95_gap": -0.046504844725132055
+    },
+    "proj_only:BUK4_20161011_000804.wav": {
+      "scope": "proj_only",
+      "group": "dead_quartet",
+      "audio_name": "BUK4_20161011_000804.wav",
+      "delta_token_margin_auc": 0.009025573711638035,
+      "delta_frame_margin_auc": 0.007851957750708238,
+      "delta_margin_gap": 0.004844151437282562,
+      "delta_margin_p95_gap": -0.00310034602880474
+    },
+    "proj_only:BUK5_20161101_002104a.wav": {
+      "scope": "proj_only",
+      "group": "dead_quartet",
+      "audio_name": "BUK5_20161101_002104a.wav",
+      "delta_token_margin_auc": 0.00822827811730198,
+      "delta_frame_margin_auc": 0.010334780032438706,
+      "delta_margin_gap": -0.006580442190170288,
+      "delta_margin_p95_gap": -0.015553815662861126
+    },
+    "proj_only:BUK4_20171022_004304a.wav": {
+      "scope": "proj_only",
+      "group": "positive_controls",
+      "audio_name": "BUK4_20171022_004304a.wav",
+      "delta_token_margin_auc": -0.001379495264441144,
+      "delta_frame_margin_auc": 0.00020506524900498757,
+      "delta_margin_gap": -0.2079484462738037,
+      "delta_margin_p95_gap": -0.3652240186929703
+    },
+    "proj_only:BUK5_20180921_015906a.wav": {
+      "scope": "proj_only",
+      "group": "positive_controls",
+      "audio_name": "BUK5_20180921_015906a.wav",
+      "delta_token_margin_auc": 0.006983988809622921,
+      "delta_frame_margin_auc": 0.01351528468447627,
+      "delta_margin_gap": -0.02987310290336609,
+      "delta_margin_p95_gap": -0.06991022229194654
+    },
+    "proj_only:ME1.wav": {
+      "scope": "proj_only",
+      "group": "regression_controls",
+      "audio_name": "ME1.wav",
+      "delta_token_margin_auc": -0.004904685441370238,
+      "delta_frame_margin_auc": -0.0008383070808142268,
+      "delta_margin_gap": 0.31031370162963867,
+      "delta_margin_p95_gap": 0.1270038962364115
+    },
+    "proj_only:file_423_487.wav": {
+      "scope": "proj_only",
+      "group": "regression_controls",
+      "audio_name": "file_423_487.wav",
+      "delta_token_margin_auc": 0.0004461103905967212,
+      "delta_frame_margin_auc": 0.008683256406398776,
+      "delta_margin_gap": -0.2600727081298828,
+      "delta_margin_p95_gap": -0.18362550735474858
+    },
+    "proj_last1:BUK1_20181011_001004.wav": {
+      "scope": "proj_last1",
+      "group": "dead_quartet",
+      "audio_name": "BUK1_20181011_001004.wav",
+      "delta_token_margin_auc": 0.0001902566597249411,
+      "delta_frame_margin_auc": -0.0007873980800664482,
+      "delta_margin_gap": -0.024814024567604065,
+      "delta_margin_p95_gap": -0.005624300241470315
+    },
+    "proj_last1:BUK1_20181013_023504.wav": {
+      "scope": "proj_last1",
+      "group": "dead_quartet",
+      "audio_name": "BUK1_20181013_023504.wav",
+      "delta_token_margin_auc": 0.0021305817047184705,
+      "delta_frame_margin_auc": 0.012125496683460302,
+      "delta_margin_gap": -0.01791839674115181,
+      "delta_margin_p95_gap": -0.05912012010812766
+    },
+    "proj_last1:BUK4_20161011_000804.wav": {
+      "scope": "proj_last1",
+      "group": "dead_quartet",
+      "audio_name": "BUK4_20161011_000804.wav",
+      "delta_token_margin_auc": 0.01910702365526251,
+      "delta_frame_margin_auc": 0.02074935046283599,
+      "delta_margin_gap": 0.0052525438368320465,
+      "delta_margin_p95_gap": -0.009992294013500172
+    },
+    "proj_last1:BUK5_20161101_002104a.wav": {
+      "scope": "proj_last1",
+      "group": "dead_quartet",
+      "audio_name": "BUK5_20161101_002104a.wav",
+      "delta_token_margin_auc": 0.0072496643711715825,
+      "delta_frame_margin_auc": 0.012621739111921548,
+      "delta_margin_gap": -0.03706808388233185,
+      "delta_margin_p95_gap": -0.08339492380619065
+    },
+    "proj_last1:BUK4_20171022_004304a.wav": {
+      "scope": "proj_last1",
+      "group": "positive_controls",
+      "audio_name": "BUK4_20171022_004304a.wav",
+      "delta_token_margin_auc": -0.003572914713053321,
+      "delta_frame_margin_auc": -0.0020379471946045946,
+      "delta_margin_gap": -0.4532601833343506,
+      "delta_margin_p95_gap": -0.7453800916671747
+    },
+    "proj_last1:BUK5_20180921_015906a.wav": {
+      "scope": "proj_last1",
+      "group": "positive_controls",
+      "audio_name": "BUK5_20180921_015906a.wav",
+      "delta_token_margin_auc": 0.007538816812941884,
+      "delta_frame_margin_auc": 0.011582423542762732,
+      "delta_margin_gap": -0.07465144991874695,
+      "delta_margin_p95_gap": -0.22096011042594932
+    },
+    "proj_last1:ME1.wav": {
+      "scope": "proj_last1",
+      "group": "regression_controls",
+      "audio_name": "ME1.wav",
+      "delta_token_margin_auc": -0.00475371925779533,
+      "delta_frame_margin_auc": -0.001977742211847988,
+      "delta_margin_gap": -0.13634729385375977,
+      "delta_margin_p95_gap": -0.37955595254898533
+    },
+    "proj_last1:file_423_487.wav": {
+      "scope": "proj_last1",
+      "group": "regression_controls",
+      "audio_name": "file_423_487.wav",
+      "delta_token_margin_auc": 0.0009051949088840772,
+      "delta_frame_margin_auc": 0.008987993663544303,
+      "delta_margin_gap": -0.8705463409423828,
+      "delta_margin_p95_gap": -0.6429276585579049
+    },
+    "proj_last2:BUK1_20181011_001004.wav": {
+      "scope": "proj_last2",
+      "group": "dead_quartet",
+      "audio_name": "BUK1_20181011_001004.wav",
+      "delta_token_margin_auc": -0.0074135514756847876,
+      "delta_frame_margin_auc": -0.011548328031006139,
+      "delta_margin_gap": -0.024942710995674133,
+      "delta_margin_p95_gap": -0.0051085844635963
+    },
+    "proj_last2:BUK1_20181013_023504.wav": {
+      "scope": "proj_last2",
+      "group": "dead_quartet",
+      "audio_name": "BUK1_20181013_023504.wav",
+      "delta_token_margin_auc": 0.013968258452509041,
+      "delta_frame_margin_auc": 0.03325814307394381,
+      "delta_margin_gap": -0.017660461366176605,
+      "delta_margin_p95_gap": -0.06548749431967743
+    },
+    "proj_last2:BUK4_20161011_000804.wav": {
+      "scope": "proj_last2",
+      "group": "dead_quartet",
+      "audio_name": "BUK4_20161011_000804.wav",
+      "delta_token_margin_auc": 0.019988893189505696,
+      "delta_frame_margin_auc": 0.02144432258822604,
+      "delta_margin_gap": 0.004298027604818344,
+      "delta_margin_p95_gap": -0.005347502231597856
+    },
+    "proj_last2:BUK5_20161101_002104a.wav": {
+      "scope": "proj_last2",
+      "group": "dead_quartet",
+      "audio_name": "BUK5_20161101_002104a.wav",
+      "delta_token_margin_auc": 0.004274712510222156,
+      "delta_frame_margin_auc": 0.009525310101332285,
+      "delta_margin_gap": -0.039337217807769775,
+      "delta_margin_p95_gap": -0.07612350583076488
+    },
+    "proj_last2:BUK4_20171022_004304a.wav": {
+      "scope": "proj_last2",
+      "group": "positive_controls",
+      "audio_name": "BUK4_20171022_004304a.wav",
+      "delta_token_margin_auc": -0.0024846299465491883,
+      "delta_frame_margin_auc": 0.0004084771562603562,
+      "delta_margin_gap": -0.5893179178237915,
+      "delta_margin_p95_gap": -0.9283435285091404
+    },
+    "proj_last2:BUK5_20180921_015906a.wav": {
+      "scope": "proj_last2",
+      "group": "positive_controls",
+      "audio_name": "BUK5_20180921_015906a.wav",
+      "delta_token_margin_auc": 0.012604554126682266,
+      "delta_frame_margin_auc": 0.01562357765969602,
+      "delta_margin_gap": -0.08859094977378845,
+      "delta_margin_p95_gap": -0.27970251441001914
+    },
+    "proj_last2:ME1.wav": {
+      "scope": "proj_last2",
+      "group": "regression_controls",
+      "audio_name": "ME1.wav",
+      "delta_token_margin_auc": -0.010037535682916099,
+      "delta_frame_margin_auc": -0.0036050694322276033,
+      "delta_margin_gap": -0.18380212783813477,
+      "delta_margin_p95_gap": -0.4037027120590304
+    },
+    "proj_last2:file_423_487.wav": {
+      "scope": "proj_last2",
+      "group": "regression_controls",
+      "audio_name": "file_423_487.wav",
+      "delta_token_margin_auc": 0.0028444253605492964,
+      "delta_frame_margin_auc": 0.011616902392654227,
+      "delta_margin_gap": -0.47454404830932617,
+      "delta_margin_p95_gap": -0.584066224098216
+    }
+  }
+}

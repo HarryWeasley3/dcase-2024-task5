@@ -1,0 +1,126 @@
+Looking for data in:  /home/llxxll/dcase_data/Development_Set/Training_Set
+Find 174 audio files
+Looking for data in:  /home/llxxll/dcase_data/Development_Set/Validation_Set
+Find 18 audio files
+Calculating mean and std (Incremental Method)
+Loaded cached Mean/Std from: /home/llxxll/dcase_data/Features/logmel_16k/feature_stats_logmel_sr16000_hop160_mels128.json
+Calculated Mean/Std: {'logmel': [-12.809219290576952, 3.4782751359113786]}
+{
+  "rows": [
+    {
+      "audio_name": "BUK1_20181011_001004.wav",
+      "subset": "PB",
+      "head_tail": {
+        "selection_ratio": 0.17422658862876253,
+        "gt_coverage_ratio": 0.25,
+        "largest_hole_sec": 1185.0900000000001
+      },
+      "uniform_cap": {
+        "selection_ratio": 0.17422658862876253,
+        "gt_coverage_ratio": 0.96875,
+        "largest_hole_sec": 0.1500000000000341
+      },
+      "all_windows_streaming": {
+        "selection_ratio": 1.0,
+        "gt_coverage_ratio": 1.0,
+        "largest_hole_sec": 0.0
+      }
+    },
+    {
+      "audio_name": "BUK1_20181013_023504.wav",
+      "subset": "PB",
+      "head_tail": {
+        "selection_ratio": 0.1277525162213253,
+        "gt_coverage_ratio": 0.125,
+        "largest_hole_sec": 1365.7600000000002
+      },
+      "uniform_cap": {
+        "selection_ratio": 0.1277525162213253,
+        "gt_coverage_ratio": 0.5416666666666666,
+        "largest_hole_sec": 0.20000000000001705
+      },
+      "all_windows_streaming": {
+        "selection_ratio": 1.0,
+        "gt_coverage_ratio": 1.0,
+        "largest_hole_sec": 0.0
+      }
+    },
+    {
+      "audio_name": "BUK4_20161011_000804.wav",
+      "subset": "PB",
+      "head_tail": {
+        "selection_ratio": 0.0978496937917001,
+        "gt_coverage_ratio": 0.0425531914893617,
+        "largest_hole_sec": 1383.21
+      },
+      "uniform_cap": {
+        "selection_ratio": 0.0978496937917001,
+        "gt_coverage_ratio": 0.2978723404255319,
+        "largest_hole_sec": 0.2400000000000091
+      },
+      "all_windows_streaming": {
+        "selection_ratio": 1.0,
+        "gt_coverage_ratio": 1.0,
+        "largest_hole_sec": 0.0
+      }
+    },
+    {
+      "audio_name": "BUK4_20171022_004304a.wav",
+      "subset": "PB",
+      "head_tail": {
+        "selection_ratio": 0.3133851359819526,
+        "gt_coverage_ratio": 0.15789473684210525,
+        "largest_hole_sec": 766.8999999999999
+      },
+      "uniform_cap": {
+        "selection_ratio": 0.3133851359819526,
+        "gt_coverage_ratio": 0.9473684210526315,
+        "largest_hole_sec": 0.07000000000005002
+      },
+      "all_windows_streaming": {
+        "selection_ratio": 1.0,
+        "gt_coverage_ratio": 0.9473684210526315,
+        "largest_hole_sec": 0.0
+      }
+    },
+    {
+      "audio_name": "BUK5_20161101_002104a.wav",
+      "subset": "PB",
+      "head_tail": {
+        "selection_ratio": 0.1719620383742521,
+        "gt_coverage_ratio": 0.26136363636363635,
+        "largest_hole_sec": 1204.0
+      },
+      "uniform_cap": {
+        "selection_ratio": 0.1719620383742521,
+        "gt_coverage_ratio": 0.9886363636363636,
+        "largest_hole_sec": 0.1500000000000341
+      },
+      "all_windows_streaming": {
+        "selection_ratio": 1.0,
+        "gt_coverage_ratio": 1.0,
+        "largest_hole_sec": 0.0
+      }
+    },
+    {
+      "audio_name": "BUK5_20180921_015906a.wav",
+      "subset": "PB",
+      "head_tail": {
+        "selection_ratio": 0.25677757239679605,
+        "gt_coverage_ratio": 0.34782608695652173,
+        "largest_hole_sec": 1157.92
+      },
+      "uniform_cap": {
+        "selection_ratio": 0.25677757239679605,
+        "gt_coverage_ratio": 0.9565217391304348,
+        "largest_hole_sec": 0.060000000000002274
+      },
+      "all_windows_streaming": {
+        "selection_ratio": 1.0,
+        "gt_coverage_ratio": 1.0,
+        "largest_hole_sec": 0.0
+      }
+    }
+  ],
+  "failures": []
+}

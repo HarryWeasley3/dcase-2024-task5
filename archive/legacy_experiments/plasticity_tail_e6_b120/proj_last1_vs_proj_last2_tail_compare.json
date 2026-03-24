@@ -1,0 +1,291 @@
+{
+  "group_summary": {
+    "proj_last1_tail": {
+      "dead_quartet": {
+        "gt_margin_topk_delta": -0.09204166792333127,
+        "gt_margin_p95_delta": -0.07116859853267671,
+        "bg_margin_p95_delta": -0.021116171032190295,
+        "hardbg_margin_p95_delta": -0.12574300467967986,
+        "hardbg_rank_mean_delta": -2.6154848149356758e-05,
+        "gt_margin_rank_p50_delta": 0.012654408345268903,
+        "gt_margin_rank_p95_delta": -0.0015928269199015355,
+        "count": 4
+      },
+      "positive_controls": {
+        "gt_margin_topk_delta": -0.5244468986988067,
+        "gt_margin_p95_delta": -0.466450095176697,
+        "bg_margin_p95_delta": 0.030325473845004898,
+        "hardbg_margin_p95_delta": -0.4819035172462468,
+        "hardbg_rank_mean_delta": -1.6360807080839646e-05,
+        "gt_margin_rank_p50_delta": 0.022283836516738542,
+        "gt_margin_rank_p95_delta": 1.7970835900604776e-05,
+        "count": 2
+      },
+      "regression_controls": {
+        "gt_margin_topk_delta": -0.0351173400878908,
+        "gt_margin_p95_delta": -0.18561948537826511,
+        "bg_margin_p95_delta": -0.051209685206406674,
+        "hardbg_margin_p95_delta": -0.4232923865318301,
+        "hardbg_rank_mean_delta": -0.034879376006286544,
+        "gt_margin_rank_p50_delta": 0.0012088314570210534,
+        "gt_margin_rank_p95_delta": 6.930143606176387e-05,
+        "count": 2
+      }
+    },
+    "proj_last2_tail": {
+      "dead_quartet": {
+        "gt_margin_topk_delta": -0.09747141487896441,
+        "gt_margin_p95_delta": -0.0824846610426903,
+        "bg_margin_p95_delta": -0.026307226903736533,
+        "hardbg_margin_p95_delta": -0.15814708322286603,
+        "hardbg_rank_mean_delta": -9.341449436420235e-05,
+        "gt_margin_rank_p50_delta": 0.028500083355308292,
+        "gt_margin_rank_p95_delta": -0.000141550882671454,
+        "count": 4
+      },
+      "positive_controls": {
+        "gt_margin_topk_delta": -0.8509962409734727,
+        "gt_margin_p95_delta": -0.755345666408539,
+        "bg_margin_p95_delta": 0.09829642921686178,
+        "hardbg_margin_p95_delta": -0.8140953183174138,
+        "hardbg_rank_mean_delta": -4.333436517711675e-05,
+        "gt_margin_rank_p50_delta": 0.00928782979844578,
+        "gt_margin_rank_p95_delta": 5.700486986387476e-05,
+        "count": 2
+      },
+      "regression_controls": {
+        "gt_margin_topk_delta": -0.4739335536956788,
+        "gt_margin_p95_delta": -0.44877971410751316,
+        "bg_margin_p95_delta": -0.14613073766230728,
+        "hardbg_margin_p95_delta": -0.6014612078666697,
+        "hardbg_rank_mean_delta": -0.05057646804028121,
+        "gt_margin_rank_p50_delta": 0.0009379089177893873,
+        "gt_margin_rank_p95_delta": 1.641832731841264e-05,
+        "count": 2
+      }
+    }
+  },
+  "proj_last2_minus_proj_last1": {
+    "dead_quartet": {
+      "gt_margin_topk_delta": -0.005429746955633141,
+      "gt_margin_p95_delta": -0.011316062510013589,
+      "bg_margin_p95_delta": -0.005191055871546238,
+      "hardbg_margin_p95_delta": -0.032404078543186166,
+      "hardbg_rank_mean_delta": -6.725964621484559e-05,
+      "gt_margin_rank_p50_delta": 0.01584567501003939,
+      "gt_margin_rank_p95_delta": 0.0014512760372300815
+    },
+    "positive_controls": {
+      "gt_margin_topk_delta": -0.32654934227466603,
+      "gt_margin_p95_delta": -0.28889557123184195,
+      "bg_margin_p95_delta": 0.06797095537185688,
+      "hardbg_margin_p95_delta": -0.33219180107116697,
+      "hardbg_rank_mean_delta": -2.6973558096277106e-05,
+      "gt_margin_rank_p50_delta": -0.012996006718292763,
+      "gt_margin_rank_p95_delta": 3.903403396326999e-05
+    },
+    "regression_controls": {
+      "gt_margin_topk_delta": -0.438816213607788,
+      "gt_margin_p95_delta": -0.26316022872924805,
+      "bg_margin_p95_delta": -0.0949210524559006,
+      "hardbg_margin_p95_delta": -0.17816882133483958,
+      "hardbg_rank_mean_delta": -0.015697092033994664,
+      "gt_margin_rank_p50_delta": -0.0002709225392316661,
+      "gt_margin_rank_p95_delta": -5.2883108743351226e-05
+    }
+  },
+  "rows": [
+    {
+      "scope": "proj_last1_tail",
+      "group": "dead_quartet",
+      "audio_name": "BUK1_20181011_001004.wav",
+      "gt_margin_topk_delta": -0.1355125814676285,
+      "gt_margin_p95_delta": -0.0662693977355957,
+      "bg_margin_p95_delta": -0.02152629196643823,
+      "hardbg_margin_p95_delta": -0.24650425612926463,
+      "hardbg_rank_mean_delta": -4.409228678925459e-05,
+      "gt_margin_rank_p50_delta": 0.008012820512820484,
+      "gt_margin_rank_p95_delta": 0.0002090301003344619
+    },
+    {
+      "scope": "proj_last1_tail",
+      "group": "dead_quartet",
+      "audio_name": "BUK1_20181013_023504.wav",
+      "gt_margin_topk_delta": -0.04211705029010773,
+      "gt_margin_p95_delta": -0.04697265028953551,
+      "bg_margin_p95_delta": -0.011184425652027041,
+      "hardbg_margin_p95_delta": -0.05849502980709076,
+      "hardbg_rank_mean_delta": 8.78122924441449e-06,
+      "gt_margin_rank_p50_delta": 0.055867777039799726,
+      "gt_margin_rank_p95_delta": -0.00034997190006635925
+    },
+    {
+      "scope": "proj_last1_tail",
+      "group": "dead_quartet",
+      "audio_name": "BUK4_20161011_000804.wav",
+      "gt_margin_topk_delta": -0.03765477687120439,
+      "gt_margin_p95_delta": -0.04715177714824681,
+      "bg_margin_p95_delta": -0.02287681549787525,
+      "hardbg_margin_p95_delta": -0.07609402835369122,
+      "hardbg_rank_mean_delta": 0.0,
+      "gt_margin_rank_p50_delta": -0.008706881371187025,
+      "gt_margin_rank_p95_delta": -0.006333522471580366
+    },
+    {
+      "scope": "proj_last1_tail",
+      "group": "dead_quartet",
+      "audio_name": "BUK5_20161101_002104a.wav",
+      "gt_margin_topk_delta": -0.1528822630643844,
+      "gt_margin_p95_delta": -0.12428056895732881,
+      "bg_margin_p95_delta": -0.02887715101242065,
+      "hardbg_margin_p95_delta": -0.12187870442867282,
+      "hardbg_rank_mean_delta": -6.930833505258693e-05,
+      "gt_margin_rank_p50_delta": -0.004556082800357575,
+      "gt_margin_rank_p95_delta": 0.00010315659170612168
+    },
+    {
+      "scope": "proj_last1_tail",
+      "group": "positive_controls",
+      "audio_name": "BUK4_20171022_004304a.wav",
+      "gt_margin_topk_delta": -0.7062296390533445,
+      "gt_margin_p95_delta": -0.6754240393638611,
+      "bg_margin_p95_delta": 0.028276768326759072,
+      "hardbg_margin_p95_delta": -0.6974232792854314,
+      "hardbg_rank_mean_delta": -5.6789697957193574e-05,
+      "gt_margin_rank_p50_delta": 0.0,
+      "gt_margin_rank_p95_delta": 0.0
+    },
+    {
+      "scope": "proj_last1_tail",
+      "group": "positive_controls",
+      "audio_name": "BUK5_20180921_015906a.wav",
+      "gt_margin_topk_delta": -0.3426641583442689,
+      "gt_margin_p95_delta": -0.2574761509895329,
+      "bg_margin_p95_delta": 0.032374179363250724,
+      "hardbg_margin_p95_delta": -0.26638375520706226,
+      "hardbg_rank_mean_delta": 2.4068083795514283e-05,
+      "gt_margin_rank_p50_delta": 0.044567673033477084,
+      "gt_margin_rank_p95_delta": 3.594167180120955e-05
+    },
+    {
+      "scope": "proj_last1_tail",
+      "group": "regression_controls",
+      "audio_name": "ME1.wav",
+      "gt_margin_topk_delta": -0.10823955535888707,
+      "gt_margin_p95_delta": -0.17564382553100533,
+      "bg_margin_p95_delta": -0.07688525319099537,
+      "hardbg_margin_p95_delta": -0.26600492000579834,
+      "hardbg_rank_mean_delta": -0.00015791483860860822,
+      "gt_margin_rank_p50_delta": 0.0007834534628642364,
+      "gt_margin_rank_p95_delta": 7.051081165776463e-05
+    },
+    {
+      "scope": "proj_last1_tail",
+      "group": "regression_controls",
+      "audio_name": "file_423_487.wav",
+      "gt_margin_topk_delta": 0.03800487518310547,
+      "gt_margin_p95_delta": -0.1955951452255249,
+      "bg_margin_p95_delta": -0.025534117221817976,
+      "hardbg_margin_p95_delta": -0.5805798530578619,
+      "hardbg_rank_mean_delta": -0.06960083717396448,
+      "gt_margin_rank_p50_delta": 0.0016342094511778704,
+      "gt_margin_rank_p95_delta": 6.80920604657631e-05
+    },
+    {
+      "scope": "proj_last2_tail",
+      "group": "dead_quartet",
+      "audio_name": "BUK1_20181011_001004.wav",
+      "gt_margin_topk_delta": -0.17453465759754183,
+      "gt_margin_p95_delta": -0.12592273950576782,
+      "bg_margin_p95_delta": -0.0270107455551623,
+      "hardbg_margin_p95_delta": -0.32053735852241494,
+      "hardbg_rank_mean_delta": -8.546282748056466e-05,
+      "gt_margin_rank_p50_delta": 0.0059573578595317755,
+      "gt_margin_rank_p95_delta": 0.0001393534002229746
+    },
+    {
+      "scope": "proj_last2_tail",
+      "group": "dead_quartet",
+      "audio_name": "BUK1_20181013_023504.wav",
+      "gt_margin_topk_delta": -0.0262577474117279,
+      "gt_margin_p95_delta": -0.03551958799362187,
+      "bg_margin_p95_delta": -0.013946503400802529,
+      "hardbg_margin_p95_delta": -0.05932230651378634,
+      "hardbg_rank_mean_delta": -1.9558192407953534e-05,
+      "gt_margin_rank_p50_delta": 0.11658917897103149,
+      "gt_margin_rank_p95_delta": 7.663618249631465e-05
+    },
+    {
+      "scope": "proj_last2_tail",
+      "group": "dead_quartet",
+      "audio_name": "BUK4_20161011_000804.wav",
+      "gt_margin_topk_delta": -0.03440184146165848,
+      "gt_margin_p95_delta": -0.03735454380512232,
+      "bg_margin_p95_delta": -0.0236048609018326,
+      "hardbg_margin_p95_delta": -0.07271351516246805,
+      "hardbg_rank_mean_delta": 0.0,
+      "gt_margin_rank_p50_delta": -0.021131307597487714,
+      "gt_margin_rank_p95_delta": -0.0010624351875402338
+    },
+    {
+      "scope": "proj_last2_tail",
+      "group": "dead_quartet",
+      "audio_name": "BUK5_20161101_002104a.wav",
+      "gt_margin_topk_delta": -0.15469141304492945,
+      "gt_margin_p95_delta": -0.13114177286624917,
+      "bg_margin_p95_delta": -0.04066679775714871,
+      "hardbg_margin_p95_delta": -0.18001515269279478,
+      "hardbg_rank_mean_delta": -0.0002686369575682912,
+      "gt_margin_rank_p50_delta": 0.012585104188157614,
+      "gt_margin_rank_p95_delta": 0.0002802420741351286
+    },
+    {
+      "scope": "proj_last2_tail",
+      "group": "positive_controls",
+      "audio_name": "BUK4_20171022_004304a.wav",
+      "gt_margin_topk_delta": -1.2720221638679505,
+      "gt_margin_p95_delta": -1.1720057129859924,
+      "bg_margin_p95_delta": 0.1681935697793962,
+      "hardbg_margin_p95_delta": -1.2388144016265876,
+      "hardbg_rank_mean_delta": -0.00010672546685053241,
+      "gt_margin_rank_p50_delta": -6.266449429759291e-05,
+      "gt_margin_rank_p95_delta": 6.266449429748189e-05
+    },
+    {
+      "scope": "proj_last2_tail",
+      "group": "positive_controls",
+      "audio_name": "BUK5_20180921_015906a.wav",
+      "gt_margin_topk_delta": -0.4299703180789949,
+      "gt_margin_p95_delta": -0.33868561983108547,
+      "bg_margin_p95_delta": 0.028399288654327372,
+      "hardbg_margin_p95_delta": -0.38937623500824003,
+      "hardbg_rank_mean_delta": 2.005673649629891e-05,
+      "gt_margin_rank_p50_delta": 0.01863832409118915,
+      "gt_margin_rank_p95_delta": 5.134524543026764e-05
+    },
+    {
+      "scope": "proj_last2_tail",
+      "group": "regression_controls",
+      "audio_name": "ME1.wav",
+      "gt_margin_topk_delta": -0.15822148323059082,
+      "gt_margin_p95_delta": -0.20275714397430367,
+      "bg_margin_p95_delta": 0.0775480568408985,
+      "hardbg_margin_p95_delta": -0.0748731851577773,
+      "hardbg_rank_mean_delta": -0.00011506972735819687,
+      "gt_margin_rank_p50_delta": -0.00023503603885932645,
+      "gt_margin_rank_p95_delta": -3.5255405828937825e-05
+    },
+    {
+      "scope": "proj_last2_tail",
+      "group": "regression_controls",
+      "audio_name": "file_423_487.wav",
+      "gt_margin_topk_delta": -0.7896456241607668,
+      "gt_margin_p95_delta": -0.6948022842407227,
+      "bg_margin_p95_delta": -0.36980953216551304,
+      "hardbg_margin_p95_delta": -1.128049230575562,
+      "hardbg_rank_mean_delta": -0.10103786635320422,
+      "gt_margin_rank_p50_delta": 0.002110853874438101,
+      "gt_margin_rank_p95_delta": 6.80920604657631e-05
+    }
+  ]
+}

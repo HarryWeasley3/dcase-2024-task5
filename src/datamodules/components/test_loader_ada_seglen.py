@@ -148,9 +148,24 @@ class PrototypeAdaSeglenTestSet(Dataset):
         feat_neg.append(last_patch)
 
         # print("Creating Positive dataset")
+        support_idx_counter = 0
         for index in index_sup:
             str_ind = int(start_time[index])
             end_ind = int(end_time[index])
+            
+            # 【DEBUG PROTOTYPE SLICING】Print frame index calculation for first 2 samples
+            if support_idx_counter < 2:
+                # Recover original time in seconds (undo the 0.025s padding added in time_2_frame)
+                start_time_sec = df_eval.iloc[index]['Starttime']
+                end_time_sec = df_eval.iloc[index]['Endtime']
+                stride_sec = 1.0 / self.fps
+                print(f"\n[DEBUG PROTOTYPE SLICING]")
+                print(f"  Support Sample {support_idx_counter}:")
+                print(f"  GT Time: {start_time_sec:.3f}s to {end_time_sec:.3f}s")
+                print(f"  Calculated Frame Index: {str_ind} to {end_ind} (length={end_ind-str_ind})")
+                print(f"  Token Stride Sec used: {stride_sec:.4f} (fps={self.fps:.1f})")
+                print(f"  Feature Tensor Total Frames: {pcen.shape}")
+                support_idx_counter += 1
 
             if end_ind - str_ind > seg_len:
                 shift = 0

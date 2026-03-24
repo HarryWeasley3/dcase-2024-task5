@@ -1,0 +1,14 @@
+{
+  "baseline": {
+    "clip_norm_mean": 36.23776626586914,
+    "seq_norm_mean": 35.849422454833984
+  },
+  "duration_aware": {
+    "clip_norm_mean": 31.783464431762695,
+    "seq_norm_mean": 31.662879943847656
+  },
+  "pushpull": {
+    "clip_norm_mean": 3843.751220703125,
+    "seq_norm_mean": 2202.962890625
+  }
+}

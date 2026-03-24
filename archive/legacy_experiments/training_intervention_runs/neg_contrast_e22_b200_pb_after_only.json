@@ -1,0 +1,152 @@
+{
+  "pb_files": [
+    "BUK1_20181011_001004.wav",
+    "BUK1_20181013_023504.wav",
+    "BUK4_20161011_000804.wav",
+    "BUK4_20171022_004304a.wav",
+    "BUK5_20161101_002104a.wav",
+    "BUK5_20180921_015906a.wav"
+  ],
+  "pb_best_processed": {
+    "precision": 0.2916666666666667,
+    "recall": 0.028,
+    "f-measure": 0.051094890510948905
+  },
+  "pb_no_post": {
+    "precision": 0.2916666666666667,
+    "recall": 0.028,
+    "f-measure": 0.051094890510948905
+  },
+  "dead_quartet": {
+    "BUK1_20181011_001004.wav": {
+      "best_processed": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "fmeasure": 0.0
+      },
+      "no_post": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "fmeasure": 0.0
+      },
+      "primary_pred_count": 0,
+      "primary_zero_pred": true
+    },
+    "BUK1_20181013_023504.wav": {
+      "best_processed": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "fmeasure": 0.0
+      },
+      "no_post": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "fmeasure": 0.0
+      },
+      "primary_pred_count": 0,
+      "primary_zero_pred": true
+    },
+    "BUK4_20161011_000804.wav": {
+      "best_processed": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "fmeasure": 0.0
+      },
+      "no_post": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "fmeasure": 0.0
+      },
+      "primary_pred_count": 0,
+      "primary_zero_pred": true
+    },
+    "BUK5_20161101_002104a.wav": {
+      "best_processed": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "fmeasure": 0.0
+      },
+      "no_post": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "fmeasure": 0.0
+      },
+      "primary_pred_count": 0,
+      "primary_zero_pred": true
+    }
+  },
+  "per_audio_best_processed": {
+    "BUK1_20181011_001004.wav": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fmeasure": 0.0
+    },
+    "BUK1_20181013_023504.wav": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fmeasure": 0.0
+    },
+    "BUK4_20161011_000804.wav": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fmeasure": 0.0
+    },
+    "BUK4_20171022_004304a.wav": {
+      "TP": 6,
+      "FP": 14,
+      "FN": 11,
+      "precision": 0.3,
+      "recall": 0.35294117647058826,
+      "fmeasure": 0.32432432432432434
+    },
+    "BUK5_20161101_002104a.wav": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fmeasure": 0.0
+    },
+    "BUK5_20180921_015906a.wav": {
+      "TP": 1,
+      "FP": 3,
+      "FN": 22,
+      "precision": 0.25,
+      "recall": 0.043478260869565216,
+      "fmeasure": 0.07407407407407407
+    }
+  }
+}

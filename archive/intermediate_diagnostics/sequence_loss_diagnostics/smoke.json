@@ -1,0 +1,1144 @@
+{
+  "sequence_event_config": {
+    "context_sec": 2.0,
+    "margin": 0.2,
+    "loss_weight": 0.1,
+    "batches": 2
+  },
+  "gradient_and_update_audit": {
+    "loss_scale": {
+      "base_loss": {
+        "count": 2,
+        "min": 0.3785734474658966,
+        "p05": 0.38434405624866486,
+        "mean": 0.4362795352935791,
+        "p50": 0.4362795352935791,
+        "p95": 0.48821501433849335,
+        "max": 0.4939856231212616
+      },
+      "seq_loss": {
+        "count": 2,
+        "min": 0.5845714211463928,
+        "p05": 1.5475321620702744,
+        "mean": 10.214178830385208,
+        "p50": 10.214178830385208,
+        "p95": 18.88082549870014,
+        "max": 19.843786239624023
+      },
+      "weighted_seq_share": {
+        "count": 2,
+        "min": 0.13375984609712027,
+        "p05": 0.16710589463473363,
+        "mean": 0.4672203314732538,
+        "p50": 0.4672203314732538,
+        "p95": 0.7673347683117739,
+        "max": 0.8006808168493873
+      },
+      "base_acc": {
+        "count": 2,
+        "min": 0.7599999904632568,
+        "p05": 0.7659999907016755,
+        "mean": 0.8199999928474426,
+        "p50": 0.8199999928474426,
+        "p95": 0.8739999949932098,
+        "max": 0.8799999952316284
+      },
+      "seq_gap_mean": {
+        "count": 2,
+        "min": -18.43231201171875,
+        "p05": -17.527062331928928,
+        "mean": -9.379815213820514,
+        "p50": -9.379815213820514,
+        "p95": -1.2325680957121015,
+        "max": -0.3273184159222771
+      }
+    },
+    "gradient_norms": {
+      "base_only": {
+        "backbone.encoder.layers.0": {
+          "count": 2,
+          "min": 0.07034203783126673,
+          "p05": 0.07454503035475799,
+          "mean": 0.11237196306617928,
+          "p50": 0.11237196306617928,
+          "p95": 0.15019889577760057,
+          "max": 0.15440188830109183
+        },
+        "backbone.encoder.layers.10": {
+          "count": 2,
+          "min": 2.833936408252936,
+          "p05": 3.1194690703287375,
+          "mean": 5.689263029010952,
+          "p50": 5.689263029010952,
+          "p95": 8.259056987693167,
+          "max": 8.54458964976897
+        },
+        "backbone.encoder.layers.11": {
+          "count": 2,
+          "min": 2.3794419301388703,
+          "p05": 2.634386601108809,
+          "mean": 4.928888639838258,
+          "p50": 4.928888639838258,
+          "p95": 7.223390678567705,
+          "max": 7.478335349537645
+        },
+        "backbone.layer_norm": {
+          "count": 2,
+          "min": 0.003567984117346998,
+          "p05": 0.0038509692168539086,
+          "mean": 0.006397835112416102,
+          "p50": 0.006397835112416102,
+          "p95": 0.008944701007978294,
+          "max": 0.009227686107485205
+        },
+        "net.proj": {
+          "count": 2,
+          "min": 0.08929049104447292,
+          "p05": 0.09734061022649343,
+          "mean": 0.16979168286467794,
+          "p50": 0.16979168286467794,
+          "p95": 0.24224275550286242,
+          "max": 0.2502928746848829
+        }
+      },
+      "weighted_sequence_only": {
+        "backbone.encoder.layers.0": {
+          "count": 2,
+          "min": 0.014364405023134429,
+          "p05": 0.014684263571586685,
+          "mean": 0.017562990507656993,
+          "p50": 0.017562990507656993,
+          "p95": 0.0204417174437273,
+          "max": 0.020761575992179555
+        },
+        "backbone.encoder.layers.10": {
+          "count": 2,
+          "min": 0.9373259239225299,
+          "p05": 0.9469206502117673,
+          "mean": 1.0332731868149039,
+          "p50": 1.0332731868149039,
+          "p95": 1.1196257234180405,
+          "max": 1.129220449707278
+        },
+        "backbone.encoder.layers.11": {
+          "count": 2,
+          "min": 1.5243232904156887,
+          "p05": 1.5467029418754505,
+          "mean": 1.7481198050133075,
+          "p50": 1.7481198050133075,
+          "p95": 1.9495366681511643,
+          "max": 1.9719163196109262
+        },
+        "backbone.layer_norm": {
+          "count": 2,
+          "min": 0.0004640751365446318,
+          "p05": 0.0004703863408428324,
+          "mean": 0.0005271871795266378,
+          "p50": 0.0005271871795266378,
+          "p95": 0.0005839880182104434,
+          "max": 0.000590299222508644
+        },
+        "net.proj": {
+          "count": 2,
+          "min": 0.05494481670454905,
+          "p05": 0.05571091014568405,
+          "mean": 0.06260575111589906,
+          "p50": 0.06260575111589906,
+          "p95": 0.06950059208611407,
+          "max": 0.07026668552724907
+        }
+      },
+      "total_loss": {
+        "backbone.encoder.layers.0": {
+          "count": 2,
+          "min": 0.07124536298419623,
+          "p05": 0.07461044928497382,
+          "mean": 0.10489622599197214,
+          "p50": 0.10489622599197214,
+          "p95": 0.13518200269897046,
+          "max": 0.13854708899974805
+        },
+        "backbone.encoder.layers.10": {
+          "count": 2,
+          "min": 3.0265569384731386,
+          "p05": 3.254073250214331,
+          "mean": 5.3017200558850615,
+          "p50": 5.3017200558850615,
+          "p95": 7.349366861555793,
+          "max": 7.576883173296985
+        },
+        "backbone.encoder.layers.11": {
+          "count": 2,
+          "min": 2.878263305507783,
+          "p05": 3.067349341505013,
+          "mean": 4.769123665480082,
+          "p50": 4.769123665480082,
+          "p95": 6.470897989455152,
+          "max": 6.659984025452382
+        },
+        "backbone.layer_norm": {
+          "count": 2,
+          "min": 0.0034869823356754154,
+          "p05": 0.0036761676795021366,
+          "mean": 0.005378835773942626,
+          "p50": 0.005378835773942626,
+          "p95": 0.0070815038683831166,
+          "max": 0.007270689212209838
+        },
+        "net.proj": {
+          "count": 2,
+          "min": 0.108106822321554,
+          "p05": 0.11484452946486583,
+          "mean": 0.17548389375467227,
+          "p50": 0.17548389375467227,
+          "p95": 0.2361232580444787,
+          "max": 0.24286096518779055
+        }
+      }
+    },
+    "sequence_loss_participating_parameters": [
+      "net.backbone.encoder.layer_norm.bias",
+      "net.backbone.encoder.layer_norm.weight",
+      "net.backbone.encoder.layers.0.self_attn.relative_attention_bias.weight",
+      "net.backbone.encoder.layers.10.fc1.bias",
+      "net.backbone.encoder.layers.10.fc1.weight",
+      "net.backbone.encoder.layers.10.fc2.bias",
+      "net.backbone.encoder.layers.10.fc2.weight",
+      "net.backbone.encoder.layers.10.final_layer_norm.bias",
+      "net.backbone.encoder.layers.10.final_layer_norm.weight",
+      "net.backbone.encoder.layers.10.self_attn.grep_a",
+      "net.backbone.encoder.layers.10.self_attn.grep_linear.bias",
+      "net.backbone.encoder.layers.10.self_attn.grep_linear.weight",
+      "net.backbone.encoder.layers.10.self_attn.k_proj.bias",
+      "net.backbone.encoder.layers.10.self_attn.k_proj.weight",
+      "net.backbone.encoder.layers.10.self_attn.out_proj.bias",
+      "net.backbone.encoder.layers.10.self_attn.out_proj.weight",
+      "net.backbone.encoder.layers.10.self_attn.q_proj.bias",
+      "net.backbone.encoder.layers.10.self_attn.q_proj.weight",
+      "net.backbone.encoder.layers.10.self_attn.v_proj.bias",
+      "net.backbone.encoder.layers.10.self_attn.v_proj.weight",
+      "net.backbone.encoder.layers.10.self_attn_layer_norm.bias",
+      "net.backbone.encoder.layers.10.self_attn_layer_norm.weight",
+      "net.backbone.encoder.layers.11.fc1.bias",
+      "net.backbone.encoder.layers.11.fc1.weight",
+      "net.backbone.encoder.layers.11.fc2.bias",
+      "net.backbone.encoder.layers.11.fc2.weight",
+      "net.backbone.encoder.layers.11.final_layer_norm.bias",
+      "net.backbone.encoder.layers.11.final_layer_norm.weight",
+      "net.backbone.encoder.layers.11.self_attn.grep_a",
+      "net.backbone.encoder.layers.11.self_attn.grep_linear.bias",
+      "net.backbone.encoder.layers.11.self_attn.grep_linear.weight",
+      "net.backbone.encoder.layers.11.self_attn.k_proj.bias",
+      "net.backbone.encoder.layers.11.self_attn.k_proj.weight",
+      "net.backbone.encoder.layers.11.self_attn.out_proj.bias",
+      "net.backbone.encoder.layers.11.self_attn.out_proj.weight",
+      "net.backbone.encoder.layers.11.self_attn.q_proj.bias",
+      "net.backbone.encoder.layers.11.self_attn.q_proj.weight",
+      "net.backbone.encoder.layers.11.self_attn.v_proj.bias",
+      "net.backbone.encoder.layers.11.self_attn.v_proj.weight",
+      "net.backbone.encoder.layers.11.self_attn_layer_norm.bias",
+      "net.backbone.encoder.layers.11.self_attn_layer_norm.weight",
+      "net.backbone.layer_norm.bias",
+      "net.backbone.layer_norm.weight",
+      "net.proj.bias",
+      "net.proj.weight"
+    ],
+    "sequence_loss_participating_groups": [
+      "backbone.encoder.layers.0",
+      "backbone.encoder.layers.10",
+      "backbone.encoder.layers.11",
+      "backbone.layer_norm",
+      "net.proj"
+    ],
+    "parameter_update_audit": {
+      "backbone.encoder.layers.0": {
+        "param_tensor_count": 1,
+        "delta_norm": 0.016267158091068268,
+        "base_norm": 30.669395446777344,
+        "relative_update_norm": 0.0005304036109644795
+      },
+      "backbone.encoder.layers.10": {
+        "param_tensor_count": 19,
+        "delta_norm": 0.261232133009007,
+        "base_norm": 210.05522983392436,
+        "relative_update_norm": 0.001243635462994873
+      },
+      "backbone.encoder.layers.11": {
+        "param_tensor_count": 19,
+        "delta_norm": 0.26870433803890953,
+        "base_norm": 205.4214028670724,
+        "relative_update_norm": 0.0013080639811071065
+      },
+      "backbone.layer_norm": {
+        "param_tensor_count": 4,
+        "delta_norm": 0.00037527020226021127,
+        "base_norm": 9.720151687307341,
+        "relative_update_norm": 3.860744300423237e-05
+      },
+      "net.proj": {
+        "param_tensor_count": 2,
+        "delta_norm": 2.5077296949128933,
+        "base_norm": 116.61192227008102,
+        "relative_update_norm": 0.021504916873806637
+      }
+    },
+    "training_mask_supervision": {
+      "seq_token_count": {
+        "count": 100,
+        "min": 12.0,
+        "p05": 12.0,
+        "mean": 12.0,
+        "p50": 12.0,
+        "p95": 12.0,
+        "max": 12.0
+      },
+      "event_token_mass": {
+        "count": 100,
+        "min": 0.0,
+        "p05": 0.0,
+        "mean": 4.516667098999023,
+        "p50": 2.0,
+        "p95": 12.0,
+        "max": 12.0
+      },
+      "background_token_mass": {
+        "count": 100,
+        "min": 0.0,
+        "p05": 0.0,
+        "mean": 7.483332901000977,
+        "p50": 10.0,
+        "p95": 12.0,
+        "max": 12.0
+      },
+      "event_token_hard_count": {
+        "count": 100,
+        "min": 0.0,
+        "p05": 0.0,
+        "mean": 4.54,
+        "p50": 2.0,
+        "p95": 12.0,
+        "max": 12.0
+      },
+      "background_token_hard_count": {
+        "count": 100,
+        "min": 0.0,
+        "p05": 0.0,
+        "mean": 7.46,
+        "p50": 10.0,
+        "p95": 12.0,
+        "max": 12.0
+      },
+      "ambiguous_token_ratio": {
+        "count": 100,
+        "min": 0.0,
+        "p05": 0.0,
+        "mean": 0.00833333358168602,
+        "p50": 0.0,
+        "p95": 0.0833333358168602,
+        "max": 0.1666666716337204
+      },
+      "ambiguous_token_count": {
+        "count": 100,
+        "min": 0.0,
+        "p05": 0.0,
+        "mean": 0.1,
+        "p50": 0.0,
+        "p95": 1.0,
+        "max": 2.0
+      }
+    }
+  },
+  "target_file_mask_quality": {
+    "per_file": {
+      "BUK1_20181011_001004.wav": {
+        "event_duration_sec": {
+          "count": 31,
+          "min": 0.11,
+          "p05": 0.12,
+          "mean": 0.19322580645161294,
+          "p50": 0.18,
+          "p95": 0.315,
+          "max": 0.41
+        },
+        "seq_token_count": {
+          "count": 31,
+          "min": 12.0,
+          "p05": 12.0,
+          "mean": 12.0,
+          "p50": 12.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "event_token_mass": {
+          "count": 31,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 1.1182804722939768,
+          "p50": 2.0,
+          "p95": 2.0,
+          "max": 2.0
+        },
+        "background_token_mass": {
+          "count": 31,
+          "min": 10.0,
+          "p05": 10.0,
+          "mean": 10.881719527706023,
+          "p50": 10.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "event_token_hard_count": {
+          "count": 31,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 1.064516129032258,
+          "p50": 2.0,
+          "p95": 2.0,
+          "max": 2.0
+        },
+        "background_token_hard_count": {
+          "count": 31,
+          "min": 10.0,
+          "p05": 10.0,
+          "mean": 10.935483870967742,
+          "p50": 10.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "ambiguous_token_ratio": {
+          "count": 31,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.026881721231245225,
+          "p50": 0.0,
+          "p95": 0.1250000037252903,
+          "max": 0.1666666716337204
+        },
+        "ambiguous_token_count": {
+          "count": 31,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.3225806451612903,
+          "p50": 0.0,
+          "p95": 1.5,
+          "max": 2.0
+        }
+      },
+      "BUK1_20181013_023504.wav": {
+        "event_duration_sec": {
+          "count": 24,
+          "min": 0.02,
+          "p05": 0.03,
+          "mean": 0.04958333333333333,
+          "p50": 0.04,
+          "p95": 0.08849999999999998,
+          "max": 0.21
+        },
+        "seq_token_count": {
+          "count": 24,
+          "min": 12.0,
+          "p05": 12.0,
+          "mean": 12.0,
+          "p50": 12.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "event_token_mass": {
+          "count": 24,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.08333333333333333,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 2.0
+        },
+        "background_token_mass": {
+          "count": 24,
+          "min": 10.0,
+          "p05": 12.0,
+          "mean": 11.916666666666666,
+          "p50": 12.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "event_token_hard_count": {
+          "count": 24,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.08333333333333333,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 2.0
+        },
+        "background_token_hard_count": {
+          "count": 24,
+          "min": 10.0,
+          "p05": 12.0,
+          "mean": 11.916666666666666,
+          "p50": 12.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "ambiguous_token_ratio": {
+          "count": 24,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "ambiguous_token_count": {
+          "count": 24,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        }
+      },
+      "BUK4_20161011_000804.wav": {
+        "event_duration_sec": {
+          "count": 47,
+          "min": 0.02,
+          "p05": 0.02,
+          "mean": 0.03191489361702128,
+          "p50": 0.03,
+          "p95": 0.06,
+          "max": 0.1
+        },
+        "seq_token_count": {
+          "count": 47,
+          "min": 12.0,
+          "p05": 12.0,
+          "mean": 12.0,
+          "p50": 12.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "event_token_mass": {
+          "count": 47,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "background_token_mass": {
+          "count": 47,
+          "min": 12.0,
+          "p05": 12.0,
+          "mean": 12.0,
+          "p50": 12.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "event_token_hard_count": {
+          "count": 47,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "background_token_hard_count": {
+          "count": 47,
+          "min": 12.0,
+          "p05": 12.0,
+          "mean": 12.0,
+          "p50": 12.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "ambiguous_token_ratio": {
+          "count": 47,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "ambiguous_token_count": {
+          "count": 47,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        }
+      },
+      "BUK5_20161101_002104a.wav": {
+        "event_duration_sec": {
+          "count": 88,
+          "min": 0.03,
+          "p05": 0.1,
+          "mean": 0.1890909090909091,
+          "p50": 0.18,
+          "p95": 0.29,
+          "max": 0.43
+        },
+        "seq_token_count": {
+          "count": 88,
+          "min": 12.0,
+          "p05": 12.0,
+          "mean": 12.0,
+          "p50": 12.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "event_token_mass": {
+          "count": 88,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 1.2462126991965554,
+          "p50": 2.0,
+          "p95": 2.0,
+          "max": 2.0
+        },
+        "background_token_mass": {
+          "count": 88,
+          "min": 10.0,
+          "p05": 10.0,
+          "mean": 10.753787300803445,
+          "p50": 10.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "event_token_hard_count": {
+          "count": 88,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 1.1818181818181819,
+          "p50": 2.0,
+          "p95": 2.0,
+          "max": 2.0
+        },
+        "background_token_hard_count": {
+          "count": 88,
+          "min": 10.0,
+          "p05": 10.0,
+          "mean": 10.818181818181818,
+          "p50": 10.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "ambiguous_token_ratio": {
+          "count": 88,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.03219697065651417,
+          "p50": 0.0,
+          "p95": 0.1666666716337204,
+          "max": 0.1666666716337204
+        },
+        "ambiguous_token_count": {
+          "count": 88,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.38636363636363635,
+          "p50": 0.0,
+          "p95": 2.0,
+          "max": 2.0
+        }
+      },
+      "BUK4_20171022_004304a.wav": {
+        "event_duration_sec": {
+          "count": 17,
+          "min": 0.12,
+          "p05": 0.144,
+          "mean": 0.20764705882352943,
+          "p50": 0.18,
+          "p95": 0.37799999999999995,
+          "max": 0.41
+        },
+        "seq_token_count": {
+          "count": 17,
+          "min": 12.0,
+          "p05": 12.0,
+          "mean": 12.0,
+          "p50": 12.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "event_token_mass": {
+          "count": 17,
+          "min": 0.0,
+          "p05": 0.13333740234375002,
+          "mean": 1.5294117647058822,
+          "p50": 2.0,
+          "p95": 2.0,
+          "max": 2.0
+        },
+        "background_token_mass": {
+          "count": 17,
+          "min": 10.0,
+          "p05": 10.0,
+          "mean": 10.470588235294118,
+          "p50": 10.0,
+          "p95": 11.86666259765625,
+          "max": 12.0
+        },
+        "event_token_hard_count": {
+          "count": 17,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 1.4705882352941178,
+          "p50": 2.0,
+          "p95": 2.0,
+          "max": 2.0
+        },
+        "background_token_hard_count": {
+          "count": 17,
+          "min": 10.0,
+          "p05": 10.0,
+          "mean": 10.529411764705882,
+          "p50": 10.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "ambiguous_token_ratio": {
+          "count": 17,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.029411765582421246,
+          "p50": 0.0,
+          "p95": 0.10000000298023218,
+          "max": 0.1666666716337204
+        },
+        "ambiguous_token_count": {
+          "count": 17,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.35294117647058826,
+          "p50": 0.0,
+          "p95": 1.1999999999999993,
+          "max": 2.0
+        }
+      },
+      "BUK5_20180921_015906a.wav": {
+        "event_duration_sec": {
+          "count": 23,
+          "min": 0.03,
+          "p05": 0.03,
+          "mean": 0.08260869565217392,
+          "p50": 0.05,
+          "p95": 0.19899999999999998,
+          "max": 0.3
+        },
+        "seq_token_count": {
+          "count": 23,
+          "min": 12.0,
+          "p05": 12.0,
+          "mean": 12.0,
+          "p50": 12.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "event_token_mass": {
+          "count": 23,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.36231861943783966,
+          "p50": 0.0,
+          "p95": 2.0,
+          "max": 2.0
+        },
+        "background_token_mass": {
+          "count": 23,
+          "min": 10.0,
+          "p05": 10.0,
+          "mean": 11.63768138056216,
+          "p50": 12.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "event_token_hard_count": {
+          "count": 23,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.34782608695652173,
+          "p50": 0.0,
+          "p95": 2.0,
+          "max": 2.0
+        },
+        "background_token_hard_count": {
+          "count": 23,
+          "min": 10.0,
+          "p05": 10.0,
+          "mean": 11.652173913043478,
+          "p50": 12.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "ambiguous_token_ratio": {
+          "count": 23,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.0072463770275530606,
+          "p50": 0.0,
+          "p95": 0.07500000223517406,
+          "max": 0.0833333358168602
+        },
+        "ambiguous_token_count": {
+          "count": 23,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.08695652173913043,
+          "p50": 0.0,
+          "p95": 0.8999999999999986,
+          "max": 1.0
+        }
+      },
+      "ME1.wav": {
+        "event_duration_sec": {
+          "count": 11,
+          "min": 0.16,
+          "p05": 0.18,
+          "mean": 0.25,
+          "p50": 0.26,
+          "p95": 0.3,
+          "max": 0.3
+        },
+        "seq_token_count": {
+          "count": 11,
+          "min": 12.0,
+          "p05": 12.0,
+          "mean": 12.0,
+          "p50": 12.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "event_token_mass": {
+          "count": 11,
+          "min": 0.33333587646484375,
+          "p05": 1.1666679382324219,
+          "mean": 1.848485079678622,
+          "p50": 2.0,
+          "p95": 2.0,
+          "max": 2.0
+        },
+        "background_token_mass": {
+          "count": 11,
+          "min": 10.0,
+          "p05": 10.0,
+          "mean": 10.151514920321377,
+          "p50": 10.0,
+          "p95": 10.833332061767578,
+          "max": 11.666664123535156
+        },
+        "event_token_hard_count": {
+          "count": 11,
+          "min": 0.0,
+          "p05": 1.0,
+          "mean": 1.8181818181818181,
+          "p50": 2.0,
+          "p95": 2.0,
+          "max": 2.0
+        },
+        "background_token_hard_count": {
+          "count": 11,
+          "min": 10.0,
+          "p05": 10.0,
+          "mean": 10.181818181818182,
+          "p50": 10.0,
+          "p95": 11.0,
+          "max": 12.0
+        },
+        "ambiguous_token_ratio": {
+          "count": 11,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.01515151560306549,
+          "p50": 0.0,
+          "p95": 0.0833333358168602,
+          "max": 0.1666666716337204
+        },
+        "ambiguous_token_count": {
+          "count": 11,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.18181818181818182,
+          "p50": 0.0,
+          "p95": 1.0,
+          "max": 2.0
+        }
+      },
+      "file_423_487.wav": {
+        "event_duration_sec": {
+          "count": 57,
+          "min": 1.48,
+          "p05": 4.5840000000000005,
+          "mean": 10.009649122807017,
+          "p50": 9.71,
+          "p95": 17.990000000000002,
+          "max": 19.87
+        },
+        "seq_token_count": {
+          "count": 57,
+          "min": 12.0,
+          "p05": 12.0,
+          "mean": 12.0,
+          "p50": 12.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "event_token_mass": {
+          "count": 57,
+          "min": 8.0,
+          "p05": 12.0,
+          "mean": 11.929824561403509,
+          "p50": 12.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "background_token_mass": {
+          "count": 57,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.07017543859649122,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 4.0
+        },
+        "event_token_hard_count": {
+          "count": 57,
+          "min": 8.0,
+          "p05": 12.0,
+          "mean": 11.929824561403509,
+          "p50": 12.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "background_token_hard_count": {
+          "count": 57,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.07017543859649122,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 4.0
+        },
+        "ambiguous_token_ratio": {
+          "count": 57,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "ambiguous_token_count": {
+          "count": 57,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        }
+      }
+    },
+    "group_summary": {
+      "dead_quartet": {
+        "seq_token_count": {
+          "count": 4,
+          "min": 12.0,
+          "p05": 12.0,
+          "mean": 12.0,
+          "p50": 12.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "event_token_mass": {
+          "count": 4,
+          "min": 0.0,
+          "p05": 0.0125,
+          "mean": 0.6119566262059664,
+          "p50": 0.600806902813655,
+          "p95": 1.2270228651611685,
+          "max": 1.2462126991965554
+        },
+        "background_token_mass": {
+          "count": 4,
+          "min": 10.753787300803445,
+          "p05": 10.772977134838833,
+          "mean": 11.388043373794034,
+          "p50": 11.399193097186345,
+          "p95": 11.9875,
+          "max": 12.0
+        },
+        "event_token_hard_count": {
+          "count": 4,
+          "min": 0.0,
+          "p05": 0.0125,
+          "mean": 0.5824169110459433,
+          "p50": 0.5739247311827957,
+          "p95": 1.1642228739002933,
+          "max": 1.1818181818181819
+        },
+        "background_token_hard_count": {
+          "count": 4,
+          "min": 10.818181818181818,
+          "p05": 10.835777126099707,
+          "mean": 11.417583088954057,
+          "p50": 11.426075268817204,
+          "p95": 11.9875,
+          "max": 12.0
+        },
+        "ambiguous_token_ratio": {
+          "count": 4,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.014769672971939849,
+          "p50": 0.013440860615622613,
+          "p95": 0.031399683242723825,
+          "max": 0.03219697065651417
+        },
+        "ambiguous_token_count": {
+          "count": 4,
+          "min": 0.0,
+          "p05": 0.0,
+          "mean": 0.17723607038123168,
+          "p50": 0.16129032258064516,
+          "p95": 0.37679618768328443,
+          "max": 0.38636363636363635
+        }
+      },
+      "positive_controls": {
+        "seq_token_count": {
+          "count": 2,
+          "min": 12.0,
+          "p05": 12.0,
+          "mean": 12.0,
+          "p50": 12.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "event_token_mass": {
+          "count": 2,
+          "min": 0.36231861943783966,
+          "p05": 0.42067327670124177,
+          "mean": 0.9458651920718609,
+          "p50": 0.9458651920718609,
+          "p95": 1.47105710744248,
+          "max": 1.5294117647058822
+        },
+        "background_token_mass": {
+          "count": 2,
+          "min": 10.470588235294118,
+          "p05": 10.52894289255752,
+          "mean": 11.05413480792814,
+          "p50": 11.05413480792814,
+          "p95": 11.579326723298758,
+          "max": 11.63768138056216
+        },
+        "event_token_hard_count": {
+          "count": 2,
+          "min": 0.34782608695652173,
+          "p05": 0.40396419437340153,
+          "mean": 0.9092071611253197,
+          "p50": 0.9092071611253197,
+          "p95": 1.414450127877238,
+          "max": 1.4705882352941178
+        },
+        "background_token_hard_count": {
+          "count": 2,
+          "min": 10.529411764705882,
+          "p05": 10.585549872122762,
+          "mean": 11.09079283887468,
+          "p50": 11.09079283887468,
+          "p95": 11.596035805626599,
+          "max": 11.652173913043478
+        },
+        "ambiguous_token_ratio": {
+          "count": 2,
+          "min": 0.0072463770275530606,
+          "p05": 0.00835464645529647,
+          "mean": 0.018329071304987152,
+          "p50": 0.018329071304987152,
+          "p95": 0.028303496154677837,
+          "max": 0.029411765582421246
+        },
+        "ambiguous_token_count": {
+          "count": 2,
+          "min": 0.08695652173913043,
+          "p05": 0.10025575447570333,
+          "mean": 0.21994884910485935,
+          "p50": 0.21994884910485935,
+          "p95": 0.33964194373401535,
+          "max": 0.35294117647058826
+        }
+      },
+      "regression_controls": {
+        "seq_token_count": {
+          "count": 2,
+          "min": 12.0,
+          "p05": 12.0,
+          "mean": 12.0,
+          "p50": 12.0,
+          "p95": 12.0,
+          "max": 12.0
+        },
+        "event_token_mass": {
+          "count": 2,
+          "min": 1.848485079678622,
+          "p05": 2.3525520537648665,
+          "mean": 6.889154820541066,
+          "p50": 6.889154820541066,
+          "p95": 11.425757587317264,
+          "max": 11.929824561403509
+        },
+        "background_token_mass": {
+          "count": 2,
+          "min": 0.07017543859649122,
+          "p05": 0.5742424126827356,
+          "mean": 5.110845179458934,
+          "p50": 5.110845179458934,
+          "p95": 9.647447946235133,
+          "max": 10.151514920321377
+        },
+        "event_token_hard_count": {
+          "count": 2,
+          "min": 1.8181818181818181,
+          "p05": 2.3237639553429026,
+          "mean": 6.8740031897926634,
+          "p50": 6.8740031897926634,
+          "p95": 11.424242424242424,
+          "max": 11.929824561403509
+        },
+        "background_token_hard_count": {
+          "count": 2,
+          "min": 0.07017543859649122,
+          "p05": 0.5757575757575758,
+          "mean": 5.1259968102073366,
+          "p50": 5.1259968102073366,
+          "p95": 9.676236044657097,
+          "max": 10.181818181818182
+        },
+        "ambiguous_token_ratio": {
+          "count": 2,
+          "min": 0.0,
+          "p05": 0.0007575757801532746,
+          "mean": 0.007575757801532745,
+          "p50": 0.007575757801532745,
+          "p95": 0.014393939822912215,
+          "max": 0.01515151560306549
+        },
+        "ambiguous_token_count": {
+          "count": 2,
+          "min": 0.0,
+          "p05": 0.009090909090909092,
+          "mean": 0.09090909090909091,
+          "p50": 0.09090909090909091,
+          "p95": 0.17272727272727273,
+          "max": 0.18181818181818182
+        }
+      }
+    }
+  }
+}

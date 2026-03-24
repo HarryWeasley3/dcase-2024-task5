@@ -1,0 +1,75 @@
+{
+  "dead_quartet_duration_aware_failure": {
+    "BUK1_20181011_001004.wav": {
+      "gt_d_pos_mean_before": 0.6573285918256536,
+      "gt_d_pos_mean_after": 0.56723822023145,
+      "bg_d_pos_mean_before": 0.5260760668371491,
+      "bg_d_pos_mean_after": 0.4603094905732481,
+      "gt_d_neg_mean_before": 0.6142046675827373,
+      "gt_d_neg_mean_after": 0.5278262871118328,
+      "bg_d_neg_mean_before": 0.29110538314429224,
+      "bg_d_neg_mean_after": 0.2560515383688655,
+      "margin_gap_before": 0.19184674322605133,
+      "margin_gap_after": 0.1648460328578949,
+      "margin_p95_gap_before": 0.3659524768590927,
+      "margin_p95_gap_after": 0.2975729361176491,
+      "token_margin_auc_before": 0.7092326669637463,
+      "token_margin_auc_after": 0.7103127662393223
+    },
+    "BUK1_20181013_023504.wav": {
+      "gt_d_pos_mean_before": 0.4923725936604642,
+      "gt_d_pos_mean_after": 0.4207179756171402,
+      "bg_d_pos_mean_before": 0.34828140895461096,
+      "bg_d_pos_mean_after": 0.3035932559351286,
+      "gt_d_neg_mean_before": 0.4631916493519969,
+      "gt_d_neg_mean_after": 0.3955068377585247,
+      "bg_d_neg_mean_before": 0.2556146027148285,
+      "bg_d_neg_mean_after": 0.22066605146851767,
+      "margin_gap_before": 0.06348586082458496,
+      "margin_gap_after": 0.057716064155101776,
+      "margin_p95_gap_before": 0.17173688411712656,
+      "margin_p95_gap_after": 0.14959984272718435,
+      "token_margin_auc_before": 0.6304064614304384,
+      "token_margin_auc_after": 0.6381498310984296
+    },
+    "BUK4_20161011_000804.wav": {
+      "gt_d_pos_mean_before": 0.51044495676245,
+      "gt_d_pos_mean_after": 0.4511466820750918,
+      "bg_d_pos_mean_before": 0.4835331481096835,
+      "bg_d_pos_mean_after": 0.4298878133147908,
+      "gt_d_neg_mean_before": 0.4398148515820503,
+      "gt_d_neg_mean_after": 0.38210536237273895,
+      "bg_d_neg_mean_before": 0.38680717995708525,
+      "bg_d_neg_mean_after": 0.3386059810830243,
+      "margin_gap_before": 0.026095867156982422,
+      "margin_gap_after": 0.02224051207304001,
+      "margin_p95_gap_before": 0.05722871720790862,
+      "margin_p95_gap_after": 0.04342960193753226,
+      "token_margin_auc_before": 0.5496448625391964,
+      "token_margin_auc_after": 0.544177955785919
+    },
+    "BUK5_20161101_002104a.wav": {
+      "gt_d_pos_mean_before": 0.8801547992293552,
+      "gt_d_pos_mean_after": 0.7867678471149937,
+      "bg_d_pos_mean_before": 0.7914089300106705,
+      "bg_d_pos_mean_after": 0.6968308977271811,
+      "gt_d_neg_mean_before": 0.8140274432077202,
+      "gt_d_neg_mean_after": 0.7258535204555399,
+      "bg_d_neg_mean_before": 0.5531694374784206,
+      "bg_d_neg_mean_after": 0.4960250656460436,
+      "margin_gap_before": 0.17211216688156128,
+      "margin_gap_after": 0.13989150524139404,
+      "margin_p95_gap_before": 0.3333152174949646,
+      "margin_p95_gap_after": 0.2570097908377649,
+      "token_margin_auc_before": 0.6923456647712622,
+      "token_margin_auc_after": 0.6857151419743872
+    }
+  },
+  "group_token_mass": {
+    "dead_quartet": {
+      "event_token_mass_mean": 2.871902798144007,
+      "background_token_mass_mean": 9.128097252996781,
+      "bg_to_pos_mass_ratio": 3.1784144153123486
+    }
+  }
+}

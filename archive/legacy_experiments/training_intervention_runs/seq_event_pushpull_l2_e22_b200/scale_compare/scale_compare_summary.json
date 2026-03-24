@@ -1,0 +1,51 @@
+{
+  "parameter_norms": {
+    "baseline": {
+      "net_proj_param_norm": 116.61455949127422,
+      "encoder_last_block_param_norm": 207.7035080509886,
+      "encoder_second_last_block_param_norm": 212.28784152281995,
+      "encoder_layer_norm_param_norm": 7.765641640351732
+    },
+    "stabilized": {
+      "net_proj_param_norm": 116.67990073665703,
+      "encoder_last_block_param_norm": 207.70365786648242,
+      "encoder_second_last_block_param_norm": 212.2881476576015,
+      "encoder_layer_norm_param_norm": 7.765647381571824
+    }
+  },
+  "groups": {
+    "dead_quartet": {
+      "delta_token_margin_auc_raw_mean": 2.742205272410203e-05,
+      "delta_frame_margin_auc_raw_mean": 0.0026330657430137794,
+      "delta_d_pos_gap_mean": 0.010487690567970276,
+      "delta_margin_gap_mean": -0.013699691742658615,
+      "delta_margin_p95_gap_mean": -0.036136790737509764,
+      "delta_token_margin_auc_l2_mean": -0.0026868606001262674,
+      "clip_post_norm_ratio_mean": 0.8744394186773354,
+      "pos_proto_norm_ratio_mean": 0.8741568361351776,
+      "neg_proto_norm_ratio_mean": 0.8744299913012612
+    },
+    "positive_controls": {
+      "delta_token_margin_auc_raw_mean": 0.006424044339589319,
+      "delta_frame_margin_auc_raw_mean": 0.006094444056367221,
+      "delta_d_pos_gap_mean": -0.05774170160293579,
+      "delta_margin_gap_mean": -0.24217639863491058,
+      "delta_margin_p95_gap_mean": -0.49355605244636547,
+      "delta_token_margin_auc_l2_mean": 0.001816706358703235,
+      "clip_post_norm_ratio_mean": 0.877060700621108,
+      "pos_proto_norm_ratio_mean": 0.8756700962815973,
+      "neg_proto_norm_ratio_mean": 0.8770899704862646
+    },
+    "regression_controls": {
+      "delta_token_margin_auc_raw_mean": -0.0030731083239033397,
+      "delta_frame_margin_auc_raw_mean": 0.0008730484734921218,
+      "delta_d_pos_gap_mean": -0.5813301801681519,
+      "delta_margin_gap_mean": -0.5888168811798096,
+      "delta_margin_p95_gap_mean": -0.5223931550979724,
+      "delta_token_margin_auc_l2_mean": -0.0030707444486908764,
+      "clip_post_norm_ratio_mean": 0.8762569964266255,
+      "pos_proto_norm_ratio_mean": 0.8764003584890405,
+      "neg_proto_norm_ratio_mean": 0.8762821822993716
+    }
+  }
+}
