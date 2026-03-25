@@ -2,6 +2,7 @@
 
 defaults:
   - train
+  - encoder/primary: beats
   - override model: frozen_fewshot_backbone
   - override eval_param: frozen_baseline
   - _self_
@@ -34,12 +35,6 @@ frozen_locked:
 # Variable knobs: only these are intended to change across representation studies.
 frozen_variable:
   encoder:
-    primary:
-      _target_: src.models.components.ssl_encoder.SSLEncoder
-      embedding_dim: ${features.embedding_dim}
-      checkpoint_path: /home/llxxll/pyProj/dcase-t5/baselines/dcase2024_task5/ckpt/BEATs_iter3_plus_AS2M_finetuned_on_AS2M_cpt2.pt
-      unfreeze_last_n_blocks: 2
-      unfreeze_layer_norm: true
     secondary: null
   fusion:
     _target_: src.models.components.fusion.IdentityFusion

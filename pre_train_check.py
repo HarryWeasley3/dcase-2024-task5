@@ -1,28 +1,67 @@
 import json
 import os
 import random
+import sys
 from typing import List, Tuple, Optional
 
 import numpy as np
 from omegaconf import OmegaConf
 
 
+def _parse_cli_for_compose():
+    config_name = "train.yaml"
+    overrides = []
+    args = list(sys.argv[1:])
+    idx = 0
+    while idx < len(args):
+        arg = args[idx]
+        if arg == "--config-name" and idx + 1 < len(args):
+            config_name = args[idx + 1]
+            idx += 2
+            continue
+        if arg.startswith("--config-name="):
+            config_name = arg.split("=", 1)[1]
+            idx += 1
+            continue
+        overrides.append(arg)
+        idx += 1
+    return config_name, overrides
+
+
 def _compose_config():
+    config_name, overrides = _parse_cli_for_compose()
     # Compose Hydra config in the same way as train.py
     try:
         from hydra import initialize, compose  # type: ignore
         with initialize(config_path="configs", version_base=None):
-            cfg = compose(config_name="train.yaml")
+            cfg = compose(config_name=config_name, overrides=overrides)
     except TypeError:
         # Older Hydra without version_base
         from hydra import initialize, compose  # type: ignore
         with initialize(config_path="configs"):
-            cfg = compose(config_name="train.yaml")
+            cfg = compose(config_name=config_name, overrides=overrides)
     # Avoid HydraConfig interpolation issues by pinning runtime cwd
     if "original_work_dir" in cfg:
         cfg.original_work_dir = os.getcwd()
     OmegaConf.resolve(cfg)
     return OmegaConf.to_container(cfg, resolve=True)
+
+
+def _infer_primary_encoder_info(model_cfg):
+    net_cfg = model_cfg.get("net", {}) or {}
+    primary_cfg = net_cfg.get("primary_encoder")
+
+    if primary_cfg is None and "_target_" in net_cfg:
+        primary_cfg = net_cfg
+
+    primary_target = "Unknown"
+    ckpt_path = None
+    if isinstance(primary_cfg, dict):
+        primary_target = primary_cfg.get("_target_", "Unknown")
+        ckpt_path = primary_cfg.get("checkpoint_path")
+
+    pretrained = bool(ckpt_path) and os.path.exists(str(ckpt_path))
+    return primary_target, ckpt_path, pretrained
 
 
 def _get_feature_suffix(features_cfg) -> str:
@@ -150,13 +189,10 @@ def main():
 
     model_cfg = cfg.get("model", {})
     model_target = model_cfg.get("_target_", "Unknown")
-    net_cfg = model_cfg.get("net", {})
-    net_target = net_cfg.get("_target_", "Unknown")
-    ckpt_path = net_cfg.get("checkpoint_path")
-    pretrained = bool(ckpt_path) and os.path.exists(str(ckpt_path))
+    primary_target, ckpt_path, pretrained = _infer_primary_encoder_info(model_cfg)
 
     print("Model:", model_target)
-    print("Backbone:", net_target)
+    print("Primary Encoder:", primary_target)
     print("Pretrained:", "Yes" if pretrained else "No", f"(checkpoint: {ckpt_path})")
 
     features_cfg = cfg.get("features", {})

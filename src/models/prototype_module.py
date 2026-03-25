@@ -91,6 +91,7 @@ class PrototypeModule(LightningModule):
         self._eval_mmap_cache = {}
         self._eval_norm_stats = None
         self._audio_duration_lookup = None
+        self._logged_primary_gradients = False
 
         # Data structure: {threshold: {"name_list": [...], "onset_list": [...], "offset_list": [...]}}
         self.onset_offset = {}
@@ -151,9 +152,35 @@ class PrototypeModule(LightningModule):
                     state_dict[key] = value
         return super().load_state_dict(state_dict, strict=strict)
 
-    @staticmethod
-    def _is_backbone_parameter_name(name: str) -> bool:
-        return name.startswith("net.backbone.") or name.startswith("net.primary_encoder.backbone.")
+    def _is_backbone_parameter_name(self, name: str) -> bool:
+        if name.startswith("net.primary_encoder.backbone."):
+            primary_encoder = getattr(self.net, "primary_encoder", self.net)
+            return bool(getattr(primary_encoder, "uses_backbone_lr", True))
+        if name.startswith("net.backbone."):
+            return bool(getattr(self.net, "uses_backbone_lr", True))
+        return False
+
+    def _primary_encoder_gradient_stats(self):
+        primary_encoder = getattr(self.net, "primary_encoder", self.net)
+        prefix = "net.primary_encoder."
+        candidates = ["backbone", "gru", "proj"]
+        gradient_stats = []
+        for block_name in candidates:
+            target_prefix = prefix + block_name + "."
+            for name, param in self.named_parameters():
+                if not name.startswith(target_prefix):
+                    continue
+                if param.grad is None:
+                    gradient_stats.append((block_name, name, None))
+                else:
+                    gradient_stats.append((block_name, name, float(param.grad.detach().norm().item())))
+                break
+        if not gradient_stats and primary_encoder is self.net:
+            for name, param in self.named_parameters():
+                if name.startswith("net.") and param.grad is not None:
+                    gradient_stats.append(("primary", name, float(param.grad.detach().norm().item())))
+                    break
+        return gradient_stats
 
     def forward(self, x: torch.Tensor):
         # with torch.no_grad():
@@ -1545,6 +1572,24 @@ class PrototypeModule(LightningModule):
         # Validation can leave many small cached numpy slices/mmap handles behind.
         # Clearing them at epoch boundaries is cheaper than carrying them into the next epoch.
         self._clear_datamodule_runtime_caches(split="fit")
+
+    def on_after_backward(self):
+        if self._logged_primary_gradients:
+            return
+        primary_encoder = getattr(self.net, "primary_encoder", self.net)
+        if primary_encoder.__class__.__name__ != "CRNNEncoder":
+            return
+        gradient_stats = self._primary_encoder_gradient_stats()
+        if not gradient_stats:
+            return
+        summary_parts = []
+        for block_name, param_name, grad_norm in gradient_stats:
+            if grad_norm is None:
+                summary_parts.append(f"{block_name}=None ({param_name})")
+            else:
+                summary_parts.append(f"{block_name}={grad_norm:.6e} ({param_name})")
+        print("[CRNN sanity] first backward gradient norms:", " | ".join(summary_parts))
+        self._logged_primary_gradients = True
 
     def configure_optimizers(self):
         """Choose what optimizers and learning-rate schedulers to use in your optimization.

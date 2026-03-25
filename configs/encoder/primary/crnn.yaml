@@ -1,0 +1,10 @@
+# @package frozen_variable.encoder.primary
+
+_target_: src.models.components.crnn_encoder.CRNNEncoder
+embedding_dim: ${features.embedding_dim}
+n_mels: ${features.n_mels}
+conv_channels: [64, 64, 128, 128, 256]
+conv_dropout: 0.1
+gru_hidden_size: 256
+gru_num_layers: 2
+gru_dropout: 0.1

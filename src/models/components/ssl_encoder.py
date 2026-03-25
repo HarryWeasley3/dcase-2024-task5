@@ -45,6 +45,8 @@ class SSLBEATsEncoder(nn.Module):
                 BEATsConfig / BEATs classes (you must place BEATs.py locally).
         """
         super().__init__()
+        # Pretrained SSL encoders keep the existing lower backbone learning rate behavior.
+        self.uses_backbone_lr = True
 
         # 1) Load backbone.
         #    Priority:
